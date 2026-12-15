@@ -16,17 +16,5 @@
   "converter": "d5e602de4bae",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.6"
- },
- "eu.kanade.tachiyomi.animeextension.es.hentaijk": {
-  "category": "missing_stand_in",
-  "converter": "d5e602de4bae",
-  "detail": "java.net.Authenticator; java.net.CookieManager; javax.net.ssl.HttpsURLConnection; java.net.URL.openConnection",
-  "version": "14.22"
- },
- "eu.kanade.tachiyomi.extension.en.madaradex": {
-  "category": "module_trap",
-  "converter": "d5e602de4bae",
-  "detail": "sources: key pair generation (EC) is not available in a module",
-  "version": "1.6.76"
  }
 }

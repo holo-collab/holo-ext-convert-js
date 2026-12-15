@@ -12156,6 +12156,35 @@
    "unpacked_size": 1609977
   },
   {
+   "name": "MadaraDex",
+   "pkg": "eu.kanade.tachiyomi.extension.en.madaradex",
+   "version": "1.6.76",
+   "code": 106076,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-37/eu.kanade.tachiyomi.extension.en.madaradex-1.6.76.js.gz",
+   "sha256": "378591e075ad7d3486339ba7e7c56fb8249faac3658f69cfc3da9339260574d2",
+   "size": 746686,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/madaradex/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2136088453725931591",
+     "name": "MadaraDex",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.76",
+   "encoding": "gzip",
+   "unpacked_sha256": "0fa4c5ddd0979f07d32077279aa7becff35eaf8f493ad69acf898468388782aa",
+   "unpacked_size": 2242611
+  },
+  {
    "name": "Madara Scans",
    "pkg": "eu.kanade.tachiyomi.extension.en.madarascans",
    "version": "1.6.7",

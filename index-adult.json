@@ -17019,6 +17019,36 @@
    "unpacked_size": 2447810
   },
   {
+   "name": "Hentaijk",
+   "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaijk",
+   "version": "14.22",
+   "code": 22,
+   "lang": "es",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-37/eu.kanade.tachiyomi.animeextension.es.hentaijk-14.22.js.gz",
+   "sha256": "5c978edbf3aef6bb50ea394e5008134a29b9cb29d30542c15441999cb92af9b4",
+   "size": 512750,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaijk.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4616479108300191837",
+     "name": "Hentaijk",
+     "lang": "es"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "es"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.22",
+   "encoding": "gzip",
+   "unpacked_sha256": "aeb34d740c50f8cd30ad86607917858b4148c9502438f59f32ba536e8abecbc7",
+   "unpacked_size": 1583711
+  },
+  {
    "name": "Hentaila",
    "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaila",
    "version": "14.50",
