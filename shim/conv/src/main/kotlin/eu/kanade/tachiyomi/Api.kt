@@ -72,6 +72,10 @@ interface SChapter : java.io.Serializable {
     var thumbnail: Thumbnail?
         get() = null
         set(_) {}
+    /** Newer extension libraries mark chapters that come with music; nothing here plays it yet. */
+    var hasMusic: Boolean
+        get() = false
+        set(_) {}
 
     fun getScanlators(): List<String>? {
         if (scanlator.isNullOrBlank()) return null
@@ -85,7 +89,7 @@ interface SChapter : java.io.Serializable {
     fun copyFrom(other: SChapter) {
         name = other.name; url = other.url; date_upload = other.date_upload
         chapter_number = other.chapter_number; scanlator = other.scanlator; memo = other.memo
-        thumbnail = other.thumbnail
+        thumbnail = other.thumbnail; hasMusic = other.hasMusic
     }
 
     data class Thumbnail(
@@ -106,6 +110,7 @@ class SChapterImpl : SChapter {
     override var date_upload: Long = 0
     override var memo: JsonObject = JsonObject(emptyMap())
     override var thumbnail: SChapter.Thumbnail? = null
+    override var hasMusic: Boolean = false
 }
 
 enum class UpdateStrategy { ALWAYS_UPDATE, ONLY_FETCH_ONCE }
@@ -142,7 +147,10 @@ open class Page(
     val url: String = "",
     var imageUrl: String? = null,
     var uri: android.net.Uri? = null,
-)
+) {
+    /** Newer extension libraries set this on each page; nothing here reads it yet. */
+    var musicKey: String? = null
+}
 
 sealed class Filter<T>(val name: String, var state: T) {
     open class Header(name: String) : Filter<Any>(name, 0)
