@@ -40,5 +40,17 @@
   "converter": "2d0f9083015b",
   "detail": "sources: key pair generation (EC) is not available in a module",
   "version": "1.6.76"
+ },
+ "eu.kanade.tachiyomi.extension.en.megatokyo": {
+  "category": "download",
+  "converter": "2d0f9083015b",
+  "detail": "https://github.com/keiyoushi/extensions/releases/download/755aba3-1/tachiyomi-en.megatokyo-v1.6.1.apk: <urlopen error [Errno 104] Connection reset by peer>",
+  "version": "1.6.1"
+ },
+ "eu.kanade.tachiyomi.extension.en.mistscans": {
+  "category": "teavm_error",
+  "converter": "2d0f9083015b",
+  "detail": "/home/debian/holo-ext-convert-js/work/build/keiyoushi/eu.kanade.tachiyomi.extension.en.mistscans/conv/src/main/java/probe/Compat.java:185: warning: [removal] SecurityManager in java.lang has been deprecated and marked for removal | public s",
+  "version": "1.6.36"
  }
 }
