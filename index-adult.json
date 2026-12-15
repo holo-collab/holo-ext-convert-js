@@ -4,6 +4,1676 @@
  "name": "Converted extensions (adult)",
  "extensions": [
   {
+   "name": "Ahri Gallery",
+   "pkg": "eu.kanade.tachiyomi.extension.all.ahrigallery",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.ahrigallery-1.6.1.js.gz",
+   "sha256": "e5b166759a8f23c33f31dde2abed90391aabb4c53845315ff35bc477809e2f3c",
+   "size": 664837,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/ahrigallery/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6328598225352606131",
+     "name": "Ahri Gallery",
+     "lang": "all"
+    },
+    {
+     "id": "1960348568282192357",
+     "name": "Ahri Gallery",
+     "lang": "ja"
+    },
+    {
+     "id": "4258304358617590905",
+     "name": "Ahri Gallery",
+     "lang": "en"
+    },
+    {
+     "id": "1372423715108515770",
+     "name": "Ahri Gallery",
+     "lang": "zh"
+    },
+    {
+     "id": "2272968505628123821",
+     "name": "Ahri Gallery",
+     "lang": "ko"
+    },
+    {
+     "id": "2856239890980432357",
+     "name": "Ahri Gallery",
+     "lang": "es"
+    },
+    {
+     "id": "4329145079584492278",
+     "name": "Ahri Gallery",
+     "lang": "ru"
+    },
+    {
+     "id": "3048011790006528311",
+     "name": "Ahri Gallery",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "5937177378021211964",
+     "name": "Ahri Gallery",
+     "lang": "fr"
+    },
+    {
+     "id": "4379891807461663275",
+     "name": "Ahri Gallery",
+     "lang": "it"
+    },
+    {
+     "id": "3829920968364015322",
+     "name": "Ahri Gallery",
+     "lang": "th"
+    },
+    {
+     "id": "5024798663886457296",
+     "name": "Ahri Gallery",
+     "lang": "vi"
+    },
+    {
+     "id": "4412688559575210949",
+     "name": "Ahri Gallery",
+     "lang": "de"
+    },
+    {
+     "id": "7827272650923841198",
+     "name": "Ahri Gallery",
+     "lang": "pl"
+    },
+    {
+     "id": "8915550428254109518",
+     "name": "Ahri Gallery",
+     "lang": "hu"
+    },
+    {
+     "id": "9085357847141928759",
+     "name": "Ahri Gallery",
+     "lang": "nl"
+    }
+   ],
+   "languages": [
+    "all",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hu",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "pl",
+    "pt-BR",
+    "ru",
+    "th",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "f21db1e42226ac853c0e4a8daa04d6f3b942bb6b2c2a574b95e56fd6245b01be",
+   "unpacked_size": 1998986
+  },
+  {
+   "name": "Airibox",
+   "pkg": "eu.kanade.tachiyomi.extension.all.airibox",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.airibox-1.6.1.js.gz",
+   "sha256": "8b113166372c27ee299489f317a9ac230691a22608c721e23b4e7e93d1bc6503",
+   "size": 595047,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/airibox/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8745980356692752458",
+     "name": "Airibox",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "dc983ef2456f873d52ebeb964e45953532af967d029e2913b394c728fa59abb0",
+   "unpacked_size": 1803291
+  },
+  {
+   "name": "Akuma",
+   "pkg": "eu.kanade.tachiyomi.extension.all.akuma",
+   "version": "1.6.12",
+   "code": 106012,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.akuma-1.6.12.js.gz",
+   "sha256": "2c667e3066d648d2c3bb02549d5f58dba15da40107404452d47b7b200df23b0a",
+   "size": 664719,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/akuma/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1843646695111412994",
+     "name": "Akuma",
+     "lang": "all"
+    },
+    {
+     "id": "8524619729907384865",
+     "name": "Akuma",
+     "lang": "en"
+    },
+    {
+     "id": "1707768678643970514",
+     "name": "Akuma",
+     "lang": "id"
+    },
+    {
+     "id": "3825200464570758229",
+     "name": "Akuma",
+     "lang": "jv"
+    },
+    {
+     "id": "186393818771246102",
+     "name": "Akuma",
+     "lang": "ca"
+    },
+    {
+     "id": "5014742859693294263",
+     "name": "Akuma",
+     "lang": "ceb"
+    },
+    {
+     "id": "3989593922015638091",
+     "name": "Akuma",
+     "lang": "cs"
+    },
+    {
+     "id": "5988433661218368889",
+     "name": "Akuma",
+     "lang": "da"
+    },
+    {
+     "id": "8524245811050879736",
+     "name": "Akuma",
+     "lang": "de"
+    },
+    {
+     "id": "8167173986295647123",
+     "name": "Akuma",
+     "lang": "et"
+    },
+    {
+     "id": "5371778608318819884",
+     "name": "Akuma",
+     "lang": "es"
+    },
+    {
+     "id": "77326570497325152",
+     "name": "Akuma",
+     "lang": "eo"
+    },
+    {
+     "id": "9222445553932717105",
+     "name": "Akuma",
+     "lang": "fr"
+    },
+    {
+     "id": "5085561039221748061",
+     "name": "Akuma",
+     "lang": "it"
+    },
+    {
+     "id": "1099564256126272699",
+     "name": "Akuma",
+     "lang": "hi"
+    },
+    {
+     "id": "1422819830508615430",
+     "name": "Akuma",
+     "lang": "hu"
+    },
+    {
+     "id": "5610655855358487221",
+     "name": "Akuma",
+     "lang": "nl"
+    },
+    {
+     "id": "8163761313345392776",
+     "name": "Akuma",
+     "lang": "pl"
+    },
+    {
+     "id": "5253884715906393116",
+     "name": "Akuma",
+     "lang": "pt"
+    },
+    {
+     "id": "1740877429814102450",
+     "name": "Akuma",
+     "lang": "vi"
+    },
+    {
+     "id": "2760962895634785428",
+     "name": "Akuma",
+     "lang": "tr"
+    },
+    {
+     "id": "7045343433771927648",
+     "name": "Akuma",
+     "lang": "ru"
+    },
+    {
+     "id": "5229751861519354976",
+     "name": "Akuma",
+     "lang": "uk"
+    },
+    {
+     "id": "8600626646399125374",
+     "name": "Akuma",
+     "lang": "ar"
+    },
+    {
+     "id": "8353987132172753017",
+     "name": "Akuma",
+     "lang": "ko"
+    },
+    {
+     "id": "7558912456429140642",
+     "name": "Akuma",
+     "lang": "zh"
+    },
+    {
+     "id": "5330127039501257395",
+     "name": "Akuma",
+     "lang": "ja"
+    }
+   ],
+   "languages": [
+    "all",
+    "ar",
+    "ca",
+    "ceb",
+    "cs",
+    "da",
+    "de",
+    "en",
+    "eo",
+    "es",
+    "et",
+    "fr",
+    "hi",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "jv",
+    "ko",
+    "nl",
+    "pl",
+    "pt",
+    "ru",
+    "tr",
+    "uk",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.12",
+   "encoding": "gzip",
+   "unpacked_sha256": "bc1fcf8658a896647527d250e134bcb298b1f066c27fd4de8f8c9ba5b22114d1",
+   "unpacked_size": 1997837
+  },
+  {
+   "name": "AllPornComics.co",
+   "pkg": "eu.kanade.tachiyomi.extension.all.allporncomicsco",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.allporncomicsco-1.6.65.js.gz",
+   "sha256": "2917b155718d542c33c3ca34b2115c09e7f9972242311395e671303b3a9b43ef",
+   "size": 712796,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/allporncomicsco/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6353068724409812158",
+     "name": "AllPornComics.co",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "c94510ac85ab6a7d592a7445f89f79ab47afc4926bb05a3a61a2d79d07befdcc",
+   "unpacked_size": 2142583
+  },
+  {
+   "name": "AsmHentai",
+   "pkg": "eu.kanade.tachiyomi.extension.all.asmhentai",
+   "version": "1.6.15",
+   "code": 106015,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.asmhentai-1.6.15.js.gz",
+   "sha256": "0ff7e4e65cf943d9edee2b1517afd47f0f524f72abb3bf68cacbb4159dfe7bbf",
+   "size": 680018,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/asmhentai/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6135783261825346877",
+     "name": "AsmHentai",
+     "lang": "en"
+    },
+    {
+     "id": "7717437664180966273",
+     "name": "AsmHentai",
+     "lang": "ja"
+    },
+    {
+     "id": "2819783147032745073",
+     "name": "AsmHentai",
+     "lang": "zh"
+    },
+    {
+     "id": "7786528235956058474",
+     "name": "AsmHentai",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "ja",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.15",
+   "encoding": "gzip",
+   "unpacked_sha256": "b7357e1f633eb5646a3b7341275e79c18128e9ef8cc1acb30e7c4f69048368e2",
+   "unpacked_size": 2049240
+  },
+  {
+   "name": "BaoBua",
+   "pkg": "eu.kanade.tachiyomi.extension.all.baobua",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.baobua-1.6.1.js.gz",
+   "sha256": "0dcdb0c7af4ea1e83b7604a6e786b549d55b9ca558a89791d4b6916381a17583",
+   "size": 592609,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/baobua/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "514187608699312366",
+     "name": "BaoBua",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "1a04943a166f38d5eeb1c3c380542eb53ea57e47a4b1c33a62a04133d8bd1492",
+   "unpacked_size": 1794961
+  },
+  {
+   "name": "Bara Manga Online",
+   "pkg": "eu.kanade.tachiyomi.extension.all.baramangaonline",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.baramangaonline-1.6.1.js.gz",
+   "sha256": "92f48b2f7551827a89a717b7d854650924b347153b4bb374e621f5c555455072",
+   "size": 646607,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/baramangaonline/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4820009787408102796",
+     "name": "Bara Manga Online",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "56974e21c633665304da9de3c83a60ae01958419632a437656bfc1baefc9eed0",
+   "unpacked_size": 1944078
+  },
+  {
+   "name": "Buon Dua",
+   "pkg": "eu.kanade.tachiyomi.extension.all.buondua",
+   "version": "1.6.13",
+   "code": 106013,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.buondua-1.6.13.js.gz",
+   "sha256": "d52547f8cd6a1ce48e036fe2128616be61e8ead6a2627f73a7a4ec940c47b1f3",
+   "size": 600400,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/buondua/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1435103006121310663",
+     "name": "Buon Dua",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.13",
+   "encoding": "gzip",
+   "unpacked_sha256": "ca27edfbdc97dff50391d1257ebafd2a76e6473e0726227add9b6da38fe35370",
+   "unpacked_size": 1817914
+  },
+  {
+   "name": "Cin.blue",
+   "pkg": "eu.kanade.tachiyomi.extension.all.cinblue",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.cinblue-1.6.1.js.gz",
+   "sha256": "1215a204588515451de9ec47499062f180ab88ff878623b1f5ace48ecd2c934c",
+   "size": 507991,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/cinblue/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5232709760718559121",
+     "name": "Cin.blue",
+     "lang": "all"
+    },
+    {
+     "id": "6252997692648633798",
+     "name": "Cin.blue",
+     "lang": "en"
+    },
+    {
+     "id": "282017109666936520",
+     "name": "Cin.blue",
+     "lang": "ja"
+    },
+    {
+     "id": "7995694354716275847",
+     "name": "Cin.blue",
+     "lang": "zh"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "ja",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "050ab872ab9589fe2d6e75a023a3e80a755810a05e6d537650c94fd3beb36e2b",
+   "unpacked_size": 1521305
+  },
+  {
+   "name": "Coomer",
+   "pkg": "eu.kanade.tachiyomi.extension.all.coomer",
+   "version": "1.6.6",
+   "code": 106006,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.coomer-1.6.6.js.gz",
+   "sha256": "edd02304595378c1df280df12320841248cbd3c0e62354140dea7e4280d0c869",
+   "size": 715066,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/coomer/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8715899195746116471",
+     "name": "Coomer",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "2db7158b48661a6a404fd9eecca09227501ca918f2d38d9433f2621c85431b71",
+   "unpacked_size": 2158665
+  },
+  {
+   "name": "CosplayRule34",
+   "pkg": "eu.kanade.tachiyomi.extension.all.cosplayrule34",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.cosplayrule34-1.6.2.js.gz",
+   "sha256": "c200b2aa7420992fb72d8f33e7109b757dde94c7d1b81907aecdd695e000fe02",
+   "size": 621269,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/cosplayrule34/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8633420017329212941",
+     "name": "CosplayRule34",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "69b9cae0e32c5246b35faf21f030025a1d0e281e90f578b1f0697488a2531684",
+   "unpacked_size": 1870696
+  },
+  {
+   "name": "CosplayTele",
+   "pkg": "eu.kanade.tachiyomi.extension.all.cosplaytele",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.cosplaytele-1.6.1.js.gz",
+   "sha256": "38dc340f0266f95784e1635cbf0110a25cc767713e4eebfba52d7d1f968523b5",
+   "size": 682041,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/cosplaytele/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7395748658970167454",
+     "name": "CosplayTele",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "604c2a8c958aea714db0ba803aee8676383441597a36f564699e044a8da4e7b3",
+   "unpacked_size": 2059486
+  },
+  {
+   "name": "Danbooru",
+   "pkg": "eu.kanade.tachiyomi.extension.all.danbooru",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.danbooru-1.6.3.js.gz",
+   "sha256": "99039f1b7c69e5629c60f91afd0b8708d9d1cea20f5cca604a0c8d933313fe0c",
+   "size": 628178,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/danbooru/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7602260701584916302",
+     "name": "Danbooru",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "08d0133881415ba175842868e12acfcb5f43e7373545d146da4865f63511491f",
+   "unpacked_size": 1893833
+  },
+  {
+   "name": "DLsite",
+   "pkg": "eu.kanade.tachiyomi.extension.all.dlsite",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.dlsite-1.6.0.js.gz",
+   "sha256": "9d8e7bbcf65d4f59f8bee5ef9987e1f2ca0e3eb07562fa68a877ed74f64fda94",
+   "size": 746957,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/dlsite/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6040331647076858586",
+     "name": "DLsite",
+     "lang": "ja"
+    },
+    {
+     "id": "4210329134305024062",
+     "name": "DLsite",
+     "lang": "en"
+    },
+    {
+     "id": "4143192473289983105",
+     "name": "DLsite",
+     "lang": "zh-Hans"
+    },
+    {
+     "id": "5622609959542190251",
+     "name": "DLsite",
+     "lang": "zh-Hant"
+    },
+    {
+     "id": "1833705546601783759",
+     "name": "DLsite",
+     "lang": "ko"
+    },
+    {
+     "id": "3424571751101426986",
+     "name": "DLsite",
+     "lang": "es"
+    },
+    {
+     "id": "2400301331250345449",
+     "name": "DLsite",
+     "lang": "fr"
+    },
+    {
+     "id": "1152850440228902839",
+     "name": "DLsite",
+     "lang": "id"
+    },
+    {
+     "id": "1421912116059473691",
+     "name": "DLsite",
+     "lang": "th"
+    },
+    {
+     "id": "8720823020064609415",
+     "name": "DLsite",
+     "lang": "vi"
+    },
+    {
+     "id": "5074778917405295493",
+     "name": "DLsite",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "id",
+    "ja",
+    "ko",
+    "pt-BR",
+    "th",
+    "vi",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "fd12acb2552c9dff4579121aec4e6644312b274afb800a742c50b1c4b6ddf79b",
+   "unpacked_size": 2259708
+  },
+  {
+   "name": "Doujiva",
+   "pkg": "eu.kanade.tachiyomi.extension.all.doujiva",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.doujiva-1.6.2.js.gz",
+   "sha256": "20b4d32ba5d1e4bc4a4d7c13ed0912d0f0fcac08dec47358baa608e92d8e0f1f",
+   "size": 512751,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/doujiva/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1868981745168096185",
+     "name": "Doujiva",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "799fc39e6721b3effa50f0532b19fa8faf8ed63c7686ef52b2d5155d05750e24",
+   "unpacked_size": 1536224
+  },
+  {
+   "name": "e621",
+   "pkg": "eu.kanade.tachiyomi.extension.all.e621",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.e621-1.6.2.js.gz",
+   "sha256": "d356f528c809fef274585c5b678fa2289d664ea790cdecbb5454b8229caee6a4",
+   "size": 529938,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/e621/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3580576879040377475",
+     "name": "e621",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "e4a3dad7ca9c4791a70e5052cf2196216e78cdf8fbd82fe6e13a6fbc36db2530",
+   "unpacked_size": 1588335
+  },
+  {
+   "name": "Elite Babes",
+   "pkg": "eu.kanade.tachiyomi.extension.all.elitebabes",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.elitebabes-1.6.5.js.gz",
+   "sha256": "5b7f72f5cd53d62b774f16296b40e58b4fffe2b09a334fa10e3d36394a3cbfba",
+   "size": 636524,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/elitebabes/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6842598531101194683",
+     "name": "Elite Babes",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "ebea15bd2414db45473dc2a3531c587f3b87b745b35b0663f8d295189c4f551f",
+   "unpacked_size": 1923741
+  },
+  {
+   "name": "Everia.club",
+   "pkg": "eu.kanade.tachiyomi.extension.all.everiaclub",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.everiaclub-1.6.1.js.gz",
+   "sha256": "65f936e5c50f0f173512955110a2062851ec8279dc219749ad4b4df6b6030a35",
+   "size": 685670,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/everiaclub/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7698513740234984368",
+     "name": "Everia.club",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "c2ab986fc1359e321de2840e3de9aae8338c8a7bf09d6917d6b5813f8aa37aca",
+   "unpacked_size": 2068721
+  },
+  {
+   "name": "EveriaClub (unoriginal)",
+   "pkg": "eu.kanade.tachiyomi.extension.all.everiaclubcom",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.everiaclubcom-1.6.1.js.gz",
+   "sha256": "74a9593860251b65c7026e0f5dbb9bd323bdfcd7ef62c4f111137b7cdab16a0a",
+   "size": 589567,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/everiaclubcom/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8698756602692547891",
+     "name": "EveriaClub (unoriginal)",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "380ef330015db82e392d664280ede03e1ab6ea1183c6bc48465a54a94688b9f0",
+   "unpacked_size": 1787137
+  },
+  {
+   "name": "Femjoy Hunter",
+   "pkg": "eu.kanade.tachiyomi.extension.all.femjoyhunter",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.femjoyhunter-1.6.5.js.gz",
+   "sha256": "49510e16d8554c8589c6e8fbda5064dcfdade245f2465614a0a70ae1e538aa70",
+   "size": 636529,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/femjoyhunter/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9185590742756804817",
+     "name": "Femjoy Hunter",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "bb736f9451aa969500de332d74407f35e1d4ba24711db0b34cfd4c4f01cc6395",
+   "unpacked_size": 1923745
+  },
+  {
+   "name": "FoamGirl",
+   "pkg": "eu.kanade.tachiyomi.extension.all.foamgirl",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.foamgirl-1.6.1.js.gz",
+   "sha256": "61aa646b79abe6a69d94e32f266deec1e59466d4173f1f12a3febc2c6df7a568",
+   "size": 633118,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/foamgirl/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5874068195320206396",
+     "name": "FoamGirl",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "2a13083c88b94c686f2cd37f7191a5184652929c354346468e98545ce192af23",
+   "unpacked_size": 1913343
+  },
+  {
+   "name": "4KHD",
+   "pkg": "eu.kanade.tachiyomi.extension.all.fourkhd",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.fourkhd-1.6.5.js.gz",
+   "sha256": "ce8995abfa7e16ac1c303b8f4b7822c60dc5f8b83d1591e8a6331996a8b72293",
+   "size": 661298,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/fourkhd/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6501663152246384585",
+     "name": "4KHD",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "21c9bc308493de97a4509b461d28161c40715fdfee6e724fc44092f8b0a1a8ab",
+   "unpacked_size": 1996742
+  },
+  {
+   "name": "Free Adult Comix",
+   "pkg": "eu.kanade.tachiyomi.extension.all.freeadultcomix",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.freeadultcomix-1.6.2.js.gz",
+   "sha256": "dc7362e972199ad7e561a9f7338fc1675a72ac456a9f77ff15cd92687e9b4383",
+   "size": 627730,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/freeadultcomix/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5586982087438112012",
+     "name": "Free Adult Comix",
+     "lang": "en"
+    },
+    {
+     "id": "128035811126704594",
+     "name": "Free Adult Comix",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "67d6fd829236fc28244e3896f1ddcf73489338e835960fbe1b019090f5b4bbca",
+   "unpacked_size": 1893913
+  },
+  {
+   "name": "FSI Comics",
+   "pkg": "eu.kanade.tachiyomi.extension.all.fsicomics",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.fsicomics-1.6.3.js.gz",
+   "sha256": "ed921315cf6c7894c965d8730331052b98895a1fd27308673edafd1688850916",
+   "size": 646926,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/fsicomics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6559215119939537337",
+     "name": "FSI Comics",
+     "lang": "en"
+    },
+    {
+     "id": "602403175358649566",
+     "name": "FSI Comics",
+     "lang": "es"
+    },
+    {
+     "id": "8864443696116780443",
+     "name": "FSI Comics",
+     "lang": "de"
+    },
+    {
+     "id": "3957062723829771136",
+     "name": "FSI Comics",
+     "lang": "fr"
+    },
+    {
+     "id": "439087378480236546",
+     "name": "FSI Comics",
+     "lang": "it"
+    }
+   ],
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "2bfa9aa5287cba5e4106d25b281f07df0722f57b4130c6f44f164992f41020a8",
+   "unpacked_size": 1953055
+  },
+  {
+   "name": "FTV Hunter",
+   "pkg": "eu.kanade.tachiyomi.extension.all.ftvhunter",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.ftvhunter-1.6.5.js.gz",
+   "sha256": "3110b07ac6cca22f42e0317ada7f7390329e71d7f3938a7cc29af5a89da7aeb0",
+   "size": 636525,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/ftvhunter/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2424130356866336342",
+     "name": "FTV Hunter",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "a737d23d40490cbeeba48aa69e02792f750bad7ffcf170fdf4fe2438af2ecfa7",
+   "unpacked_size": 1923739
+  },
+  {
+   "name": "Gallery Epic",
+   "pkg": "eu.kanade.tachiyomi.extension.all.galleryepic",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.galleryepic-1.6.1.js.gz",
+   "sha256": "d37c08e2ae3043f65d0631e2dfce96ea77660837c15fed485c9177508fe60858",
+   "size": 649710,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/galleryepic/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5621791889139364299",
+     "name": "Gallery Epic",
+     "lang": "en"
+    },
+    {
+     "id": "4370512651306488776",
+     "name": "Gallery Epic",
+     "lang": "zh"
+    }
+   ],
+   "languages": [
+    "en",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "c24916016f102b8db2c3e308b14f1908a25d3c4466be3734e72aa02e466be6e3",
+   "unpacked_size": 1964869
+  },
+  {
+   "name": "Gaoqingpao",
+   "pkg": "eu.kanade.tachiyomi.extension.all.gaoqingpao",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.gaoqingpao-1.6.0.js.gz",
+   "sha256": "66486a14398ed63f6074e3844d45368b87f379ad69f0572c51fce9f628013bc2",
+   "size": 671373,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/gaoqingpao/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "236739059178218146",
+     "name": "Gaoqingpao",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "81f08a8bd4ce8e5e429c41b4bc09d56ef3a3c11137c8cbcc0e0e748fecf0a78e",
+   "unpacked_size": 2025355
+  },
+  {
+   "name": "Hennojin",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hennojin",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hennojin-1.6.1.js.gz",
+   "sha256": "8cc64392a5f591e7526686d599fd1b1f6486ecdc68f8293d0707b76d2d0c0a9f",
+   "size": 624462,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hennojin/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2486465102799235219",
+     "name": "Hennojin",
+     "lang": "en"
+    },
+    {
+     "id": "6754172311859665554",
+     "name": "Hennojin",
+     "lang": "ja"
+    }
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "8c9c1d0505cd2997a80e957bd2b7bbede7a4699ceac5e522a8ee8fd76cbc4cdc",
+   "unpacked_size": 1885758
+  },
+  {
+   "name": "Hentai20.ink (unoriginal)",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentai20ink",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentai20ink-1.6.65.js.gz",
+   "sha256": "f1a2c0dd455e4a174f1f79e1b8e1f189aec09a0620da56382984c0c250c1bbdb",
+   "size": 714288,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentai20ink/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2602706581383358969",
+     "name": "Hentai20.ink (unoriginal)",
+     "lang": "all"
+    },
+    {
+     "id": "2040440472226999633",
+     "name": "Hentai20.ink (unoriginal)",
+     "lang": "en"
+    },
+    {
+     "id": "7010405604412975120",
+     "name": "Hentai20.ink (unoriginal)",
+     "lang": "ko"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "ko"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "5a62f2465a2910babebc072c88310e7bd92c29ee1f4f4f56bebab62b91d4d467",
+   "unpacked_size": 2146349
+  },
+  {
+   "name": "3Hentai",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentai3",
+   "version": "1.6.9",
+   "code": 106009,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentai3-1.6.9.js.gz",
+   "sha256": "19f4d3f02cb8335dec028b005b3ec30782a9d3b68889a73afb12a18c1df728c6",
+   "size": 602217,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentai3/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6915411826598362561",
+     "name": "3Hentai",
+     "lang": "all"
+    },
+    {
+     "id": "7819216870104067677",
+     "name": "3Hentai",
+     "lang": "en"
+    },
+    {
+     "id": "2859097949969075077",
+     "name": "3Hentai",
+     "lang": "ja"
+    },
+    {
+     "id": "1633661983859923604",
+     "name": "3Hentai",
+     "lang": "ko"
+    },
+    {
+     "id": "6260479722543828095",
+     "name": "3Hentai",
+     "lang": "zh"
+    },
+    {
+     "id": "373755159908438683",
+     "name": "3Hentai",
+     "lang": "es"
+    },
+    {
+     "id": "1132983959765816866",
+     "name": "3Hentai",
+     "lang": "pt"
+    },
+    {
+     "id": "49558592523574241",
+     "name": "3Hentai",
+     "lang": "id"
+    },
+    {
+     "id": "7615826761003926053",
+     "name": "3Hentai",
+     "lang": "jv"
+    },
+    {
+     "id": "3940534831604021485",
+     "name": "3Hentai",
+     "lang": "tl"
+    },
+    {
+     "id": "6096870058125388335",
+     "name": "3Hentai",
+     "lang": "vi"
+    },
+    {
+     "id": "3039466073711396152",
+     "name": "3Hentai",
+     "lang": "th"
+    },
+    {
+     "id": "3523364768003208635",
+     "name": "3Hentai",
+     "lang": "my"
+    },
+    {
+     "id": "359674482170560410",
+     "name": "3Hentai",
+     "lang": "tr"
+    },
+    {
+     "id": "4917651850397277037",
+     "name": "3Hentai",
+     "lang": "ru"
+    },
+    {
+     "id": "3501213105339612791",
+     "name": "3Hentai",
+     "lang": "uk"
+    },
+    {
+     "id": "7940950215101782907",
+     "name": "3Hentai",
+     "lang": "pl"
+    },
+    {
+     "id": "7057309244033446342",
+     "name": "3Hentai",
+     "lang": "de"
+    },
+    {
+     "id": "419728421305339582",
+     "name": "3Hentai",
+     "lang": "it"
+    },
+    {
+     "id": "4290439286788644779",
+     "name": "3Hentai",
+     "lang": "fr"
+    },
+    {
+     "id": "7640863230103182507",
+     "name": "3Hentai",
+     "lang": "nl"
+    },
+    {
+     "id": "3862668659803323645",
+     "name": "3Hentai",
+     "lang": "cs"
+    },
+    {
+     "id": "8643172240389130297",
+     "name": "3Hentai",
+     "lang": "hu"
+    },
+    {
+     "id": "2158865776377405902",
+     "name": "3Hentai",
+     "lang": "bg"
+    },
+    {
+     "id": "8884989104958593922",
+     "name": "3Hentai",
+     "lang": "is"
+    },
+    {
+     "id": "5003216810967182175",
+     "name": "3Hentai",
+     "lang": "la"
+    },
+    {
+     "id": "1533969146563051444",
+     "name": "3Hentai",
+     "lang": "ar"
+    },
+    {
+     "id": "8630005846383434774",
+     "name": "3Hentai",
+     "lang": "ceb"
+    }
+   ],
+   "languages": [
+    "all",
+    "ar",
+    "bg",
+    "ceb",
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hu",
+    "id",
+    "is",
+    "it",
+    "ja",
+    "jv",
+    "ko",
+    "la",
+    "my",
+    "nl",
+    "pl",
+    "pt",
+    "ru",
+    "th",
+    "tl",
+    "tr",
+    "uk",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.9",
+   "encoding": "gzip",
+   "unpacked_sha256": "f7a35981b24e0edfb6b6ff19e2dda7a7633823dc908aa68e849b89df21aa0afb",
+   "unpacked_size": 1826332
+  },
+  {
+   "name": "HentaiClap",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaiclap",
+   "version": "1.6.12",
+   "code": 106012,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaiclap-1.6.12.js.gz",
+   "sha256": "7963ffdb54c9abd2b7661206bf1315043d529649e14d38d83c337dd0fbb9df6a",
+   "size": 678159,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaiclap/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4669720973606832131",
+     "name": "HentaiClap",
+     "lang": "en"
+    },
+    {
+     "id": "6555001014787781415",
+     "name": "HentaiClap",
+     "lang": "ja"
+    },
+    {
+     "id": "3850919359635656867",
+     "name": "HentaiClap",
+     "lang": "es"
+    },
+    {
+     "id": "5921280667124291925",
+     "name": "HentaiClap",
+     "lang": "fr"
+    },
+    {
+     "id": "5767526394760422752",
+     "name": "HentaiClap",
+     "lang": "ko"
+    },
+    {
+     "id": "8967782116586417155",
+     "name": "HentaiClap",
+     "lang": "de"
+    },
+    {
+     "id": "6094288720581360350",
+     "name": "HentaiClap",
+     "lang": "ru"
+    },
+    {
+     "id": "8530157161768970028",
+     "name": "HentaiClap",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.12",
+   "encoding": "gzip",
+   "unpacked_sha256": "93f9c72fdf5121a4823421b526519b6415ce35a44913262f1ab8e68d307dc085",
+   "unpacked_size": 2045663
+  },
+  {
+   "name": "Hentai Cosplay",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaicosplay",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaicosplay-1.6.2.js.gz",
+   "sha256": "c78cc542c67acee71c58cd892043b1a4c51fa4cba9524ea27660fad23a18c6b2",
+   "size": 675152,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaicosplay/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3422463439145930309",
+     "name": "Hentai Cosplay",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "bc447d42ddf086c5eb5f8a8ee903772f9d6826f48fd5a967a4975f6277e6f22a",
+   "unpacked_size": 2039532
+  },
+  {
+   "name": "HentaiEnvy",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaienvy",
+   "version": "1.6.13",
+   "code": 106013,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaienvy-1.6.13.js.gz",
+   "sha256": "1905751973eba113fd2e64e08d9c587ae22a420d67c58c58b66e358dfa66c007",
+   "size": 680788,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaienvy/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8073115021554725655",
+     "name": "HentaiEnvy",
+     "lang": "en"
+    },
+    {
+     "id": "7983253093172640758",
+     "name": "HentaiEnvy",
+     "lang": "ja"
+    },
+    {
+     "id": "351350516671223209",
+     "name": "HentaiEnvy",
+     "lang": "es"
+    },
+    {
+     "id": "1191404418837235865",
+     "name": "HentaiEnvy",
+     "lang": "fr"
+    },
+    {
+     "id": "2611030308394588473",
+     "name": "HentaiEnvy",
+     "lang": "ko"
+    },
+    {
+     "id": "2455783957781415791",
+     "name": "HentaiEnvy",
+     "lang": "de"
+    },
+    {
+     "id": "6651113074608915226",
+     "name": "HentaiEnvy",
+     "lang": "ru"
+    },
+    {
+     "id": "918989295758523524",
+     "name": "HentaiEnvy",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.13",
+   "encoding": "gzip",
+   "unpacked_sha256": "89acca3e820a0ef38de17396f6107ddd03c77c77f95bf04f28d20bd598d1ec56",
+   "unpacked_size": 2050951
+  },
+  {
+   "name": "HentaiEra",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaiera",
+   "version": "1.6.14",
+   "code": 106014,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaiera-1.6.14.js.gz",
+   "sha256": "00f49381a9164b8143f56b08cbb757f61732c48617564a22719bd053dad2213c",
+   "size": 680991,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaiera/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "647637185891033517",
+     "name": "HentaiEra",
+     "lang": "en"
+    },
+    {
+     "id": "2492666945996599997",
+     "name": "HentaiEra",
+     "lang": "ja"
+    },
+    {
+     "id": "1720815810677381837",
+     "name": "HentaiEra",
+     "lang": "es"
+    },
+    {
+     "id": "6887659515539839354",
+     "name": "HentaiEra",
+     "lang": "fr"
+    },
+    {
+     "id": "5930644847758440964",
+     "name": "HentaiEra",
+     "lang": "ko"
+    },
+    {
+     "id": "1901100795183424105",
+     "name": "HentaiEra",
+     "lang": "de"
+    },
+    {
+     "id": "4966955732363898584",
+     "name": "HentaiEra",
+     "lang": "ru"
+    },
+    {
+     "id": "5238899243957092391",
+     "name": "HentaiEra",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "e9be64c56e3ba9a09b314b2322bd0e797e2f642972acd75f338efaf288234688",
+   "unpacked_size": 2051648
+  },
+  {
    "name": "HentaiFox",
    "pkg": "eu.kanade.tachiyomi.extension.all.hentaifox",
    "version": "1.6.22",
@@ -55,6 +1725,532 @@
    "encoding": "gzip",
    "unpacked_sha256": "af3b345e6b47b3568dcd15772f24ad4313888eeb6b5ac1c58304f804301d90c3",
    "unpacked_size": 2053302
+  },
+  {
+   "name": "HentaiHand",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaihand",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaihand-1.6.3.js.gz",
+   "sha256": "2bd2a986494da35f744538b19ca88edcf7073fe5bb20a7cbbc1e9925db3fbb3b",
+   "size": 567113,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaihand/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1235047015955289468",
+     "name": "HentaiHand",
+     "lang": "all"
+    },
+    {
+     "id": "4992571563369273240",
+     "name": "HentaiHand",
+     "lang": "ja"
+    },
+    {
+     "id": "1438773694780928937",
+     "name": "HentaiHand",
+     "lang": "en"
+    },
+    {
+     "id": "866133291730804205",
+     "name": "HentaiHand",
+     "lang": "zh"
+    },
+    {
+     "id": "7561346598466986562",
+     "name": "HentaiHand",
+     "lang": "bg"
+    },
+    {
+     "id": "2136686110556284465",
+     "name": "HentaiHand",
+     "lang": "ceb"
+    },
+    {
+     "id": "7302549142935671434",
+     "name": "HentaiHand",
+     "lang": "other"
+    },
+    {
+     "id": "8205998909543626240",
+     "name": "HentaiHand",
+     "lang": "tl"
+    },
+    {
+     "id": "5494684486943087247",
+     "name": "HentaiHand",
+     "lang": "ar"
+    },
+    {
+     "id": "9098484674492839156",
+     "name": "HentaiHand",
+     "lang": "el"
+    },
+    {
+     "id": "259350817779848434",
+     "name": "HentaiHand",
+     "lang": "sr"
+    },
+    {
+     "id": "8174384290387590645",
+     "name": "HentaiHand",
+     "lang": "jv"
+    },
+    {
+     "id": "299569391162966579",
+     "name": "HentaiHand",
+     "lang": "uk"
+    },
+    {
+     "id": "6304497572870246566",
+     "name": "HentaiHand",
+     "lang": "tr"
+    },
+    {
+     "id": "4855613465785451164",
+     "name": "HentaiHand",
+     "lang": "fi"
+    },
+    {
+     "id": "3078530910469685147",
+     "name": "HentaiHand",
+     "lang": "la"
+    },
+    {
+     "id": "4197081087116305652",
+     "name": "HentaiHand",
+     "lang": "mn"
+    },
+    {
+     "id": "6189674531673390664",
+     "name": "HentaiHand",
+     "lang": "eo"
+    },
+    {
+     "id": "3548394435548008920",
+     "name": "HentaiHand",
+     "lang": "sk"
+    },
+    {
+     "id": "6818645358118704394",
+     "name": "HentaiHand",
+     "lang": "cs"
+    },
+    {
+     "id": "2772498967425526818",
+     "name": "HentaiHand",
+     "lang": "ko"
+    },
+    {
+     "id": "5788099943016900736",
+     "name": "HentaiHand",
+     "lang": "ru"
+    },
+    {
+     "id": "8272502917504358946",
+     "name": "HentaiHand",
+     "lang": "it"
+    },
+    {
+     "id": "1049245690865797006",
+     "name": "HentaiHand",
+     "lang": "es"
+    },
+    {
+     "id": "2516244587139644000",
+     "name": "HentaiHand",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "392245224742696225",
+     "name": "HentaiHand",
+     "lang": "th"
+    },
+    {
+     "id": "2304134427430911086",
+     "name": "HentaiHand",
+     "lang": "fr"
+    },
+    {
+     "id": "202981519301875762",
+     "name": "HentaiHand",
+     "lang": "id"
+    },
+    {
+     "id": "474754362133655719",
+     "name": "HentaiHand",
+     "lang": "vi"
+    },
+    {
+     "id": "8300414741852788090",
+     "name": "HentaiHand",
+     "lang": "de"
+    },
+    {
+     "id": "6173663752022195918",
+     "name": "HentaiHand",
+     "lang": "pl"
+    },
+    {
+     "id": "6490746811386262494",
+     "name": "HentaiHand",
+     "lang": "hu"
+    },
+    {
+     "id": "7899387259192038112",
+     "name": "HentaiHand",
+     "lang": "nl"
+    },
+    {
+     "id": "1337874080374168573",
+     "name": "HentaiHand",
+     "lang": "hi"
+    }
+   ],
+   "languages": [
+    "all",
+    "ar",
+    "bg",
+    "ceb",
+    "cs",
+    "de",
+    "el",
+    "en",
+    "eo",
+    "es",
+    "fi",
+    "fr",
+    "hi",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "jv",
+    "ko",
+    "la",
+    "mn",
+    "nl",
+    "other",
+    "pl",
+    "pt-BR",
+    "ru",
+    "sk",
+    "sr",
+    "th",
+    "tl",
+    "tr",
+    "uk",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "a906bb17f78904d62adf2208180d93d2b212b30f6881e2397eb748d4cc205ce6",
+   "unpacked_size": 1694870
+  },
+  {
+   "name": "Hentai Image",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaiimage",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaiimage-1.6.1.js.gz",
+   "sha256": "dbdd6715dc4b383eb0b1f6458cb527e4dedea750a2ec81f0c74b8163d50a97b6",
+   "size": 675135,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaiimage/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8365811741007899719",
+     "name": "Hentai Image",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "064374adc6ce7417e92b42f53cfb5c2bb665a629b95cf34cc2105ee10c4692f7",
+   "unpacked_size": 2039522
+  },
+  {
+   "name": "HentaiLoop",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentailoop",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentailoop-1.6.1.js.gz",
+   "sha256": "d350c8f8a43280ff940dd510bb4b7e69cd85b35899651b2addc9bf208aff697a",
+   "size": 815919,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentailoop/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3077154580363219152",
+     "name": "HentaiLoop",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "d73c972bed21f3cc8eb8c261c6129d3ed799138e82e779a2af019913ff3a9b27",
+   "unpacked_size": 2796260
+  },
+  {
+   "name": "Hentai.name",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentainame",
+   "version": "1.6.12",
+   "code": 106012,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentainame-1.6.12.js.gz",
+   "sha256": "5adee64d8c3767edd9e6383f9dafd057e8201524e35a89522303b87b626fbea7",
+   "size": 667791,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentainame/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5877161978238359494",
+     "name": "Hentai.name",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.12",
+   "encoding": "gzip",
+   "unpacked_sha256": "452ce003fd24a99b4d15ab1a93024903347fbb4a293054a55f4f1511d4865ec4",
+   "unpacked_size": 2011306
+  },
+  {
+   "name": "HentaiPaw",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaipaw",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaipaw-1.6.1.js.gz",
+   "sha256": "3041d2ea02bac6272581caa7d0229fae1493c00b0fdc78ea611fd5548d390734",
+   "size": 618750,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaipaw/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1884039837211773334",
+     "name": "HentaiPaw",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "350249f48704066aceeff3cd5e9aa18b3034e7b108e7fa47479ec14e54dd8077",
+   "unpacked_size": 1869307
+  },
+  {
+   "name": "HentaiRox",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentairox",
+   "version": "1.6.14",
+   "code": 106014,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentairox-1.6.14.js.gz",
+   "sha256": "7221f5c7e0d24cd5ec441eab5e9cd9f0a06efd9d8df8ef9c12b768ed80061b92",
+   "size": 685264,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentairox/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2799291971714927306",
+     "name": "HentaiRox",
+     "lang": "en"
+    },
+    {
+     "id": "2013504679812912827",
+     "name": "HentaiRox",
+     "lang": "ja"
+    },
+    {
+     "id": "3310562162433401964",
+     "name": "HentaiRox",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "ja"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "e58f5667adb8926f32a08895111abd7a5130bbd8e5e6625e40735fd88342e2da",
+   "unpacked_size": 2067902
+  },
+  {
+   "name": "HentaiRun",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentairun",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentairun-1.6.1.js.gz",
+   "sha256": "fb756eb2c41aac72b7813fd983cb98d6cd774a899074e81994b0f6c3b20f5ffe",
+   "size": 620510,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentairun/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "259315509458611963",
+     "name": "HentaiRun",
+     "lang": "all"
+    },
+    {
+     "id": "5266493292534665911",
+     "name": "HentaiRun",
+     "lang": "en"
+    },
+    {
+     "id": "6553195431457750531",
+     "name": "HentaiRun",
+     "lang": "ja"
+    },
+    {
+     "id": "8517078676033618783",
+     "name": "HentaiRun",
+     "lang": "es"
+    },
+    {
+     "id": "9149817790355195719",
+     "name": "HentaiRun",
+     "lang": "fr"
+    },
+    {
+     "id": "2919841486625717275",
+     "name": "HentaiRun",
+     "lang": "ko"
+    },
+    {
+     "id": "7487426144577306142",
+     "name": "HentaiRun",
+     "lang": "de"
+    },
+    {
+     "id": "1581884304186912792",
+     "name": "HentaiRun",
+     "lang": "ru"
+    }
+   ],
+   "languages": [
+    "all",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "2e1b3ab5ece573cd43812db7c4fde7875d92775523d63a663d7a1e2f7ca1f841",
+   "unpacked_size": 1875358
+  },
+  {
+   "name": "HentaiZap",
+   "pkg": "eu.kanade.tachiyomi.extension.all.hentaizap",
+   "version": "1.6.14",
+   "code": 106014,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.hentaizap-1.6.14.js.gz",
+   "sha256": "567ed1011d6945c06dfb8713d9dcb260ca57fdd030c03348889348a8f746ea6a",
+   "size": 680773,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaizap/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3055889891446984546",
+     "name": "HentaiZap",
+     "lang": "en"
+    },
+    {
+     "id": "6555947477839387123",
+     "name": "HentaiZap",
+     "lang": "ja"
+    },
+    {
+     "id": "4825793506555725623",
+     "name": "HentaiZap",
+     "lang": "es"
+    },
+    {
+     "id": "7896453910191786163",
+     "name": "HentaiZap",
+     "lang": "fr"
+    },
+    {
+     "id": "9190914504602528025",
+     "name": "HentaiZap",
+     "lang": "ko"
+    },
+    {
+     "id": "1397842818609440667",
+     "name": "HentaiZap",
+     "lang": "de"
+    },
+    {
+     "id": "6614026304171193007",
+     "name": "HentaiZap",
+     "lang": "ru"
+    },
+    {
+     "id": "279262715881564190",
+     "name": "HentaiZap",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "0492648cb82988b2924293fda616df4e1c569355f2e5b18f7ae285130a058529",
+   "unpacked_size": 2050732
   },
   {
    "name": "IMHentai",
@@ -126,6 +2322,209 @@
    "encoding": "gzip",
    "unpacked_sha256": "cd0912bb4cd87d784c58e6b57e1423be7e99b77984dda0a8c56ad243b22cfe2a",
    "unpacked_size": 2054726
+  },
+  {
+   "name": "JJCOS",
+   "pkg": "eu.kanade.tachiyomi.extension.all.jjcos",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.jjcos-1.6.2.js.gz",
+   "sha256": "bca4df12a28528e549a864df0f7e32396bb2360590f178d727439dfbcd8ca943",
+   "size": 655639,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/jjcos/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5763134940669279175",
+     "name": "JJCOS",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "cd5b78f5b6410d6558926a9a1fc989f3aaf8f729d0234e3da1ab3a046aa85cd2",
+   "unpacked_size": 1970430
+  },
+  {
+   "name": "Joymii Hub",
+   "pkg": "eu.kanade.tachiyomi.extension.all.joymiihub",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.joymiihub-1.6.5.js.gz",
+   "sha256": "37958b6b7e2ced93262fc7bf7aba48d66ff4d9ba9d09c15c11bb9ac210c27d7c",
+   "size": 636527,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/joymiihub/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8421979328901634475",
+     "name": "Joymii Hub",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "17e0ff74bdb0ebdad664aae3a8519534886afbce8ea20f5304d1cde551b526c1",
+   "unpacked_size": 1923739
+  },
+  {
+   "name": "Junmeitu",
+   "pkg": "eu.kanade.tachiyomi.extension.all.junmeitu",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.junmeitu-1.6.1.js.gz",
+   "sha256": "13468f30c3a5d3f29e16834c8feed478488849615dfac2be35e82d2321a733e9",
+   "size": 642534,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/junmeitu/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4721197766605490540",
+     "name": "Junmeitu",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "ce96084930cb345c89a72f50d683d1557f66e325fd5ae0dd2fab507dae575b94",
+   "unpacked_size": 1942426
+  },
+  {
+   "name": "Kemono",
+   "pkg": "eu.kanade.tachiyomi.extension.all.kemono",
+   "version": "1.6.6",
+   "code": 106006,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.kemono-1.6.6.js.gz",
+   "sha256": "fc8527b637658f4d6334e27e55f1dce277cc6b2c64b4e8f75b2770d84bb3ea30",
+   "size": 715151,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/lib-multisrc/kemono/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2011050813940802605",
+     "name": "Kemono",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "1c537510b7d5c2440fea7fd1a0330c787269d23d836db9c297a9eff9b8f7380c",
+   "unpacked_size": 2158740
+  },
+  {
+   "name": "Kiutaku",
+   "pkg": "eu.kanade.tachiyomi.extension.all.kiutaku",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.kiutaku-1.6.1.js.gz",
+   "sha256": "b975ab95577480401306882c33e74023b9aeb4a983d884319419ed775dc75826",
+   "size": 590892,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kiutaku/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3040035304874076216",
+     "name": "Kiutaku",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "9a011f6085eac4d03d4c694ac0e67703625700361ce915f40e1b8a06d800d6f0",
+   "unpacked_size": 1790599
+  },
+  {
+   "name": "Koakuma",
+   "pkg": "eu.kanade.tachiyomi.extension.all.koharu",
+   "version": "1.6.6",
+   "code": 106006,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.koharu-1.6.6.js.gz",
+   "sha256": "fdffac1a9ad6e6b3340826f0c5080e5b314a8950c0f760f9db0b19e8247dbaf4",
+   "size": 659088,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/koakuma/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3316011145205393483",
+     "name": "Koakuma",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "247b4defd36f74ae96e3cd27dea3df3e12435a23d0f4f2fdf78088cbcd78087d",
+   "unpacked_size": 1976026
+  },
+  {
+   "name": "Kusowanka",
+   "pkg": "eu.kanade.tachiyomi.extension.all.kusowanka",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.extension.all.kusowanka-1.6.1.js.gz",
+   "sha256": "ea0e17824493b7ea4d97fc73284ccf541c022ea0718473a6f1cfcdebef7c2514",
+   "size": 614501,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kusowanka/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2174847726253593532",
+     "name": "Kusowanka",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "0912017241c12044d19e58f13f8fee1c4f8969cb56c7f90a86ffcfefac8dd413",
+   "unpacked_size": 1851481
   },
   {
    "name": "Jable",
@@ -1164,6 +3563,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "4eae9b0551904902fc2b9341179db9e92da4b22cddd555bf9ac2e986b6e968e9",
    "unpacked_size": 1641200
+  },
+  {
+   "name": "Hanime1.me",
+   "pkg": "eu.kanade.tachiyomi.animeextension.zh.hanime1",
+   "version": "14.8",
+   "code": 8,
+   "lang": "zh",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-7/eu.kanade.tachiyomi.animeextension.zh.hanime1-14.8.js.gz",
+   "sha256": "21825895d4cc451ed77abcf628e49d86bc3f624757bfb07bf9c858b01091d1ea",
+   "size": 526101,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.zh.hanime1.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2853734405579058222",
+     "name": "Hanime1.me",
+     "lang": "zh"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "zh"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.8",
+   "encoding": "gzip",
+   "unpacked_sha256": "b3075875f68f04d3de6bffa4c4cdf62b9417fba993e51f7e3c68d44c9e6b6523",
+   "unpacked_size": 1614265
   },
   {
    "name": "E-Hentai",

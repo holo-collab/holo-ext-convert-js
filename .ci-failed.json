@@ -28,5 +28,11 @@
   "converter": "2d0f9083015b",
   "detail": "java.net.Authenticator; java.net.CookieManager; javax.net.ssl.HttpsURLConnection; java.net.URL.openConnection",
   "version": "14.22"
+ },
+ "eu.kanade.tachiyomi.extension.all.kagane": {
+  "category": "module_trap",
+  "converter": "2d0f9083015b",
+  "detail": "sources: the extension didn't answer within 60 s",
+  "version": "1.6.43"
  }
 }
