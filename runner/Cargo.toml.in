@@ -1,0 +1,16 @@
+[package]
+name = "holo-check"
+version = "0.1.0"
+edition = "2024"
+description = "Loads a converted extension module with the app's interpreter crate and runs a few commands"
+publish = false
+
+[dependencies]
+# The app's interpreter crate. `holo-convert setup` writes Cargo.toml from this file, putting the
+# location of the app's crates/ext-wasm folder (from the settings) in place of @APP_CRATE@.
+holo-ext-wasm = { path = "@APP_CRATE@", features = ["quickjs"] }
+log = "0.4"
+serde_json = "1"
+sha2 = "0.10"
+
+[workspace]

@@ -1,0 +1,47 @@
+holo-ext-convert
+Copyright 2026 the holo-collab contributors
+Licensed under the Apache License, Version 2.0 (see LICENSE). This applies to the converter tools, the
+stand-in sources under shim/ and the tests.
+
+THE CONVERTED MODULES
+---------------------
+The WebAssembly modules published next to this repository are converted copies of Android extensions for
+Mihon-style readers and Aniyomi-style players. They are NOT the original files. For each module this tool:
+
+  - takes the extension package (apk, or the jar the repository publishes) unchanged from its upstream repository,
+  - rewrites some of its method calls (tools/Patcher.java) so that they use classes this project supplies,
+  - compiles it, together with the stand-in classes in shim/ and the libraries named below, to WebAssembly.
+
+So every module is a changed copy of the upstream extension. The changes are made by this tool; the extension's
+own logic is not edited by hand. Each release lists, for every module, the upstream extension name and version.
+
+Upstream extension sources and their licence (as stated in each repository's top-level LICENSE file when this
+notice was written):
+
+  Manga extensions:  github.com/keiyoushi/extensions-source   Apache License, Version 2.0
+  Anime extensions:  github.com/yuzono/anime-extensions       Apache License, Version 2.0
+
+The full text of the Apache License, Version 2.0 is in the file LICENSE of this repository and is the text that
+applies to those upstream extensions. Their copyright notices stay with their authors. Not verified: licence
+headers inside single source files of the upstream repositories, and the licences of libraries an individual
+extension brings along inside its own package.
+
+THIRD-PARTY PARTS THAT ARE COMPILED INTO EVERY MODULE
+-----------------------------------------------------
+Named from the build files and from what is generally known about these projects; the licence texts of the
+libraries themselves were not re-read for this notice and should be checked before a release.
+
+  TeaVM (class library and C runtime)        Apache-2.0
+  Kotlin standard library                    Apache-2.0
+  kotlinx.serialization, kotlinx.coroutines  Apache-2.0
+  OkHttp, Okio                               Apache-2.0
+  jsoup                                      MIT
+  RE2/J                                      BSD-3-Clause
+  Google Brotli decoder (org.brotli:dec)     MIT
+  WASI libc (from the WASI SDK)              a mix of Apache-2.0 with LLVM exception, MIT and BSD parts
+  Public Suffix List (embedded in the        MPL-2.0 (the list's own licence)
+    OkHttp stand-in)
+
+Gradle, dex2jar and the WASI SDK compiler are tools used while building; they are not part of a module.
+The check runner uses the Holo Manga app's WebAssembly interpreter crate; it is a tool of this repository and
+is not part of a module.

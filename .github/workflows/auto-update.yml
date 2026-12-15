@@ -1,0 +1,134 @@
+name: Auto-update converted JS extensions
+
+on:
+  schedule:
+    # Check upstream extension sources every 6 hours
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      full_rebuild:
+        description: 'Rebuild all modules instead of only upstream changes'
+        required: false
+        type: boolean
+        default: false
+      retry_failed:
+        description: 'Retry packages that failed with this converter version'
+        required: false
+        type: boolean
+        default: false
+      pkgs:
+        description: 'Optional comma-separated package names to rebuild'
+        required: false
+        type: string
+        default: ''
+      limit:
+        description: 'Optional max number of extensions to convert in this run (0 = no limit)'
+        required: false
+        type: string
+        default: '0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update-js
+  cancel-in-progress: false
+
+jobs:
+  check-upstream:
+    runs-on: ubuntu-latest
+    outputs:
+      has_changes: ${{ steps.diff.outputs.has_changes }}
+      convert_count: ${{ steps.diff.outputs.convert_count }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure CI settings
+        run: |
+          cat <<'EOF' > settings.json
+          {"min_free_gb": 2, "gradle_offline": false, "jobs": 4}
+          EOF
+      - name: Diff upstream extension indexes against repo branch
+        id: diff
+        run: |
+          ARGS=""
+          [ "${{ inputs.full_rebuild }}" = "true" ] && ARGS="$ARGS --full-rebuild"
+          [ "${{ inputs.retry_failed }}" = "true" ] && ARGS="$ARGS --retry-failed"
+          [ -n "${{ inputs.pkgs }}" ] && ARGS="$ARGS --pkgs ${{ inputs.pkgs }}"
+          [ "${{ inputs.limit || '0' }}" != "0" ] && ARGS="$ARGS --limit ${{ inputs.limit }}"
+          python3 tools/ci_update.py check $ARGS
+
+  convert-and-publish:
+    needs: check-upstream
+    if: ${{ needs.check-upstream.outputs.has_changes == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: convert
+          fetch-depth: 0
+
+      - uses: actions/checkout@v4
+        with:
+          repository: holo-collab/holo-manga
+          ref: feat/ios-jsc-extensions
+          path: holo-manga
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /usr/local/.ghcup || true
+          df -h
+
+      - name: Cache converter tools, Gradle, and holo-check runner
+        uses: actions/cache@v4
+        with:
+          path: |
+            convert/work/tools
+            convert/runner/target
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: holoconv-${{ hashFiles('convert/tools/Patcher.java', 'convert/shim/conv/**', 'convert/runner/Cargo.toml.in', 'holo-manga/crates/ext-wasm/**', 'holo-manga/crates/securedns/**') }}
+          restore-keys: |
+            holoconv-
+
+      - name: Configure settings.json & bootstrap tools
+        working-directory: convert
+        run: |
+          cat <<EOF > settings.json
+          {
+            "app_crate": "$GITHUB_WORKSPACE/holo-manga/crates/ext-wasm",
+            "min_free_gb": 2,
+            "gradle_offline": false,
+            "jobs": 4
+          }
+          EOF
+          ./holo-convert setup
+
+      - name: Convert changed extensions and publish release + repo index
+        working-directory: convert
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ARGS=""
+          [ "${{ inputs.full_rebuild }}" = "true" ] && ARGS="$ARGS --full-rebuild"
+          [ "${{ inputs.retry_failed }}" = "true" ] && ARGS="$ARGS --retry-failed"
+          [ -n "${{ inputs.pkgs }}" ] && ARGS="$ARGS --pkgs ${{ inputs.pkgs }}"
+          [ "${{ inputs.limit || '0' }}" != "0" ] && ARGS="$ARGS --limit ${{ inputs.limit }}"
+          python3 tools/ci_update.py run --owner holo-collab --repo-name holo-ext-convert-js --really --jobs 4 --max-minutes 280 $ARGS

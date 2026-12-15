@@ -1,0 +1,14 @@
+work/
+out/
+runner/target/
+settings.json
+REPORT.md
+__pycache__/
+runner/Cargo.toml
+runner/Cargo.lock
+work2/
+out2/
+REPORT2.md
+REPORT3.md
+REPORT4.md
+PUBLISHING.md

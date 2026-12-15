@@ -1,0 +1,32 @@
+# Sources that did not answer in the 2026-12 census pass (network error, 404 or 5xx on the first list request).
+# One pass is a hint, not proof: re-check before removing for good. Left out of the published lists; named in dead.md of the staging folder.
+# format: package  # what was seen
+eu.kanade.tachiyomi.animeextension.ar.anime4up  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.ar.animeiat  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.ar.animelek  # error: HTTP error 522
+eu.kanade.tachiyomi.animeextension.ar.okanime  # error: HTTP error 525
+eu.kanade.tachiyomi.animeextension.de.movie4k  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.en.animetake  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.en.aniwaves  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.en.kayoanime  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.en.onetwothreeanime  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.en.senshi  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.es.animebum  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.es.animeonlineninja  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.es.cuevanach  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.es.doramasflix  # error: HTTP error 502
+eu.kanade.tachiyomi.animeextension.es.flixlatam  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.es.lamovie  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.es.tiodonghua  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.fr.animevostfr  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.fr.empirestreaming  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.fr.mykdrama  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.fr.otakufr  # error: HTTP error 522
+eu.kanade.tachiyomi.animeextension.fr.voircartoon  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.id.kuronime  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.it.aniplay  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.pt.doramogo  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.pt.meusanimes  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.tr.tranimeizle  # error: HTTP error 404
+eu.kanade.tachiyomi.animeextension.zh.anime1  # error: host: network error for <address>
+eu.kanade.tachiyomi.animeextension.zh.xiaoxintv  # error: HTTP error 404
