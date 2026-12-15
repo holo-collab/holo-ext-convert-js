@@ -6393,6 +6393,1607 @@
    "unpacked_size": 2048780
   },
   {
+   "name": "YSK Comics",
+   "pkg": "eu.kanade.tachiyomi.extension.all.yskcomics",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.all.yskcomics-1.6.3.js.gz",
+   "sha256": "9be4a60c90d551f22e0062ce1608be85bcf9a9110afd415cc68e9feb41865eda",
+   "size": 608769,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yskcomics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9170389107417152397",
+     "name": "YSK Comics",
+     "lang": "ar"
+    },
+    {
+     "id": "177448809266948921",
+     "name": "YSK Comics",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "13400f878e9373e9555c31d02a813f65764dcc8e3a62deaa5a56c7012774ceea",
+   "unpacked_size": 1836334
+  },
+  {
+   "name": "ZealPlane",
+   "pkg": "eu.kanade.tachiyomi.extension.all.zealplane",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.all.zealplane-1.6.0.js.gz",
+   "sha256": "9f4103efd7b672c8a9d6fd2464ccd7738d6b3784a9bf9c83c07bc90cec01d1c5",
+   "size": 610184,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/zealplane/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1110833543886426521",
+     "name": "ZealPlane",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "58cf92196560a51621373e6ece7fd78b66381bb2f01aa866b61b279d2691c30f",
+   "unpacked_size": 1839647
+  },
+  {
+   "name": "Alkhariqun",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.alkhariqun",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.alkhariqun-1.6.0.js.gz",
+   "sha256": "2de0ab76476fe9ea0953606c6e5fa597d0742d754b3df864219aebfe05589588",
+   "size": 687567,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/alkhariqun/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7404661068058856786",
+     "name": "Alkhariqun",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "d00d494f372a195067df269ba2c1e65a0a945c965095632e24189e0fda9ba5c3",
+   "unpacked_size": 2076173
+  },
+  {
+   "name": "Anyone Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.anyonemanga",
+   "version": "1.6.66",
+   "code": 106066,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.anyonemanga-1.6.66.js.gz",
+   "sha256": "5ea72f08f742e39093d6c9d90bb84503100b319504638f97ee78c5f9991f0ec3",
+   "size": 713062,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/anyonemanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2056490261402651047",
+     "name": "Anyone Manga",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.66",
+   "encoding": "gzip",
+   "unpacked_sha256": "46d0f8bba2ebacaf271ac13b3e7fba8c7ecb333f77ea5049c8fa871a81427201",
+   "unpacked_size": 2143647
+  },
+  {
+   "name": "Area Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.areamanga",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.areamanga-1.6.5.js.gz",
+   "sha256": "54f3af070a7a67891b99cc9aee36d2afe5537557c0ddeefcf5211d63587b2ab0",
+   "size": 690138,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/areamanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8112280317896333809",
+     "name": "أريا مانجا",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "f264646bf71c68dc5ebefc4d654b0fbe3d5f15fa25af8e580ea9dd6ec1348621",
+   "unpacked_size": 2082001
+  },
+  {
+   "name": "AriaToon",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.ariatoon",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.ariatoon-1.6.2.js.gz",
+   "sha256": "e062cb568fa2e1108a01662f6ef116a36bbc3d3e977e30cc847a6eccc9869550",
+   "size": 509778,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/ariatoon/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8156789703798131884",
+     "name": "AriaToon",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "8c32060014686f99fa352824e9f4173dacbb250d37416bd75d80b6702255241d",
+   "unpacked_size": 1524852
+  },
+  {
+   "name": "Azora",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.azora",
+   "version": "1.6.75",
+   "code": 106075,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.azora-1.6.75.js.gz",
+   "sha256": "94f3d87eac492061dafbf6b35d65077d9445edfa254de131f17c75a4ed4e2c36",
+   "size": 638035,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/azora/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2482399499047903203",
+     "name": "Azora",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.75",
+   "encoding": "gzip",
+   "unpacked_sha256": "33f719ea08a7ebdf8e5bbd510982a93eaf1b74905e197bde5e2b0db71420afab",
+   "unpacked_size": 1926444
+  },
+  {
+   "name": "ComicsGate",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.comicsgate",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.comicsgate-1.6.1.js.gz",
+   "sha256": "1b0d7a99e129dccc86d2990a1cdc70034132375035ea577866523373d6943403",
+   "size": 649397,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/comicsgate/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8305275160230214656",
+     "name": "ComicsGate",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "8db32f6c49ef99ddb2c2e9530624eda23566efe139b519798f9a05d9b088dae9",
+   "unpacked_size": 1949862
+  },
+  {
+   "name": "Comic Verse",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.comicverse",
+   "version": "1.6.24",
+   "code": 106024,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.comicverse-1.6.24.js.gz",
+   "sha256": "f50e575d17c6570c67e03afa3a663578a144d111281b68dc0409bf2f200d239d",
+   "size": 679510,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/comicverse/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7487319247633385575",
+     "name": "Comic Verse",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.24",
+   "encoding": "gzip",
+   "unpacked_sha256": "e3ede30cdc7d0a8c05c3bbdece65e9ccd2d32241f6032994341fa3adbe7c8eee",
+   "unpacked_size": 2045118
+  },
+  {
+   "name": "Despair Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.despairmanga",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.despairmanga-1.6.3.js.gz",
+   "sha256": "f9109d48bd5488477ada26ee0ac3bc7b5db493d24d4ac36f068fab1dfdf9b0b5",
+   "size": 518868,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/despairmanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "886527590434722171",
+     "name": "Despair Manga",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "be5c35b53d12b8353c6af66fb0da27fc22b9987825e0d2b1ae3c729a26b5590e",
+   "unpacked_size": 1555350
+  },
+  {
+   "name": "Detective Conan Ar",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.detectiveconanar",
+   "version": "1.6.68",
+   "code": 106068,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.detectiveconanar-1.6.68.js.gz",
+   "sha256": "92f256cc805339857a11cb8c07b591cb451a720fa3afef04ddf72538fa56676c",
+   "size": 713578,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/detectiveconanar/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5702082694566979718",
+     "name": "شبكة كونان العربية",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.68",
+   "encoding": "gzip",
+   "unpacked_sha256": "89fe20ab61ce003e30ab6dc2979df155b353bbc13718f24142964f728cfbb858",
+   "unpacked_size": 2143302
+  },
+  {
+   "name": "Dilar",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.dilar",
+   "version": "1.6.23",
+   "code": 106023,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.dilar-1.6.23.js.gz",
+   "sha256": "1079d91eade76990dd0026f810606c4dbedd1adc002d85b193aaf8ce088fdf44",
+   "size": 551947,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/dilar/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7634600808243438399",
+     "name": "Dilar",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.23",
+   "encoding": "gzip",
+   "unpacked_sha256": "a76ed36b591403393f8e68af1d7f9a88fa12a622ccd813b0a0b8437260c41dde",
+   "unpacked_size": 1655551
+  },
+  {
+   "name": "Duskoryvile",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.duskoryvile",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.duskoryvile-1.6.2.js.gz",
+   "sha256": "2941932b171c61e65c6511972b28cc72376ec481ca40b2ffee3ad8354f3516df",
+   "size": 634564,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/duskoryvile/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4544396460505163576",
+     "name": "Duskoryvile",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "4cbfe13d909e4a96d363b90bbc95ec8ce63ff957ce81af0a4754faa23c05b229",
+   "unpacked_size": 1917443
+  },
+  {
+   "name": "EShadow",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.eshadow",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.eshadow-1.6.2.js.gz",
+   "sha256": "6f94e95824f1f0ac05d6e09ff0e2a5d3736c65fa6c6f1beca9248d376ff6af30",
+   "size": 519350,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/eshadow/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8617573161604126293",
+     "name": "EShadow",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "7eebfd29e4b3535449582f5bcee8df31a7a0435da790d706b6a2d947718abc0e",
+   "unpacked_size": 1556501
+  },
+  {
+   "name": "Hijala",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.hijala",
+   "version": "1.6.6",
+   "code": 106006,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.hijala-1.6.6.js.gz",
+   "sha256": "212122d8fbf518cfe993c43d4d4dfe2eee50be7ab1a184d79ca56f827bc10932",
+   "size": 694956,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hijala/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "917436262447415426",
+     "name": "Hijala",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "9a4a8fce65071d926accf180fcd9eee262ca17a317e0badf855a5b9584f1b98f",
+   "unpacked_size": 2096451
+  },
+  {
+   "name": "HizoManga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.hizomanga",
+   "version": "1.6.66",
+   "code": 106066,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.hizomanga-1.6.66.js.gz",
+   "sha256": "f58ed8c238a52e3ae282cbb2f782fff3c0fa8a0960b1ab3aa3ea1522fb3fcb4f",
+   "size": 713506,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hizomanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4177563748162518441",
+     "name": "Hizo Manga",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.66",
+   "encoding": "gzip",
+   "unpacked_sha256": "2bc37e48ca44be017f1afbfa14726c1f35bfae061b3ea693ed34e16659fbccc0",
+   "unpacked_size": 2143424
+  },
+  {
+   "name": "Kawii Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.kawiimanga",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.kawiimanga-1.6.5.js.gz",
+   "sha256": "b05fb1abe1f0eaccdeb0bdd311079739202e1e6a944243443a0fcabf77bf71d1",
+   "size": 553790,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/kawiimanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5037404094705788694",
+     "name": "Kawii Manga",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "813321b1cf9fed78c99cd7244115b7851e773888f1ac8c4778d0fb81df9729ec",
+   "unpacked_size": 1649057
+  },
+  {
+   "name": "Lava Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.lavascans",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.lavascans-1.6.3.js.gz",
+   "sha256": "0637b8413e13ad9abdb40f77265b515ef5072970088208947b9399b4b3e82d91",
+   "size": 693991,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/lavascans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3209001028102012989",
+     "name": "Lava Scans",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "19e5dea56cfdd15d851a8383932607dfeca9421b48618e2339a29688a37723bb",
+   "unpacked_size": 2095233
+  },
+  {
+   "name": "Loner Translations",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.lonertranslations",
+   "version": "1.6.20",
+   "code": 106020,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.lonertranslations-1.6.20.js.gz",
+   "sha256": "0aaf83e34978afe37a51735f22fdc6bdce777ed76357efcf584d61d4dd9c1659",
+   "size": 679290,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/lonertranslations/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "323105186892383931",
+     "name": "Loner Translations",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.20",
+   "encoding": "gzip",
+   "unpacked_sha256": "b8e0fe844506bd8ce49b05f5709b0dff0e9ff372ee03a881bd291ab2e9469e54",
+   "unpacked_size": 2044749
+  },
+  {
+   "name": "3asq",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.manga3asq",
+   "version": "1.6.70",
+   "code": 106070,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.manga3asq-1.6.70.js.gz",
+   "sha256": "faeb7ec3cc9cb347aa7d03209ccada93db6922678926beba5b0838f9aecc01e7",
+   "size": 714175,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/manga3asq/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1073624495230267708",
+     "name": "مانجا العاشق",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.70",
+   "encoding": "gzip",
+   "unpacked_sha256": "8c2eb54b339c02cc890438cffe4c4e86468357387a3c990a58c05fe719355de2",
+   "unpacked_size": 2146454
+  },
+  {
+   "name": "Manga Ai Land",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangaailand",
+   "version": "1.6.20",
+   "code": 106020,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangaailand-1.6.20.js.gz",
+   "sha256": "be652ddd253abea4d6638fac2b6522f0d96c5bc63d14f9eb7638c0628bc5176f",
+   "size": 679238,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaailand/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7109397520501699498",
+     "name": "Manga Ai Land",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.20",
+   "encoding": "gzip",
+   "unpacked_sha256": "ebc81f9c49ffe43b0372244579527bedfc55c20ac9bca0e74c1750043ac8515e",
+   "unpacked_size": 2044503
+  },
+  {
+   "name": "MangaAR",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangaar",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangaar-1.6.2.js.gz",
+   "sha256": "12bf008d52eff316c80698dcb19bdf4f317879b1333912a7432ee5130a497a86",
+   "size": 533975,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaar/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "262751737011215494",
+     "name": "مانغا عربي",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "581fbd41d6788f8870ea1e263cf6edb5df898f716b2606fce0ebd2bdf4135b67",
+   "unpacked_size": 1605894
+  },
+  {
+   "name": "MangaCloud",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangacloud",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangacloud-1.6.3.js.gz",
+   "sha256": "372fe68a11b13f086dee5f0cb6a451fa67270c57a256423c00841899b037176f",
+   "size": 535339,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangacloud/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1630897072449336068",
+     "name": "MangaCloud",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "68b97b329f15becafae532934cdaaf5f451e453c9e5145d554b88997fc715ea1",
+   "unpacked_size": 1607964
+  },
+  {
+   "name": "MangaDar",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangadar",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangadar-1.6.3.js.gz",
+   "sha256": "ba27e644ff2334748819dabd669f4a48f849c7bf315c92fe67086fd29fe013af",
+   "size": 617729,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangadar/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3975276517041363504",
+     "name": "MangaDar",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "3777734a13ec2d9edef397faaaaafc2de6241aa2e0a12f5303d9ee67fdf0cb68",
+   "unpacked_size": 1860584
+  },
+  {
+   "name": "Mangalek",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangalek",
+   "version": "1.6.80",
+   "code": 106080,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangalek-1.6.80.js.gz",
+   "sha256": "c77c43a8735f09661b9dda0f699859ffbaba6f8259b2fba7ee220e0a31734c58",
+   "size": 723628,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangalek/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "918460697583900080",
+     "name": "مانجا ليك",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.80",
+   "encoding": "gzip",
+   "unpacked_sha256": "39779d11f76f6f2e67db2cfff7dec46248536ac12590ab2764be3b3a5bcde012",
+   "unpacked_size": 2174783
+  },
+  {
+   "name": "Mangalink",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangalink",
+   "version": "1.6.70",
+   "code": 106070,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangalink-1.6.70.js.gz",
+   "sha256": "d5f4bab7f44e959cf5a4041833e6b1e4e6f6c8569cc2b9a8973edde3b258f9d2",
+   "size": 714835,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangalink/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3568795724496898351",
+     "name": "مانجا لينك",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.70",
+   "encoding": "gzip",
+   "unpacked_sha256": "9cc461ef5fb3fcc3b6c3ddaf49ac053b6edbcd863662e8abed9a58ad63af2054",
+   "unpacked_size": 2147003
+  },
+  {
+   "name": "MangaLionz",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangalionz",
+   "version": "1.6.70",
+   "code": 106070,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangalionz-1.6.70.js.gz",
+   "sha256": "af1a0d0b53a974084d30fbd503e5a7a185540fc44f01a932a238c8b844a9bc66",
+   "size": 713463,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangalionz/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2589550143244611118",
+     "name": "MangaLionz",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.70",
+   "encoding": "gzip",
+   "unpacked_sha256": "a3e00466e2eeed2d6ad0321032dad4ec2614a02f5149487a52625be999096495",
+   "unpacked_size": 2143197
+  },
+  {
+   "name": "Manga Origin",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangaorigin",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangaorigin-1.6.1.js.gz",
+   "sha256": "05e9513c740a0d10b35292b946a7364d5771bc75d9389aa8aeb199e32e911da9",
+   "size": 627736,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaorigin/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4359631801518093704",
+     "name": "Manga Origin",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "4397ddb7deb6f9396f552ffe58ec2f47ed70a03d767e85d68a7963067516e3c6",
+   "unpacked_size": 1897736
+  },
+  {
+   "name": "MangaSpark",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangaspark",
+   "version": "1.6.74",
+   "code": 106074,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangaspark-1.6.74.js.gz",
+   "sha256": "d27fc76cd2fb080e9257984e0f9681d7561b44129ad3cc2fd307ec599b5cbd35",
+   "size": 720228,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaspark/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2436176998646301840",
+     "name": "MangaSpark",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.74",
+   "encoding": "gzip",
+   "unpacked_sha256": "ef02d340e7a5e66308226757406ad13dc35e8b9df3ea3626c7feadc5b110a042",
+   "unpacked_size": 2163526
+  },
+  {
+   "name": "Manga Starz",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangastarz",
+   "version": "1.6.76",
+   "code": 106076,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangastarz-1.6.76.js.gz",
+   "sha256": "637e32ba582a559f5ea0ed6a087d44c84559f144adeb8224179017a9237af149",
+   "size": 721727,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangastarz/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6058166507489091982",
+     "name": "Manga Starz",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.76",
+   "encoding": "gzip",
+   "unpacked_sha256": "99120dbc335d6c91fa129e03d549cecfb2d997e770d7cfb1fef814362c494efa",
+   "unpacked_size": 2168284
+  },
+  {
+   "name": "MangaSwat",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangaswat",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangaswat-1.6.65.js.gz",
+   "sha256": "83730428c5f77026ee215ad760ca987701d07a766e1f3b915c8a281ce40ab2e5",
+   "size": 534496,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaswat/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7657007209499352344",
+     "name": "MangaSwat",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "c108c9e16b18c08508967996a9dc7db053c78cd8343f0c5233acac220c83ee5a",
+   "unpacked_size": 1603769
+  },
+  {
+   "name": "Manga Tales",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangatales",
+   "version": "1.6.6",
+   "code": 106006,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangatales-1.6.6.js.gz",
+   "sha256": "b154b9f1c8397cb5b82e34e549bc75080ae7f6060e9e0c688d081b79661eecb3",
+   "size": 574036,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangatales/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5218550345649535189",
+     "name": "Manga Tales",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "1d68b82610ab361dce51abb15f1f9b69dad27053ed6a6d3f58f3a7abadb98f06",
+   "unpacked_size": 1734865
+  },
+  {
+   "name": "MangaTek",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangatek",
+   "version": "1.6.16",
+   "code": 106016,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangatek-1.6.16.js.gz",
+   "sha256": "b9cb99729663204d96322d9ffe936ad8c80d2486f81869dc2ab013a9936f6f75",
+   "size": 704827,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangatek/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1011491016492324749",
+     "name": "MangaTek",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.16",
+   "encoding": "gzip",
+   "unpacked_sha256": "19b7c21ec471e3455e5e3508fb817f4fa86a08e45496a4b19e548b9f77ce52f6",
+   "unpacked_size": 2138703
+  },
+  {
+   "name": "MangaTik",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangatik",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangatik-1.6.2.js.gz",
+   "sha256": "341470987ceb587a731c59e0f7dc6ec9781414b78203b7837ad94feefe28f4a0",
+   "size": 658197,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangatik/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7080835850401649994",
+     "name": "MangaTik",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "1adb65e923256288798ab92d316a771afb4a98e5d93d478914c2da1b5a0a2d00",
+   "unpacked_size": 1979422
+  },
+  {
+   "name": "MangaTime",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangatime",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangatime-1.6.3.js.gz",
+   "sha256": "f86972fc354daad3e88c9797aac349b5c4a1723241f2ffc61a0052742c3af910",
+   "size": 520449,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangatime/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "215553151312092548",
+     "name": "MangaTime",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "9d3d6f6a48a3be57790970d6a064277cb947c11445f0bbdd0c0ccd828dc0f67c",
+   "unpacked_size": 1558402
+  },
+  {
+   "name": "MangaTuk",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangatuk",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangatuk-1.6.1.js.gz",
+   "sha256": "7f4c6750284684a0d37a31859c2ab77c7702b6a0ebf1de1acd27c1a0fd9dcac8",
+   "size": 509451,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangatuk/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6924751245735287034",
+     "name": "MangaTuk",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "2c8dffa7b70a3a6eb399bd1ff817df27120839ec4eef2f49d450112034d0d099",
+   "unpacked_size": 1524236
+  },
+  {
+   "name": "Manhatok",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.manhatok",
+   "version": "1.6.21",
+   "code": 106021,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.manhatok-1.6.21.js.gz",
+   "sha256": "f0bd3c49070514aca0986748030fe8f0f9eed711301ae509d66e5ada31a34fa1",
+   "size": 681601,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/manhatok/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "743599002989616408",
+     "name": "Manhatok",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.21",
+   "encoding": "gzip",
+   "unpacked_sha256": "b2e7925732560b458dc50835fc119828f9bcd87fb66b308467a191250f793afc",
+   "unpacked_size": 2052976
+  },
+  {
+   "name": "Murim",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.murim",
+   "version": "1.6.22",
+   "code": 106022,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.murim-1.6.22.js.gz",
+   "sha256": "10639f73bc2948e2fe064d3e08d0a9eefae9fd88378d9f631f3de5f0684ca851",
+   "size": 681654,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/murim/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4966914277555229831",
+     "name": "Murim",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.22",
+   "encoding": "gzip",
+   "unpacked_sha256": "9067c91235ca431dafc7cd1b2a2d3237ec78783990cb65b4e7f6f0bc285178db",
+   "unpacked_size": 2053100
+  },
+  {
+   "name": "Niji Translations",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.nijitranslations",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.nijitranslations-1.6.65.js.gz",
+   "sha256": "a2243b47cff4f951db52568b8fe3ab478183c141d514dc776c22ed4fbf914279",
+   "size": 713522,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/nijitranslations/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2102294221965772686",
+     "name": "Niji Translations",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "3c3c6fe36659cb5598fefc92c91106b7b2a1c7d45bffa51da901442825351d45",
+   "unpacked_size": 2143263
+  },
+  {
+   "name": "Oduto",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.oduto",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.oduto-1.6.2.js.gz",
+   "sha256": "128a107c8979cf24047a96be915fb48146b1f9f59cc70bff58bd9a9afa0bfe1c",
+   "size": 615230,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/oduto/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1862668423724227387",
+     "name": "Oduto",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "5f0ee0dbb4af572776675160d87aa19a93d139a37b92567b1835edf6506c9b88",
+   "unpacked_size": 1852537
+  },
+  {
+   "name": "Onma",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.onma",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.onma-1.6.3.js.gz",
+   "sha256": "e6983cf57939ee6f108a891846bee1545923a7ac40474ef1de6fac85381cac8f",
+   "size": 691524,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/onma/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "335499577904379512",
+     "name": "مانجا اون لاين",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "502e2d67241cdecb0b6e2254fbbc3ae894396212c94fcd3966e3b7d93cd2135a",
+   "unpacked_size": 2085650
+  },
+  {
+   "name": "Peach BL",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.peachbl",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.peachbl-1.6.2.js.gz",
+   "sha256": "2d299e6878b6111a0ad665203ba19d6c5a025c2e21e003b288b40f4453c40b0e",
+   "size": 688463,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/peachbl/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1091157818486681267",
+     "name": "Peach BL",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "9bb80555a5e7b19852b6243099014a95bd3f50d1dd592c056b3fca6046456df1",
+   "unpacked_size": 2078483
+  },
+  {
+   "name": "ProComic",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.procomic",
+   "version": "1.6.13",
+   "code": 106013,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.procomic-1.6.13.js.gz",
+   "sha256": "9cf1fe502fa52935d7e59039bce6c3b9f634b35c6a6f73c35cbf02a1dd235fbd",
+   "size": 632365,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/procomic/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8891921907305143070",
+     "name": "ProComic",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.13",
+   "encoding": "gzip",
+   "unpacked_sha256": "1d15fd5c9c8944d55216754d83e57598138053fc3fb24b3f8e47dd190ddf877e",
+   "unpacked_size": 1853292
+  },
+  {
+   "name": "REUO MANGA",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.reuomanga",
+   "version": "1.6.20",
+   "code": 106020,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.reuomanga-1.6.20.js.gz",
+   "sha256": "35725783277ebcf28af76f2115d6abf0d5ccec8b8b85acaf5264c1f6b250fc09",
+   "size": 681548,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/reuomanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1743225368606160379",
+     "name": "REUO MANGA",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.20",
+   "encoding": "gzip",
+   "unpacked_sha256": "b568a6bf9e2d1925bed1447258c5b377aec71cfabdaba9fd0d18fd2402fce63a",
+   "unpacked_size": 2050736
+  },
+  {
+   "name": "Rocks Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.rocksmanga",
+   "version": "1.6.61",
+   "code": 106061,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.rocksmanga-1.6.61.js.gz",
+   "sha256": "b62484bca638c4572a0bf2bf02762cff07823dcbbc8a46f382016cb9e70e0b21",
+   "size": 646329,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/rocksmanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3301038340499911137",
+     "name": "Rocks Manga",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.61",
+   "encoding": "gzip",
+   "unpacked_sha256": "ea52bd088bb93098897745be4aee20356c5e2eaf565a5c1dd0b6e3dd448bdc55",
+   "unpacked_size": 1953631
+  },
+  {
+   "name": "StellarSaber",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.stellarsaber",
+   "version": "1.6.36",
+   "code": 106036,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.stellarsaber-1.6.36.js.gz",
+   "sha256": "5800fde5da130a6a602064e0181face29bea8716a621260432fe305cb6b07400",
+   "size": 634830,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/stellarsaber/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2142158598125421915",
+     "name": "StellarSaber",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.36",
+   "encoding": "gzip",
+   "unpacked_sha256": "64231452234efbbc28a36a4b5c8de5742ff5159ecefdc72a0530fa086e268a64",
+   "unpacked_size": 1909346
+  },
+  {
+   "name": "Team X",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.teamx",
+   "version": "1.6.37",
+   "code": 106037,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.teamx-1.6.37.js.gz",
+   "sha256": "9d219c3a55b83fb15f5ba25faee1816e1fd119a36b4f1370d096beb70f3bccfe",
+   "size": 639779,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4110737012647435874",
+     "name": "Team X",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.37",
+   "encoding": "gzip",
+   "unpacked_sha256": "97859759899cf5b624fc779048d5fa8698d6cfa95b1c328e1e90eecafa2708b5",
+   "unpacked_size": 1931401
+  },
+  {
+   "name": "XSano Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.xsanomanga",
+   "version": "1.6.20",
+   "code": 106020,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.xsanomanga-1.6.20.js.gz",
+   "sha256": "2d6a188b606a9680b4ed64b654d2b8e01519c51786375fa2454bf3717a3ce5fc",
+   "size": 679502,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/xsanomanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6170348197605244575",
+     "name": "XSano Manga",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.20",
+   "encoding": "gzip",
+   "unpacked_sha256": "fa2269f7d1837b0a838139d9f8370730c6434a5840b03de455766876b64a85f2",
+   "unpacked_size": 2045069
+  },
+  {
+   "name": "Yokai",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.yokai",
+   "version": "1.6.22",
+   "code": 106022,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.yokai-1.6.22.js.gz",
+   "sha256": "0bf2a805f30fd7a2a5e95010013f3e980c583d1666f41b423441d77f62750e73",
+   "size": 679787,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/yokai/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4337506350787725909",
+     "name": "Yokai",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.22",
+   "encoding": "gzip",
+   "unpacked_sha256": "61648c7e171bea8ffe9c1645578b30a9abd41e9e82d4ed0ea8a172d9971c894d",
+   "unpacked_size": 2046783
+  },
+  {
+   "name": "Utsukushii",
+   "pkg": "eu.kanade.tachiyomi.extension.bg.utsukushii",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "bg",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.bg.utsukushii-1.6.3.js.gz",
+   "sha256": "8c82c3480f6653a4137464c17bbd4c00dbf2a280ca3dfb5ade5b48b08408d6ba",
+   "size": 691197,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/bg/utsukushii/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4406556873729219957",
+     "name": "Utsukushii",
+     "lang": "bg"
+    }
+   ],
+   "languages": [
+    "bg"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "eb72d2180c62497e7a79d5743b4e75d31b55768424271b8d6db51f5c4c9f94a8",
+   "unpacked_size": 2085222
+  },
+  {
+   "name": "Bangla Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.bn.banglamanga",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.bn.banglamanga-1.6.1.js.gz",
+   "sha256": "1e26a91db19b2cdc0637dc9e1974793f4f94130b9e52aa61fe9887d6c6c1aafe",
+   "size": 507964,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/bn/banglamanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2833015868140999166",
+     "name": "Bangla Manga",
+     "lang": "bn"
+    }
+   ],
+   "languages": [
+    "bn"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "85f3db617689e7272fba9ef2a8cbf75f3ac91bacdfadb2331fbbac4428028457",
+   "unpacked_size": 1520364
+  },
+  {
+   "name": "Fansubs.cat",
+   "pkg": "eu.kanade.tachiyomi.extension.ca.fansubscat",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ca",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ca.fansubscat-1.6.2.js.gz",
+   "sha256": "449fcc7728ca75c93cf75d8d9730161c66385c1e17e8c689d5b2c35ff2d6e1de",
+   "size": 507045,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ca/fansubscat/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3974404971892520732",
+     "name": "Fansubs.cat",
+     "lang": "ca"
+    }
+   ],
+   "languages": [
+    "ca"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "df3cbb2d3e7303bf2a61a6579097a132cecaadc97493141794b49c344eb8df27",
+   "unpacked_size": 1519347
+  },
+  {
+   "name": "Manga Boomers",
+   "pkg": "eu.kanade.tachiyomi.extension.cs.mangaboomers",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "cs",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.cs.mangaboomers-1.6.2.js.gz",
+   "sha256": "ef8e71b95d6f872907193e34c9b210a82a0fb69dd5507dfac35bfd1d775ad57a",
+   "size": 681988,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/cs/mangaboomers/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6514091602606681124",
+     "name": "Manga Boomers",
+     "lang": "cs"
+    }
+   ],
+   "languages": [
+    "cs"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "ebeb55a5e931be5790707b62da3ba94d0c6a2ed82650c46d02e9ca92cb903d52",
+   "unpacked_size": 2062811
+  },
+  {
+   "name": "Manga Tube",
+   "pkg": "eu.kanade.tachiyomi.extension.de.mangatube",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.de.mangatube-1.6.2.js.gz",
+   "sha256": "7e567c2d7d9d7cfd64df406db25ce2b80648756fa7f9955349b9535bbc961678",
+   "size": 559524,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/de/mangatube/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6851437974515624757",
+     "name": "Manga Tube",
+     "lang": "de"
+    }
+   ],
+   "languages": [
+    "de"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "f81f4683ca947a5218d669c3f407573a7dac759d9e59b960987a50cc9d3e17bf",
+   "unpacked_size": 1674479
+  },
+  {
+   "name": "OnePiece-Tube",
+   "pkg": "eu.kanade.tachiyomi.extension.de.onepiecetube",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.de.onepiecetube-1.6.1.js.gz",
+   "sha256": "7af2d2885c62d51e89528b69efc00d501f0b06a3158a58e840badb19c0a24ca7",
+   "size": 657884,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/de/onepiecetube/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6778522848114647271",
+     "name": "OnePiece-Tube",
+     "lang": "de"
+    }
+   ],
+   "languages": [
+    "de"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "f2c2e89e3d161a939cd25fa003d2e59088d03a10165371abff9c9f19f60f436c",
+   "unpacked_size": 1978395
+  },
+  {
    "name": "Aethon Webcomics",
    "pkg": "eu.kanade.tachiyomi.extension.en.aethonwebcomics",
    "version": "1.6.1",
@@ -6451,6 +8052,412 @@
    "unpacked_size": 2082104
   },
   {
+   "name": "AllManga",
+   "pkg": "eu.kanade.tachiyomi.extension.en.allanime",
+   "version": "1.6.32",
+   "code": 106032,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.allanime-1.6.32.js.gz",
+   "sha256": "9ae2181b1d807419f47b35ed03797c6818f883a9ee866cd92a4e4c5c1407f622",
+   "size": 664591,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/allanime/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4709139914729853090",
+     "name": "AllManga",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.32",
+   "encoding": "gzip",
+   "unpacked_sha256": "e70c0df96d637ad0b82add9a66cc2a683e4f30fa7e6668f5b7991fe749291be4",
+   "unpacked_size": 2008519
+  },
+  {
+   "name": "Alpha Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.en.alphamanga",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.alphamanga-1.6.4.js.gz",
+   "sha256": "d0edca835bd052d41208064280430b2d733a5e8b1915cea8f03e5ce003dd5f64",
+   "size": 661708,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/alphamanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "370653027333714265",
+     "name": "Alpha Manga",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "e1a6e3f85e2f5cedd344c3feb210d57fc98f2e36c931195be8383e7676fd137f",
+   "unpacked_size": 1990478
+  },
+  {
+   "name": "Aqua Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.en.aquamanga",
+   "version": "1.6.84",
+   "code": 106084,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.aquamanga-1.6.84.js.gz",
+   "sha256": "c01e8dcaab97d86a81f8713710890ab216b4d7843f32c8ad4ac23e1e13cb8a37",
+   "size": 710824,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/aquamanga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "626267698662819838",
+     "name": "Aqua Manga",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.84",
+   "encoding": "gzip",
+   "unpacked_sha256": "df0e1e487c30b5b29023febb1a67213cff2d92227dddc7df3ecde280aa0f3b3d",
+   "unpacked_size": 2136249
+  },
+  {
+   "name": "Arc-Relight",
+   "pkg": "eu.kanade.tachiyomi.extension.en.arcrelight",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.arcrelight-1.6.2.js.gz",
+   "sha256": "07cef0be8f4c276018e068ff73c48983b473021639ea0be67236cc7c2db42043",
+   "size": 507511,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/arcrelight/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6809555026902049727",
+     "name": "Arc-Relight",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "3644fab2495df4d8d3849c68058b1db6cdacd2d782d40147621ac50aa3f407d2",
+   "unpacked_size": 1520007
+  },
+  {
+   "name": "Arena Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.arenascans",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.arenascans-1.6.2.js.gz",
+   "sha256": "4f8db59aeb2ffdf5fcb7aa6bce7c8a335767796a1ff37160fb9ea4f7076fd7e6",
+   "size": 690000,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/arenascans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8861274191478178487",
+     "name": "Arena Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "f59d15570630ebf3df285a6d76a875bc6a6e28cd857dd231e719d38828f4895c",
+   "unpacked_size": 2082103
+  },
+  {
+   "name": "Arknights Comics",
+   "pkg": "eu.kanade.tachiyomi.extension.en.arknightscomics",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.arknightscomics-1.6.2.js.gz",
+   "sha256": "3438a477b242cb1774bfde910e881564a130f598abfed3563ab4909155d3cc5a",
+   "size": 600998,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/arknightscomics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5973713386239249589",
+     "name": "Arknights Comics",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "ded5815ab52e6641ee49e65bf8cf5a4e7931d5b212431ee55241f5848cb03135",
+   "unpacked_size": 1813026
+  },
+  {
+   "name": "SilentQuill",
+   "pkg": "eu.kanade.tachiyomi.extension.en.armageddon",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.armageddon-1.6.4.js.gz",
+   "sha256": "490c3182b530127ae337e78c73a796c32f8223dd988ec6a5aa38fd23ba914821",
+   "size": 637316,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/silentquill/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3696994059835859589",
+     "name": "SilentQuill",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "44565b620c129f0ab651da9008188b90be90c34afc0322f7751e6306901cc1c5",
+   "unpacked_size": 1922428
+  },
+  {
+   "name": "Art Lapsa",
+   "pkg": "eu.kanade.tachiyomi.extension.en.artlapsa",
+   "version": "1.6.40",
+   "code": 106040,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.artlapsa-1.6.40.js.gz",
+   "sha256": "a4f162c6ed19291c86acbf13c536db749ba29a6733039b0350a01427fd30dbec",
+   "size": 685280,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/artlapsa/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "734404203508686053",
+     "name": "Art Lapsa",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.40",
+   "encoding": "gzip",
+   "unpacked_sha256": "3032caf6b366c691036698892f9045a41adc4cd3a9045b89eeeff4a1e3c4eeb4",
+   "unpacked_size": 2069733
+  },
+  {
+   "name": "Vortex Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.arvenscans",
+   "version": "1.6.91",
+   "code": 106091,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.arvenscans-1.6.91.js.gz",
+   "sha256": "3ce15c58f67f31bd0d880537359b25ca27ab8a27be4c2507b539d078ac67ebbf",
+   "size": 638030,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/vortexscans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2559570015828016575",
+     "name": "Vortex Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.91",
+   "encoding": "gzip",
+   "unpacked_sha256": "5c948ba3d5c18f6f9000e4f7c2ae16101e54f538db276d7433618291e854ae09",
+   "unpacked_size": 1926446
+  },
+  {
+   "name": "Arven Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.arvenscansnet",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.arvenscansnet-1.6.2.js.gz",
+   "sha256": "7d24ec3790342cf5fd18ebf083e33145aead0668b19efab7c0ccf4bb7417f3ae",
+   "size": 534041,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/arvenscansnet/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "640484333556017983",
+     "name": "Arven Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "034caf8a07f78c4b50c9428899c7262aec146fdf5cc5015ed74646e99b907529",
+   "unpacked_size": 1604351
+  },
+  {
+   "name": "BrainRotComics",
+   "pkg": "eu.kanade.tachiyomi.extension.en.aryascans",
+   "version": "1.6.68",
+   "code": 106068,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.aryascans-1.6.68.js.gz",
+   "sha256": "4f01a838eb61715125d638e4e12c84b5407eff2bfc27a3ff706b2c04d3c31f73",
+   "size": 713387,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/brainrotcomics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7621724834621233483",
+     "name": "BrainRotComics",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.68",
+   "encoding": "gzip",
+   "unpacked_sha256": "534708a7f40f13561111534c43f5ee944bce671a3c28a45ca7b7f4d5fe516196",
+   "unpacked_size": 2143193
+  },
+  {
+   "name": "Asmodeus Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.asmotoon",
+   "version": "1.6.38",
+   "code": 106038,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.asmotoon-1.6.38.js.gz",
+   "sha256": "ab5f3e0ce9f206eaf77bf3c375df2e53dcfb5c93bd72f7a28b566325a6e34e07",
+   "size": 655115,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/asmotoon/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2076371496779298312",
+     "name": "Asmodeus Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.38",
+   "encoding": "gzip",
+   "unpacked_sha256": "2482c85eb1476a3daa4c863e826bbb80c421d414ab71a5bd043d9022e577a20f",
+   "unpacked_size": 1977289
+  },
+  {
+   "name": "Assorted Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.assortedscans",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.assortedscans-1.6.2.js.gz",
+   "sha256": "7866d7d8903045b2ccb9b8eecf6360748d4bfcfe37b2d5e94fbfdc59f577e838",
+   "size": 507361,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/assortedscans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8088090686762347480",
+     "name": "Assorted Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "40216816075187a0238fb3ca9fdba887a9dc476cd9cfc0e1859536317584f263",
+   "unpacked_size": 1519760
+  },
+  {
+   "name": "Aster Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.asterscans",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.asterscans-1.6.2.js.gz",
+   "sha256": "a9d4ec2303edcd24f1702a307d1dfa1ae656fbdafb19139455e826c5a329cadb",
+   "size": 689996,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/asterscans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1931493862544259486",
+     "name": "Aster Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "7d2efc5ae7c2ebe27a7c6ffe65734853bfbf8efbf99955090789fc7d3485d4d7",
+   "unpacked_size": 2082104
+  },
+  {
    "name": "Asura Scans",
    "pkg": "eu.kanade.tachiyomi.extension.en.asurascans",
    "version": "1.6.72",
@@ -6478,6 +8485,122 @@
    "encoding": "gzip",
    "unpacked_sha256": "3117d6a746d0ba0c46a021fe1e6d2ca3559c7599728749ab9db28b2b728bf71f",
    "unpacked_size": 1988583
+  },
+  {
+   "name": "Athrea Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.en.athreascans",
+   "version": "1.6.6",
+   "code": 106006,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.athreascans-1.6.6.js.gz",
+   "sha256": "943857b73da811ff5d9b9f17d850286455600ed5f94100fc2c8e6357489f7fcb",
+   "size": 692407,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/athreascans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "427734044452073936",
+     "name": "Athrea Scans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "86852c3dacbce1892e3b6498e78495cdb9b3095ed09cb93f05f354b0e3ebfb82",
+   "unpacked_size": 2088965
+  },
+  {
+   "name": "Atsumaru",
+   "pkg": "eu.kanade.tachiyomi.extension.en.atsumaru",
+   "version": "1.6.30",
+   "code": 106030,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.atsumaru-1.6.30.js.gz",
+   "sha256": "7940693afa444e4f97d9dba98d47455e9a3a938f4283fdac1ce5886fe5116f18",
+   "size": 565250,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/atsumaru/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2327480808438768017",
+     "name": "Atsumaru",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.30",
+   "encoding": "gzip",
+   "unpacked_sha256": "2dcdd60b2e767d2f9eb9c9c1c79e1f4646b4ebc1f31a19202a8f5e370afa4341",
+   "unpacked_size": 1692284
+  },
+  {
+   "name": "aurora",
+   "pkg": "eu.kanade.tachiyomi.extension.en.aurora",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.aurora-1.6.5.js.gz",
+   "sha256": "b023b02494abab92e88392e64e6a1409aa21a8e5b7d41b67807acfd1dd82ca7c",
+   "size": 634117,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/aurora/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9148518200946142514",
+     "name": "Aurora",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "d077d2e50f1d1033eed01c7d8e58c7861e6eebf94b3e7a38a18a4dc1fa9045e1",
+   "unpacked_size": 1914590
+  },
+  {
+   "name": "Omoi",
+   "pkg": "eu.kanade.tachiyomi.extension.en.azuki",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.azuki-1.6.3.js.gz",
+   "sha256": "5e57b8624a18a4146fdeae2fe471a02ffa3fb6e946ebe07ede15b321eed30f8c",
+   "size": 627324,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/omoi/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8195282477201261072",
+     "name": "Omoi",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "e388a61772dc22555aad6afeccdda182025e72d9e5f6e7fa68f8b65dba44166b",
+   "unpacked_size": 1890245
   },
   {
    "name": "Flame Comics",

@@ -4679,6 +4679,975 @@
    "unpacked_size": 2031429
   },
   {
+   "name": "Yaoi Manga Online",
+   "pkg": "eu.kanade.tachiyomi.extension.all.yaoimangaonline",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.all.yaoimangaonline-1.6.3.js.gz",
+   "sha256": "56c37101a5c09d0431b65cd54bdeef6ab91c0c3ee0ed8aaed42c8357f02b27be",
+   "size": 639780,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yaoimangaonline/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7988826691692266469",
+     "name": "Yaoi Manga Online",
+     "lang": "all"
+    },
+    {
+     "id": "9170758785588278310",
+     "name": "Yaoi Manga Online",
+     "lang": "en"
+    },
+    {
+     "id": "538554294784343580",
+     "name": "Yaoi Manga Online",
+     "lang": "ja"
+    },
+    {
+     "id": "5333366346732866061",
+     "name": "Yaoi Manga Online",
+     "lang": "zh"
+    },
+    {
+     "id": "5411991591973083095",
+     "name": "Yaoi Manga Online",
+     "lang": "ko"
+    },
+    {
+     "id": "6023955409820928295",
+     "name": "Yaoi Manga Online",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "es",
+    "ja",
+    "ko",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "47f0ce2e92102d83aa11f207650a3ccc9057eacccbb7916eda6c73b3d17872a7",
+   "unpacked_size": 1933652
+  },
+  {
+   "name": "Yaoi.me",
+   "pkg": "eu.kanade.tachiyomi.extension.all.yaoime",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.all.yaoime-1.6.3.js.gz",
+   "sha256": "4805f2fca97b6fad7ac225a281c87e9f96b1c0a398dba7f1cc968ede825b7ddf",
+   "size": 662439,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yaoime/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3681435886557602253",
+     "name": "Yaoi.me",
+     "lang": "en"
+    },
+    {
+     "id": "684979558971387583",
+     "name": "Yaoi.me",
+     "lang": "ja"
+    },
+    {
+     "id": "5795748004620209296",
+     "name": "Yaoi.me",
+     "lang": "zh"
+    },
+    {
+     "id": "7019584478930992166",
+     "name": "Yaoi.me",
+     "lang": "vi"
+    },
+    {
+     "id": "7082138383955241331",
+     "name": "Yaoi.me",
+     "lang": "id"
+    },
+    {
+     "id": "8120530126288646203",
+     "name": "Yaoi.me",
+     "lang": "es"
+    },
+    {
+     "id": "4814355377128062865",
+     "name": "Yaoi.me",
+     "lang": "ko"
+    },
+    {
+     "id": "7744489183918674408",
+     "name": "Yaoi.me",
+     "lang": "pl"
+    },
+    {
+     "id": "2452661550434610263",
+     "name": "Yaoi.me",
+     "lang": "tr"
+    },
+    {
+     "id": "9187201611611882471",
+     "name": "Yaoi.me",
+     "lang": "fr"
+    },
+    {
+     "id": "3771454461235531869",
+     "name": "Yaoi.me",
+     "lang": "it"
+    },
+    {
+     "id": "7848768801791608136",
+     "name": "Yaoi.me",
+     "lang": "ru"
+    },
+    {
+     "id": "232952896490317872",
+     "name": "Yaoi.me",
+     "lang": "pt"
+    },
+    {
+     "id": "7877477352716506018",
+     "name": "Yaoi.me",
+     "lang": "hu"
+    },
+    {
+     "id": "897292737452472946",
+     "name": "Yaoi.me",
+     "lang": "uk"
+    },
+    {
+     "id": "440596664459681045",
+     "name": "Yaoi.me",
+     "lang": "cs"
+    },
+    {
+     "id": "3655991679509066856",
+     "name": "Yaoi.me",
+     "lang": "th"
+    },
+    {
+     "id": "4095510774501140142",
+     "name": "Yaoi.me",
+     "lang": "ar"
+    },
+    {
+     "id": "5641437402179331405",
+     "name": "Yaoi.me",
+     "lang": "es-419"
+    },
+    {
+     "id": "418222621742506139",
+     "name": "Yaoi.me",
+     "lang": "mn"
+    },
+    {
+     "id": "2168411991469853368",
+     "name": "Yaoi.me",
+     "lang": "de"
+    },
+    {
+     "id": "2307425329251826653",
+     "name": "Yaoi.me",
+     "lang": "fa"
+    },
+    {
+     "id": "539129098615592048",
+     "name": "Yaoi.me",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "ar",
+    "cs",
+    "de",
+    "en",
+    "es",
+    "es-419",
+    "fa",
+    "fr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "mn",
+    "pl",
+    "pt",
+    "pt-BR",
+    "ru",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "0516e4bdb73aa7a6e9e2a13da174de0d0d17461f6a266d9266d6e45a4567e5d9",
+   "unpacked_size": 1997360
+  },
+  {
+   "name": "YellowNote",
+   "pkg": "eu.kanade.tachiyomi.extension.all.yellownote",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.all.yellownote-1.6.2.js.gz",
+   "sha256": "1b063eb846214a668e338e15915d66a533f38668e9e937b8a34f0acd482743fc",
+   "size": 652310,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yellownote/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "170542391855030753",
+     "name": "小黄书",
+     "lang": "zh-Hans"
+    },
+    {
+     "id": "4899554363948814001",
+     "name": "小黄书",
+     "lang": "zh-Hant"
+    },
+    {
+     "id": "6844007153169388830",
+     "name": "小黄书",
+     "lang": "en"
+    },
+    {
+     "id": "385228898502560286",
+     "name": "小黄书",
+     "lang": "es"
+    },
+    {
+     "id": "7263133157381353850",
+     "name": "小黄书",
+     "lang": "ko"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "4b0406ec40710d097e4d94891ffb6b77f365e5ca57a58344c550b430582be4b2",
+   "unpacked_size": 1975611
+  },
+  {
+   "name": "YesPornPics",
+   "pkg": "eu.kanade.tachiyomi.extension.all.yespornpics",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.all.yespornpics-1.6.1.js.gz",
+   "sha256": "c0b3ab24289c23317a57d865690b0e47222e44a0a9fa01308c7a5ce6e2bda20e",
+   "size": 589952,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/yespornpics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7565626369772015997",
+     "name": "YesPornPics",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "4a40a98cdad461a60cd1c1d8a33435a56fd5f059422e7081c89f33684a924c10",
+   "unpacked_size": 1788123
+  },
+  {
+   "name": "Manga Bab",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arabhentai",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arabhentai-1.6.3.js.gz",
+   "sha256": "aa48bbb26d02badf9edda5225ac87910f6e54db597d9c73106e736442dbb9817",
+   "size": 590649,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangabab/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6899943547168982381",
+     "name": "مانجا باب",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "3712d4bd1bc1685a587cbf0f7c6086c13384844a40fd031bcf997ccdcc4cbc9b",
+   "unpacked_size": 1790800
+  },
+  {
+   "name": "ArabManhwa",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arabmanhwa",
+   "version": "1.6.58",
+   "code": 106058,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arabmanhwa-1.6.58.js.gz",
+   "sha256": "3e4fa69accd2d248a863c59b015d91f390fe3a19502f1ae5cea06738f0a3050c",
+   "size": 596058,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arabmanhwa/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5823096631874106406",
+     "name": "ArabManhwa",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.58",
+   "encoding": "gzip",
+   "unpacked_sha256": "a59f4c06536acf30341091018bf98add26277816ab2c21765034654d5900ad3a",
+   "unpacked_size": 1805027
+  },
+  {
+   "name": "Arabs Hentai",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arabshentai",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arabshentai-1.6.2.js.gz",
+   "sha256": "04c7a1c96398bf3cd0cbaf763b70bdeb609f58b20810ae1e58e2d23c1fe748b2",
+   "size": 681612,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arabshentai/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3472625749271868375",
+     "name": "هنتاي العرب",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "febc0c48cf842e972a5eceeb776d528da8258cadff6d7deca26d66932c6a4c51",
+   "unpacked_size": 2056455
+  },
+  {
+   "name": "Arabtaku",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arabtaku",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arabtaku-1.6.2.js.gz",
+   "sha256": "de6ca89cf56c2a6fb95b26a1c9e8ee08cca33c1d3b691a9eb53d8ce3f58b230f",
+   "size": 689984,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arabtaku/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9180348693074415031",
+     "name": "Arabtaku",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "cb3522b00cccc0cbb285c60e7f53817244c960fcf9a2632fa2d4277b8206dc45",
+   "unpacked_size": 2082151
+  },
+  {
+   "name": "Arab Toons",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arabtoons",
+   "version": "1.6.58",
+   "code": 106058,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arabtoons-1.6.58.js.gz",
+   "sha256": "0381a63388e1d28d533010442a06152ae15d5e217f3ed5308e1cfdc5989fcdba",
+   "size": 530786,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arabtoons/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2424761902286195560",
+     "name": "عرب تونز",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.58",
+   "encoding": "gzip",
+   "unpacked_sha256": "21bdd8717b9ce5cd1847102c9a2e676ec2bd42230e4cea3c17df64028297e1b8",
+   "unpacked_size": 1593734
+  },
+  {
+   "name": "ArbxComix",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arbxcomix",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arbxcomix-1.6.65.js.gz",
+   "sha256": "64af4757f1ea7b723e26dfc305abfd04f49ec7f44c412d9f21db07ce9c6fc726",
+   "size": 713313,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arbxcomix/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6405758918736185117",
+     "name": "ArbxComix",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "2378f7228b9b20d010faf8f9f4bf1f0f1d8f608354556ff29089908a0af9438f",
+   "unpacked_size": 2143116
+  },
+  {
+   "name": "AR Hentai",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.arhentai",
+   "version": "1.6.66",
+   "code": 106066,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.arhentai-1.6.66.js.gz",
+   "sha256": "e55645a6701c35659bc96d4d3898176df9bffe1831e49ef08d5faf51cf150a67",
+   "size": 713324,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arhentai/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7652862112029693411",
+     "name": "آر هنتاي",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.66",
+   "encoding": "gzip",
+   "unpacked_sha256": "4e7c43e3d0993defeb86d2e6b48601bbc265c4f1833f588d7ff1216301336067",
+   "unpacked_size": 2143155
+  },
+  {
+   "name": "Empire Webtoon",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.empirewebtoon",
+   "version": "1.6.71",
+   "code": 106071,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.empirewebtoon-1.6.71.js.gz",
+   "sha256": "a0414adf2b6fd91750420176dc67511efe1082efbf5531ae809ddbbdfc30fc7f",
+   "size": 714797,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/empirewebtoon/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2655166136445570124",
+     "name": "Empire Webtoon",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.71",
+   "encoding": "gzip",
+   "unpacked_sha256": "ee26d8e44ade136254d56611e705230c6f913fa525e05ec26a1f2c64ea784be5",
+   "unpacked_size": 2146993
+  },
+  {
+   "name": "Goon Scans",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.goonscans",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.goonscans-1.6.4.js.gz",
+   "sha256": "5bd288b1a40b5018ab77bb77eff0ea4133424623e7875914f3f8a906e070e2b0",
+   "size": 690584,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/goonscans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2899371341317171497",
+     "name": "Goon Scans",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "9073086f85e1d76e39ff2491144ca52f4757706bdbe28b66a84adcfc6b19e8a7",
+   "unpacked_size": 2078191
+  },
+  {
+   "name": "Hentai Lek",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.hentailek",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.hentailek-1.6.3.js.gz",
+   "sha256": "b7da038405f64978d948fc9bce7fddfd604d1f907f9356918f18ed0cbb5dc68d",
+   "size": 607566,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hentailek/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1258840903039841012",
+     "name": "هنتاي ليك",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "f1dc71bb83ff5fe9d6ca74a4882ced7a63893eaabd8c0303a0754c489d25a51a",
+   "unpacked_size": 1836371
+  },
+  {
+   "name": "Hentai Slayer",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.hentaislayer",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.hentaislayer-1.6.1.js.gz",
+   "sha256": "04ca5aac224300fd58920edc46fdca76298c79e8a77172ed5421af20de1db66a",
+   "size": 639615,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hentaislayer/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1383489648660567366",
+     "name": "هنتاي سلاير",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "7e733252592b3cd29ed2b051cdc060c68d42c4ec5b47a4db0b6a7ffccfd7b0e5",
+   "unpacked_size": 1932000
+  },
+  {
+   "name": "MangaHub",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.mangahub",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.mangahub-1.6.65.js.gz",
+   "sha256": "45da70bf4d209225f9eb311788c1ea43b27e75c46f61634300f0b14601ad95ef",
+   "size": 712274,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangahub/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1214953877894211809",
+     "name": "MangaHub",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "ebce1bdbc70230987db5495f40bb0f256312d6334bd88bf8c9b94bccfafe30c8",
+   "unpacked_size": 2141678
+  },
+  {
+   "name": "Paradise BL",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.paradisebl",
+   "version": "1.6.66",
+   "code": 106066,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.paradisebl-1.6.66.js.gz",
+   "sha256": "b052c2b2709c03b510462c1cd05493165fecdf8483fcba0669744524a7513a40",
+   "size": 712512,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/paradisebl/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4957859168133378262",
+     "name": "Paradise BL",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.66",
+   "encoding": "gzip",
+   "unpacked_sha256": "9537f35c52ab052e5d79d3a52b700eb588969c9854021ae352d4666eba27170f",
+   "unpacked_size": 2142532
+  },
+  {
+   "name": "Yona Bar",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.yonabar",
+   "version": "1.6.66",
+   "code": 106066,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.yonabar-1.6.66.js.gz",
+   "sha256": "e5c550efc460c85d09a00abb6ffa66b5363547ee3276d01b317785038a3ed003",
+   "size": 713938,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/yonabar/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8019959770180418614",
+     "name": "Yona Bar",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.66",
+   "encoding": "gzip",
+   "unpacked_sha256": "8a8a5605b28c751c0e3eadf5314f69dddd2458d1cdd85fc59ef9e35b3087bc15",
+   "unpacked_size": 2145601
+  },
+  {
+   "name": "Yuri Moon Sub",
+   "pkg": "eu.kanade.tachiyomi.extension.ar.yurimoonsub",
+   "version": "1.6.22",
+   "code": 106022,
+   "lang": "ar",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ar.yurimoonsub-1.6.22.js.gz",
+   "sha256": "6116d76da7b2e1122b80d72d91385dd057ea935f964f16c77452625a7b04b1cf",
+   "size": 682046,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/yurimoonsub/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7833471811016150678",
+     "name": "Yuri Moon Sub",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.22",
+   "encoding": "gzip",
+   "unpacked_sha256": "992b253ea293de4641e3e8df959b5d7ed00467810adb51b10481fab6b88d62cc",
+   "unpacked_size": 2054660
+  },
+  {
+   "name": "Hentai.cat",
+   "pkg": "eu.kanade.tachiyomi.extension.ca.fansubscathentai",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "ca",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.ca.fansubscathentai-1.6.2.js.gz",
+   "sha256": "e0794be1b324407830dc68dff528cdbf09772d0cf4926ad7ad5757a2ac7cc02a",
+   "size": 507046,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ca/fansubscathentai/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7575385310756416449",
+     "name": "Hentai.cat",
+     "lang": "ca"
+    }
+   ],
+   "languages": [
+    "ca"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "b65a05b3a8507f92a950e582a8a55d0f537a6d9e9d0c00b6ee7b373e33ba06c2",
+   "unpacked_size": 1519353
+  },
+  {
+   "name": "Evil production",
+   "pkg": "eu.kanade.tachiyomi.extension.cs.evilproduction",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "cs",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.cs.evilproduction-1.6.2.js.gz",
+   "sha256": "a91b62891e7c430f187b6710f422d55ba59fdbd1df9332c5a122b776b6d76b68",
+   "size": 689967,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/cs/evilproduction/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1108925046016173676",
+     "name": "Evil production",
+     "lang": "cs"
+    }
+   ],
+   "languages": [
+    "cs"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "3baf50df28d5bfe2c6ee4cd19a0eb616d622eb8c90b8d645f536b15d1938f60d",
+   "unpacked_size": 2082188
+  },
+  {
+   "name": "AllPornComic",
+   "pkg": "eu.kanade.tachiyomi.extension.en.allporncomic",
+   "version": "1.6.70",
+   "code": 106070,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.allporncomic-1.6.70.js.gz",
+   "sha256": "e0b7c94da49a2780286d7e7573b428346788b027e1b73c94929ae32f55a03891",
+   "size": 710711,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/allporncomic/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8547397037512613554",
+     "name": "AllPornComic",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.70",
+   "encoding": "gzip",
+   "unpacked_sha256": "9e9bbcbafac5f62aa089cd4aeff36155f2bc7a0ce74184d2347b78a5cd9dc22f",
+   "unpacked_size": 2135957
+  },
+  {
+   "name": "AllPornComic.io",
+   "pkg": "eu.kanade.tachiyomi.extension.en.allporncomicio",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.allporncomicio-1.6.65.js.gz",
+   "sha256": "67e643cb87b420edc1710b65fa88a925be207da99694704274bf60593ef24b52",
+   "size": 713425,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/allporncomicio/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6660493687892371703",
+     "name": "AllPornComic.io",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "d8e6b8865e4fd3f3e24497a1866328cc9c1b96b1854aa718c90cc4dd6de51560",
+   "unpacked_size": 2143169
+  },
+  {
+   "name": "AP Comics",
+   "pkg": "eu.kanade.tachiyomi.extension.en.apcomics",
+   "version": "1.6.65",
+   "code": 106065,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.apcomics-1.6.65.js.gz",
+   "sha256": "90810d10803be844e6d25c75241bf7251d03c8b3f45bb46b68e5ac39dd19d817",
+   "size": 713293,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/apcomics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7848750588298461115",
+     "name": "AP Comics",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "1bad5b658ca738bafe09943b30a83e102b96ada1b48b0611e75537de5dbfb2a4",
+   "unpacked_size": 2143070
+  },
+  {
+   "name": "Asuratoons (unoriginal)",
+   "pkg": "eu.kanade.tachiyomi.extension.en.asuratoons",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.asuratoons-1.6.1.js.gz",
+   "sha256": "c68305ce65c94c6a1ae79ef8715e345fbc2089391981fa160d57c5f7d6d4fc58",
+   "size": 624838,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/asuratoons/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1355417827809951744",
+     "name": "Asuratoons (unoriginal)",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "cecd62c679d4135d454074318bc5c5eb2f4935f72a6ac2a2f414999e2c813d73",
+   "unpacked_size": 1890571
+  },
+  {
+   "name": "BabeSource",
+   "pkg": "eu.kanade.tachiyomi.extension.en.babesource",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.babesource-1.6.0.js.gz",
+   "sha256": "93ee11d4b78a4669c0ddc7ab9c385b502bb8d48e335a7e7795d2795cb3c6658d",
+   "size": 695113,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/babesource/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1392050123569941796",
+     "name": "BabeSource",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "bc42ed1d28ae9428f218f51b136c4d99aad841c17df5c5b2fb4f72e67eb1aca0",
+   "unpacked_size": 2102135
+  },
+  {
+   "name": "Babes Rater",
+   "pkg": "eu.kanade.tachiyomi.extension.en.babesrater",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.babesrater-1.6.1.js.gz",
+   "sha256": "f9f9c5e13b8fc44053c0763cd6cb033e6b0cdebe70aeaa8363be5980393cc13c",
+   "size": 608531,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/babesrater/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3304965214527977054",
+     "name": "Babes Rater",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "d32cfb7169ac8cb0d2da55c726a096ed205529c56fa57dad02d636de995ece7f",
+   "unpacked_size": 1831713
+  },
+  {
    "name": "Jable",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.jable",
    "version": "14.3",
