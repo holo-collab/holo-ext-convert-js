@@ -150,6 +150,8 @@ def contract(S, wasm):
         f = (a or "").split("\n")[0].split("\t")
         ok("sources line has the settings flag", len(f) == 6 and f[5] == "true", f"{a!r} {e}")
         ok("sources line shape", a is not None and C.validate_sources(a) == [], str(C.validate_sources(a or "")))
+        a, e = s.ask("weburl en 175\tA title")
+        ok("weburl gives the source's own page address", (a or "").strip() == "url\thttps://selftest.invalid/manga/175", f"{a!r} {e}")
         a, e = s.ask("filters en")
         ok("filters shape", a is not None and C.validate_filters(a) == [], f"{C.validate_filters(a or '')} {e}")
         try:
@@ -260,6 +262,8 @@ def anime(S, log, wasm=None):
         want = "2\ten\tanimetest\ttrue\thttps://animetest.invalid\ttrue\tanime\n"
         ok("sources line: seven fields, the seventh is anime, settings true", a == want, f"{a!r} {e}")
         ok("sources shape", C.validate_sources(a or "") == [])
+        a, e = s.ask("weburl en /a/1\tOne")
+        ok("weburl gives the episode list's page", (a or "").strip() == "url\thttps://animetest.invalid/a/1", f"{a!r} {e}")
         a, e = s.ask("popular en 1")
         ok("popular", a == "hasNextPage\ttrue\n/a/1\tOne\\tTabbed\thttps://animetest.invalid/1.jpg\n/a/2\tTwo\t\n", f"{a!r} {e}")
         def rows_of(page):

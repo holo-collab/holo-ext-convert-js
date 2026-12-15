@@ -16,6 +16,8 @@ class SelfTestSource : HttpSource(), eu.kanade.tachiyomi.source.ConfigurableSour
     override val lang = "en"
     override val id = 1L
     override val baseUrl = "https://selftest.invalid"
+    // Keeps only an id, as MangaDot does: the page is /manga/<id>.
+    override fun getMangaUrl(manga: eu.kanade.tachiyomi.source.model.SManga): String = "$baseUrl/manga/${manga.url}"
     private var imageUrlCalls = 0
 
     override val client: okhttp3.OkHttpClient = okhttp3.OkHttpClient.Builder()

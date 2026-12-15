@@ -251,6 +251,12 @@ object AnimeRunner {
                     if (cookies.isNotEmpty()) out.append("header\tCookie\t").append(esc(cookies.joinToString("; ") { "${it.name}=${it.value}" })).append('\n')
                 }
             }
+            "weburl" -> {
+                // "weburl <lang> <url>\t<title>": the title's page on its site, as the source builds it.
+                val (u, t) = urlAndTitle(parts[2])
+                val src = source(parts[1]) as? AnimeHttpSource ?: error("not a web source")
+                out.append("url\t").append(esc(src.getAnimeUrl(animeWithUrl(u, t)))).append('\n')
+            }
             "details", "details2" -> {
                 val (u, t) = if (parts[0] == "details2") urlAndTitle(parts[2]) else parts[2] to ""
                 val a = runSync { source(parts[1]).getAnimeDetails(animeWithUrl(u, t)) }

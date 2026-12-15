@@ -362,6 +362,12 @@ object Runner {
                     out.append("intercept\ttrue\n")
                 }
             }
+            "weburl" -> {
+                // "weburl <lang> <url>\t<title>": the title's page on its site, as the source builds it.
+                val (u, t) = urlAndTitle(parts[2])
+                val src = source(parts[1]) as? eu.kanade.tachiyomi.source.online.HttpSource ?: error("not a web source")
+                out.append("url\t").append(esc(src.getMangaUrl(mangaWithUrl(u, t)))).append('\n')
+            }
             "details", "details2" -> {
                 val (u, t) = if (parts[0] == "details2") urlAndTitle(parts[2]) else parts[2] to ""
                 val m = runSync { source(parts[1]).getMangaUpdate(mangaWithUrl(u, t), emptyList(), true, false).resolveManga() }
