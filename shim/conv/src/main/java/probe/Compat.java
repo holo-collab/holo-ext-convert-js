@@ -116,6 +116,18 @@ public final class Compat {
     /** Thread.sleep: the host waits (the module has one thread). */
     public static void sleep(long ms) { Host.sleep(ms); }
 
+    /**
+     * Object.wait: the module has one thread, so nothing can ever wake a waiter. A wait with a time limit
+     * runs out its time; a wait without one would never end, so it stops with a clear error instead.
+     */
+    public static void objectWait(Object o, long ms, int nanos) {
+        if (ms < 0 || nanos < 0) throw new IllegalArgumentException("negative wait time");
+        if (ms == 0 && nanos == 0) throw new IllegalStateException("waits forever, but a module has no other thread to wake it");
+        Host.sleep(ms + (nanos > 0 ? 1 : 0));
+    }
+    public static void objectWait(Object o, long ms) { objectWait(o, ms, 0); }
+    public static void objectWait(Object o) { objectWait(o, 0L, 0); }
+
     /** Dispatchers.IO and Dispatchers.Default: single-threaded immediate dispatcher that implements Delay. */
     public static kotlinx.coroutines.CoroutineDispatcher ioDispatcher() { return probe.ImmediateDispatcher.INSTANCE; }
 

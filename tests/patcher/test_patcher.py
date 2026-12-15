@@ -56,6 +56,7 @@ class Rewrite(unittest.TestCase):
             "System.getSecurityManager().getSecurityContext(); "
             "java.security.AccessController.getContext().checkPermission(null); "
             "Thread th = new Thread(new ThreadGroup(\"A\"), () -> {}, \"t\", 8388608L); th.start(); try { th.join(); } catch (Exception e) {} th.interrupt(); "
+            "Object lk = new Object(); synchronized (lk) { try { lk.wait(5L, 1); lk.wait(5L); lk.wait(); } catch (Exception e) {} } "
             "java.util.regex.Pattern p = java.util.regex.Pattern.compile(\"a\"); java.util.regex.Matcher m = p.matcher(\"a\"); java.util.regex.MatchResult mr = m; m.find(); mr.groupCount(); "
             "java.lang.invoke.VarHandle.fullFence(); java.lang.invoke.VarHandle.acquireFence(); "
             "return b.maxAge_LRDsOJo(5).keepMe_other(1); } }")
@@ -89,6 +90,10 @@ class Rewrite(unittest.TestCase):
         self.assertIn("probe/Compat.accessCheck", p)
         self.assertIn("probe/Compat.threadStart", p)                       # start, join and interrupt of a thread: one thread only
         self.assertIn("probe/Compat.threadJoin", p)
+        self.assertIn("probe/Compat.objectWait:(Ljava/lang/Object;JI)V", p)   # nothing can wake a waiter: one thread only
+        self.assertIn("probe/Compat.objectWait:(Ljava/lang/Object;J)V", p)
+        self.assertIn("probe/Compat.objectWait:(Ljava/lang/Object;)V", p)
+        self.assertNotIn("java/lang/Object.wait", p)
         self.assertIn("\"equals-impl0\"", p)                              # the "-impl0" form (equals of an inline class)
         self.assertIn("other_impl_not", p)
         self.assertIn("probe/holo/java/util/regex/Pattern", p)

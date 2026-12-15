@@ -48,6 +48,10 @@ public class Patcher {
         r("java/lang/Thread", "join", "()V", "threadJoin", "(Ljava/lang/Thread;)V");
         r("java/lang/Thread", "join", "(J)V", "threadJoin", "(Ljava/lang/Thread;J)V");
         r("java/lang/Thread", "interrupt", "()V", "threadInterrupt", "(Ljava/lang/Thread;)V");
+        // Nothing can wake a waiter with one thread: a timed wait runs out its time, an endless one fails clearly.
+        r("java/lang/Object", "wait", "()V", "objectWait", "(Ljava/lang/Object;)V");
+        r("java/lang/Object", "wait", "(J)V", "objectWait", "(Ljava/lang/Object;J)V");
+        r("java/lang/Object", "wait", "(JI)V", "objectWait", "(Ljava/lang/Object;JI)V");
         r("java/lang/SecurityManager", "getSecurityContext", "()Ljava/lang/Object;", "getSecurityContext", "(Ljava/lang/SecurityManager;)Ljava/lang/Object;");
         r("java/lang/SecurityManager", "getClassContext", "()[Ljava/lang/Class;", "getClassContext", "(Ljava/lang/SecurityManager;)[Ljava/lang/Class;");
         r("java/security/AccessControlContext", "checkPermission", "(Ljava/security/Permission;)V", "accessCheck", "(Ljava/security/AccessControlContext;Ljava/security/Permission;)V");
