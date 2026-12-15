@@ -1916,6 +1916,698 @@
    "unpacked_size": 1886024
   },
   {
+   "name": "LANraragi",
+   "pkg": "eu.kanade.tachiyomi.extension.all.lanraragi",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.lanraragi-1.6.3.js.gz",
+   "sha256": "2ed41c7bf542eb63baa0ea01f6045a1fbf108f12883cdf7c48499f314cc46cfd",
+   "size": 537013,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lanraragi/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4482480338677079857",
+     "name": "LANraragi (1)",
+     "lang": "all"
+    },
+    {
+     "id": "6188058704030343819",
+     "name": "LANraragi (2)",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "042ec25c31fec2c9d0dfbbf3037ca1e763fbf212ffbe92e4d3fafba74d8d11ac",
+   "unpacked_size": 1612412
+  },
+  {
+   "name": "League of Legends",
+   "pkg": "eu.kanade.tachiyomi.extension.all.leagueoflegends",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.leagueoflegends-1.6.1.js.gz",
+   "sha256": "c5e87a729e52d2dbd8f0b81786dd881fd0e8285f589dc54a1ba1bfe12ca0711e",
+   "size": 511988,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/leagueoflegends/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5421383187922044761",
+     "name": "League of Legends",
+     "lang": "en"
+    },
+    {
+     "id": "380479987909263478",
+     "name": "League of Legends",
+     "lang": "de"
+    },
+    {
+     "id": "2505034801993260082",
+     "name": "League of Legends",
+     "lang": "es"
+    },
+    {
+     "id": "8921189687191630727",
+     "name": "League of Legends",
+     "lang": "fr"
+    },
+    {
+     "id": "2993141237027207546",
+     "name": "League of Legends",
+     "lang": "it"
+    },
+    {
+     "id": "4102855915741272173",
+     "name": "League of Legends",
+     "lang": "pl"
+    },
+    {
+     "id": "3431750855616467337",
+     "name": "League of Legends",
+     "lang": "el"
+    },
+    {
+     "id": "8175862906648984382",
+     "name": "League of Legends",
+     "lang": "ro"
+    },
+    {
+     "id": "8553752347472368081",
+     "name": "League of Legends",
+     "lang": "hu"
+    },
+    {
+     "id": "241129525014815798",
+     "name": "League of Legends",
+     "lang": "cs"
+    },
+    {
+     "id": "3236903197935016602",
+     "name": "League of Legends",
+     "lang": "es-419"
+    },
+    {
+     "id": "7646731134152168219",
+     "name": "League of Legends",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "1617144019668124895",
+     "name": "League of Legends",
+     "lang": "ja"
+    },
+    {
+     "id": "6359895141227528344",
+     "name": "League of Legends",
+     "lang": "ru"
+    },
+    {
+     "id": "4983763186502997670",
+     "name": "League of Legends",
+     "lang": "tr"
+    },
+    {
+     "id": "1822275077186160208",
+     "name": "League of Legends",
+     "lang": "ko"
+    }
+   ],
+   "languages": [
+    "cs",
+    "de",
+    "el",
+    "en",
+    "es",
+    "es-419",
+    "fr",
+    "hu",
+    "it",
+    "ja",
+    "ko",
+    "pl",
+    "pt-BR",
+    "ro",
+    "ru",
+    "tr"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "d4a9893ac3afc4877428866c08f0ca6bb5b74c3f4dc4004fad21ae269ce211d8",
+   "unpacked_size": 1532315
+  },
+  {
+   "name": "Lemoon",
+   "pkg": "eu.kanade.tachiyomi.extension.all.lemoon",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.lemoon-1.6.2.js.gz",
+   "sha256": "1bcb507a54029fc7eb2ba47619960b13a60e931cac644bae5250b25efeb284aa",
+   "size": 622574,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lemoon/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2363849104410739815",
+     "name": "Lemoon",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "d1e85eed04b5542be292ebd7bc101c0522b061746214c238b1155573767e4992",
+   "unpacked_size": 1875144
+  },
+  {
+   "name": "Lezhin",
+   "pkg": "eu.kanade.tachiyomi.extension.all.lezhin",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.lezhin-1.6.0.js.gz",
+   "sha256": "e11b9453c8260db1bf684862d3ef6415aa49f177a21a2ff6748c217ee92232b4",
+   "size": 661837,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lezhin/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8262325273690516375",
+     "name": "Lezhin",
+     "lang": "es"
+    },
+    {
+     "id": "4022871548881758868",
+     "name": "Lezhin",
+     "lang": "fr"
+    },
+    {
+     "id": "2274594792484880609",
+     "name": "Lezhin",
+     "lang": "de"
+    },
+    {
+     "id": "6959977568265193162",
+     "name": "Lezhin",
+     "lang": "th"
+    }
+   ],
+   "languages": [
+    "de",
+    "es",
+    "fr",
+    "th"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "9556af580e295f65c6f824ae3e02d89a12ddfa937caed4498437d967c5903d81",
+   "unpacked_size": 1996177
+  },
+  {
+   "name": "Punk Records",
+   "pkg": "eu.kanade.tachiyomi.extension.all.littlegarden",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "fr",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.littlegarden-1.6.4.js.gz",
+   "sha256": "6210773999e0462c0b293beff30cd15dfe8d66298f1247dbc354067446e2dcbf",
+   "size": 509734,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/punkrecords/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4646674279369583651",
+     "name": "Punk Records",
+     "lang": "fr"
+    }
+   ],
+   "languages": [
+    "fr"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "b4ff62c096f51c231f3c5f1e5114decf81e1d8c98be4a0d06dff2419c6109163",
+   "unpacked_size": 1526286
+  },
+  {
+   "name": "Lunar Manga",
+   "pkg": "eu.kanade.tachiyomi.extension.all.lunaranime",
+   "version": "1.6.16",
+   "code": 106016,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.lunaranime-1.6.16.js.gz",
+   "sha256": "12c9523f35fde8cf950385656d23ad5234d6bc231682c643d27f7b01b3954cf5",
+   "size": 685801,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lunaranime/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5813468393870703615",
+     "name": "Lunar Manga",
+     "lang": "all"
+    },
+    {
+     "id": "7328677245254276970",
+     "name": "Lunar Manga",
+     "lang": "en"
+    },
+    {
+     "id": "8130073422666383933",
+     "name": "Lunar Manga",
+     "lang": "id"
+    },
+    {
+     "id": "2848743514286834588",
+     "name": "Lunar Manga",
+     "lang": "ja"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "id",
+    "ja"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.16",
+   "encoding": "gzip",
+   "unpacked_sha256": "c4cefbf712babec0fe5b7010e6aac02e92377a52482519e6aeb55225f5c259c8",
+   "unpacked_size": 2075326
+  },
+  {
+   "name": "Magical Translators",
+   "pkg": "eu.kanade.tachiyomi.extension.all.magicaltranslators",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.magicaltranslators-1.6.2.js.gz",
+   "sha256": "2d17603e5a904f3f9044289e6a6163e1a5ee1a94acdff6ee686c3f0e57053076",
+   "size": 607258,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/magicaltranslators/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4033172788130537982",
+     "name": "Magical Translators",
+     "lang": "en"
+    },
+    {
+     "id": "8666919453546333116",
+     "name": "Magical Translators",
+     "lang": "es"
+    },
+    {
+     "id": "1289819859468493242",
+     "name": "Magical Translators",
+     "lang": "pl"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "pl"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "288d69425d7e124c3388ccb427e0dc8e68f672519cac3d10d14bb8b8a0431d41",
+   "unpacked_size": 1831174
+  },
+  {
+   "name": "Manga Ball",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangaball",
+   "version": "1.6.8",
+   "code": 106008,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangaball-1.6.8.js.gz",
+   "sha256": "f1435f0e5faf985285bb470ac8308b57ab30007e8f10127903498af3987d3a2a",
+   "size": 566101,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangaball/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5763592680824441822",
+     "name": "Manga Ball",
+     "lang": "ar"
+    },
+    {
+     "id": "8745608410209813897",
+     "name": "Manga Ball",
+     "lang": "bg"
+    },
+    {
+     "id": "215476983335793342",
+     "name": "Manga Ball",
+     "lang": "bn"
+    },
+    {
+     "id": "9084885867242726177",
+     "name": "Manga Ball",
+     "lang": "ca"
+    },
+    {
+     "id": "7169636154814402936",
+     "name": "Manga Ball",
+     "lang": "cs"
+    },
+    {
+     "id": "3523848676838462162",
+     "name": "Manga Ball",
+     "lang": "da"
+    },
+    {
+     "id": "1966498126669070992",
+     "name": "Manga Ball",
+     "lang": "de"
+    },
+    {
+     "id": "5586454452949519981",
+     "name": "Manga Ball",
+     "lang": "el"
+    },
+    {
+     "id": "1448906013733277368",
+     "name": "Manga Ball",
+     "lang": "en"
+    },
+    {
+     "id": "2111498029521981284",
+     "name": "Manga Ball",
+     "lang": "es"
+    },
+    {
+     "id": "5041529786391483797",
+     "name": "Manga Ball",
+     "lang": "fa"
+    },
+    {
+     "id": "5403969342368317365",
+     "name": "Manga Ball",
+     "lang": "fi"
+    },
+    {
+     "id": "4804845656972446863",
+     "name": "Manga Ball",
+     "lang": "fr"
+    },
+    {
+     "id": "2439898977058946574",
+     "name": "Manga Ball",
+     "lang": "he"
+    },
+    {
+     "id": "3325308670866777803",
+     "name": "Manga Ball",
+     "lang": "hi"
+    },
+    {
+     "id": "34408487862399605",
+     "name": "Manga Ball",
+     "lang": "hu"
+    },
+    {
+     "id": "2825403839562372201",
+     "name": "Manga Ball",
+     "lang": "id"
+    },
+    {
+     "id": "3556430745170330371",
+     "name": "Manga Ball",
+     "lang": "it"
+    },
+    {
+     "id": "7073775592097997189",
+     "name": "Manga Ball",
+     "lang": "is"
+    },
+    {
+     "id": "3534664804437641640",
+     "name": "Manga Ball",
+     "lang": "ja"
+    },
+    {
+     "id": "6595061459576629533",
+     "name": "Manga Ball",
+     "lang": "ko"
+    },
+    {
+     "id": "8772354233322170397",
+     "name": "Manga Ball",
+     "lang": "kn"
+    },
+    {
+     "id": "4574102257618973368",
+     "name": "Manga Ball",
+     "lang": "ml"
+    },
+    {
+     "id": "8221555371810647857",
+     "name": "Manga Ball",
+     "lang": "ms"
+    },
+    {
+     "id": "615885128031081811",
+     "name": "Manga Ball",
+     "lang": "ne"
+    },
+    {
+     "id": "5484157652338210397",
+     "name": "Manga Ball",
+     "lang": "nl"
+    },
+    {
+     "id": "3777339391626194173",
+     "name": "Manga Ball",
+     "lang": "no"
+    },
+    {
+     "id": "5768573366655393544",
+     "name": "Manga Ball",
+     "lang": "pl"
+    },
+    {
+     "id": "35546023386335815",
+     "name": "Manga Ball",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "3357030332736127152",
+     "name": "Manga Ball",
+     "lang": "ro"
+    },
+    {
+     "id": "7203647082681930008",
+     "name": "Manga Ball",
+     "lang": "ru"
+    },
+    {
+     "id": "8131533018433339643",
+     "name": "Manga Ball",
+     "lang": "sk"
+    },
+    {
+     "id": "1966275254426034210",
+     "name": "Manga Ball",
+     "lang": "sl"
+    },
+    {
+     "id": "7985165645382797194",
+     "name": "Manga Ball",
+     "lang": "sq"
+    },
+    {
+     "id": "4654428466578189678",
+     "name": "Manga Ball",
+     "lang": "sr"
+    },
+    {
+     "id": "4940984854904039527",
+     "name": "Manga Ball",
+     "lang": "sv"
+    },
+    {
+     "id": "1133911619191823359",
+     "name": "Manga Ball",
+     "lang": "ta"
+    },
+    {
+     "id": "6778483817278233868",
+     "name": "Manga Ball",
+     "lang": "th"
+    },
+    {
+     "id": "8648105733020574748",
+     "name": "Manga Ball",
+     "lang": "tr"
+    },
+    {
+     "id": "6193642890428176406",
+     "name": "Manga Ball",
+     "lang": "uk"
+    },
+    {
+     "id": "117702463567484484",
+     "name": "Manga Ball",
+     "lang": "vi"
+    },
+    {
+     "id": "1555837267200004397",
+     "name": "Manga Ball",
+     "lang": "zh"
+    }
+   ],
+   "languages": [
+    "ar",
+    "bg",
+    "bn",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "fa",
+    "fi",
+    "fr",
+    "he",
+    "hi",
+    "hu",
+    "id",
+    "is",
+    "it",
+    "ja",
+    "kn",
+    "ko",
+    "ml",
+    "ms",
+    "ne",
+    "nl",
+    "no",
+    "pl",
+    "pt-BR",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sq",
+    "sr",
+    "sv",
+    "ta",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.8",
+   "encoding": "gzip",
+   "unpacked_sha256": "9718d16528aac64abcbc422fdda23c493f480f2177057c4b1336482de3917166",
+   "unpacked_size": 1690481
+  },
+  {
+   "name": "Manga Club",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangaclub",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangaclub-1.6.0.js.gz",
+   "sha256": "4bca7d7eba9b5e18b5c066332c3571fa37192e6bbb60bc5389330e52f51b8d92",
+   "size": 606385,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangaclub/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "224439213405552464",
+     "name": "Manga Club",
+     "lang": "ar"
+    },
+    {
+     "id": "7534390656220325659",
+     "name": "Manga Club",
+     "lang": "de"
+    },
+    {
+     "id": "2120743680974118208",
+     "name": "Manga Club",
+     "lang": "en"
+    },
+    {
+     "id": "9147759804021677005",
+     "name": "Manga Club",
+     "lang": "es"
+    },
+    {
+     "id": "7039072431421970690",
+     "name": "Manga Club",
+     "lang": "fr"
+    },
+    {
+     "id": "3149019537516943992",
+     "name": "Manga Club",
+     "lang": "id"
+    },
+    {
+     "id": "275542576928346116",
+     "name": "Manga Club",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "7847594463323261003",
+     "name": "Manga Club",
+     "lang": "ru"
+    }
+   ],
+   "languages": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "id",
+    "pt-BR",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "47db111eeef06cbbf3a39d3957759dfaa61fb449b6991d2b1ea04aa6edfe6922",
+   "unpacked_size": 1835923
+  },
+  {
    "name": "MangaDex",
    "pkg": "eu.kanade.tachiyomi.extension.all.mangadex",
    "version": "1.6.7",
@@ -2311,6 +3003,70 @@
    "unpacked_size": 1967918
   },
   {
+   "name": "MangaDNA",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangadna",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangadna-1.6.3.js.gz",
+   "sha256": "0b9b060b45e28d1849bc3f4bdf7b8948a040018c90f936c2470e208aa7ce599f",
+   "size": 680069,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangadna/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5181311401760417052",
+     "name": "MangaDNA",
+     "lang": "en"
+    },
+    {
+     "id": "6255493077716027174",
+     "name": "MangaDNA",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all",
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "f208adeccba7b69c17b6c1fb02efb37ae08d98fc36552361bb9699fe0123869c",
+   "unpacked_size": 2053776
+  },
+  {
+   "name": "Manga Draft",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangadraft",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangadraft-1.6.2.js.gz",
+   "sha256": "9da1b827e9b8f6ed04e1f0f6377d831e49cb2127bfe605041665a9f60cddf948",
+   "size": 661259,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangadraft/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6866320578550428692",
+     "name": "MangaDraft",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "ddf123717b1f5ae6d47b6c296503f5f49299a8b7542ec997f5760da79cf7fd8b",
+   "unpacked_size": 1990865
+  },
+  {
    "name": "MangaFire",
    "pkg": "eu.kanade.tachiyomi.extension.all.mangafire",
    "version": "1.6.42",
@@ -2374,6 +3130,777 @@
    "encoding": "gzip",
    "unpacked_sha256": "601dd10b166912e736e79b9966217fb4c6fe5477a8546ab54d125137e59fbc3f",
    "unpacked_size": 1976051
+  },
+  {
+   "name": "Manga Million",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangamillion",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangamillion-1.6.3.js.gz",
+   "sha256": "5a784e35de4503b88b325051173c08f5abe992270cff12e27e766bf722022804",
+   "size": 552079,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangamillion/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5427621842719614942",
+     "name": "Manga Million",
+     "lang": "en"
+    },
+    {
+     "id": "5892305961700928875",
+     "name": "Manga Million",
+     "lang": "zh-TW"
+    },
+    {
+     "id": "2911411952354074492",
+     "name": "Manga Million",
+     "lang": "th"
+    },
+    {
+     "id": "4065610833485359391",
+     "name": "Manga Million",
+     "lang": "fr"
+    },
+    {
+     "id": "4577634664648892329",
+     "name": "Manga Million",
+     "lang": "ko-KR"
+    },
+    {
+     "id": "8223155082496415999",
+     "name": "Manga Million",
+     "lang": "es"
+    },
+    {
+     "id": "2734295754625319424",
+     "name": "Manga Million",
+     "lang": "it"
+    },
+    {
+     "id": "5083522112166110729",
+     "name": "Manga Million",
+     "lang": "de"
+    },
+    {
+     "id": "268819630254308822",
+     "name": "Manga Million",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "2891770365728881681",
+     "name": "Manga Million",
+     "lang": "es-MX"
+    },
+    {
+     "id": "1593100200301948195",
+     "name": "Manga Million",
+     "lang": "zh-CN"
+    },
+    {
+     "id": "8091532565068406212",
+     "name": "Manga Million",
+     "lang": "es-AR"
+    },
+    {
+     "id": "887261003174638631",
+     "name": "Manga Million",
+     "lang": "pl"
+    },
+    {
+     "id": "915698175702500457",
+     "name": "Manga Million",
+     "lang": "vi"
+    },
+    {
+     "id": "8658975145651377636",
+     "name": "Manga Million",
+     "lang": "el"
+    },
+    {
+     "id": "4612647476728832671",
+     "name": "Manga Million",
+     "lang": "sv"
+    },
+    {
+     "id": "924136623947569832",
+     "name": "Manga Million",
+     "lang": "tl"
+    },
+    {
+     "id": "1026064463101598575",
+     "name": "Manga Million",
+     "lang": "id"
+    },
+    {
+     "id": "6213822016958763806",
+     "name": "Manga Million",
+     "lang": "hi"
+    },
+    {
+     "id": "5282995690670742677",
+     "name": "Manga Million",
+     "lang": "km"
+    },
+    {
+     "id": "4359581031612948871",
+     "name": "Manga Million",
+     "lang": "tr"
+    },
+    {
+     "id": "4931345632004567033",
+     "name": "Manga Million",
+     "lang": "zh-HK"
+    },
+    {
+     "id": "7072636103024322731",
+     "name": "Manga Million",
+     "lang": "cs"
+    },
+    {
+     "id": "9147091841035376048",
+     "name": "Manga Million",
+     "lang": "ru"
+    },
+    {
+     "id": "7668176795520775072",
+     "name": "Manga Million",
+     "lang": "pt"
+    },
+    {
+     "id": "8929911308540155494",
+     "name": "Manga Million",
+     "lang": "ar"
+    },
+    {
+     "id": "15590040638864887",
+     "name": "Manga Million",
+     "lang": "ca"
+    },
+    {
+     "id": "5551097741572713208",
+     "name": "Manga Million",
+     "lang": "zu"
+    },
+    {
+     "id": "2315850565371135870",
+     "name": "Manga Million",
+     "lang": "hu"
+    },
+    {
+     "id": "5584992036496630079",
+     "name": "Manga Million",
+     "lang": "fi"
+    },
+    {
+     "id": "2666027548234219457",
+     "name": "Manga Million",
+     "lang": "sr"
+    },
+    {
+     "id": "4441155752668321511",
+     "name": "Manga Million",
+     "lang": "ro"
+    },
+    {
+     "id": "7011243828207286492",
+     "name": "Manga Million",
+     "lang": "ms"
+    },
+    {
+     "id": "7289714396368196914",
+     "name": "Manga Million",
+     "lang": "nl"
+    },
+    {
+     "id": "929579237282545340",
+     "name": "Manga Million",
+     "lang": "da"
+    },
+    {
+     "id": "6834657567401900124",
+     "name": "Manga Million",
+     "lang": "no"
+    },
+    {
+     "id": "3631292524952989029",
+     "name": "Manga Million",
+     "lang": "af"
+    },
+    {
+     "id": "2724363928085370876",
+     "name": "Manga Million",
+     "lang": "am"
+    },
+    {
+     "id": "5387489493086876209",
+     "name": "Manga Million",
+     "lang": "as"
+    },
+    {
+     "id": "74723524335557167",
+     "name": "Manga Million",
+     "lang": "be"
+    },
+    {
+     "id": "4216116073244413401",
+     "name": "Manga Million",
+     "lang": "bg"
+    },
+    {
+     "id": "5558676463076824263",
+     "name": "Manga Million",
+     "lang": "bho"
+    },
+    {
+     "id": "3018745948328779152",
+     "name": "Manga Million",
+     "lang": "bo"
+    },
+    {
+     "id": "8386412190074568800",
+     "name": "Manga Million",
+     "lang": "ceb"
+    },
+    {
+     "id": "1589325780108086386",
+     "name": "Manga Million",
+     "lang": "cnr"
+    },
+    {
+     "id": "6358192501298664077",
+     "name": "Manga Million",
+     "lang": "cy"
+    },
+    {
+     "id": "3338743057973942273",
+     "name": "Manga Million",
+     "lang": "doi"
+    },
+    {
+     "id": "5117224405152253202",
+     "name": "Manga Million",
+     "lang": "dv"
+    },
+    {
+     "id": "8543983008898706725",
+     "name": "Manga Million",
+     "lang": "ee"
+    },
+    {
+     "id": "6667796628019328824",
+     "name": "Manga Million",
+     "lang": "et"
+    },
+    {
+     "id": "1092903932409577182",
+     "name": "Manga Million",
+     "lang": "eu"
+    },
+    {
+     "id": "5825756469321632200",
+     "name": "Manga Million",
+     "lang": "ga"
+    },
+    {
+     "id": "4008356879355300750",
+     "name": "Manga Million",
+     "lang": "gl"
+    },
+    {
+     "id": "112772419269752319",
+     "name": "Manga Million",
+     "lang": "gn"
+    },
+    {
+     "id": "1475200675181211833",
+     "name": "Manga Million",
+     "lang": "gu"
+    },
+    {
+     "id": "8931530813150822045",
+     "name": "Manga Million",
+     "lang": "haw"
+    },
+    {
+     "id": "6721398754773423468",
+     "name": "Manga Million",
+     "lang": "he"
+    },
+    {
+     "id": "5979003215867695313",
+     "name": "Manga Million",
+     "lang": "hmn"
+    },
+    {
+     "id": "205807037691459493",
+     "name": "Manga Million",
+     "lang": "hr"
+    },
+    {
+     "id": "552427325553042322",
+     "name": "Manga Million",
+     "lang": "hy"
+    },
+    {
+     "id": "8941426273009664978",
+     "name": "Manga Million",
+     "lang": "ig"
+    },
+    {
+     "id": "5112376028850012057",
+     "name": "Manga Million",
+     "lang": "ilo"
+    },
+    {
+     "id": "7396900340998325806",
+     "name": "Manga Million",
+     "lang": "is"
+    },
+    {
+     "id": "668705648188269062",
+     "name": "Manga Million",
+     "lang": "ka"
+    },
+    {
+     "id": "5129348722421252665",
+     "name": "Manga Million",
+     "lang": "kn"
+    },
+    {
+     "id": "1887628834357661808",
+     "name": "Manga Million",
+     "lang": "kok"
+    },
+    {
+     "id": "6172049937493802478",
+     "name": "Manga Million",
+     "lang": "la"
+    },
+    {
+     "id": "3446817490931327750",
+     "name": "Manga Million",
+     "lang": "lb"
+    },
+    {
+     "id": "6781611018446292424",
+     "name": "Manga Million",
+     "lang": "lg"
+    },
+    {
+     "id": "186474585481417758",
+     "name": "Manga Million",
+     "lang": "ln"
+    },
+    {
+     "id": "1323735580513513869",
+     "name": "Manga Million",
+     "lang": "lo"
+    },
+    {
+     "id": "8452234242377665525",
+     "name": "Manga Million",
+     "lang": "lt"
+    },
+    {
+     "id": "2439033374206567907",
+     "name": "Manga Million",
+     "lang": "lus"
+    },
+    {
+     "id": "928811675895839594",
+     "name": "Manga Million",
+     "lang": "lv"
+    },
+    {
+     "id": "4523356718200470668",
+     "name": "Manga Million",
+     "lang": "mai"
+    },
+    {
+     "id": "4309710104190905905",
+     "name": "Manga Million",
+     "lang": "mg"
+    },
+    {
+     "id": "1086559103330444392",
+     "name": "Manga Million",
+     "lang": "mi"
+    },
+    {
+     "id": "5359692889871618781",
+     "name": "Manga Million",
+     "lang": "mk"
+    },
+    {
+     "id": "7641490256991935246",
+     "name": "Manga Million",
+     "lang": "ml"
+    },
+    {
+     "id": "4536742856700281497",
+     "name": "Manga Million",
+     "lang": "mn"
+    },
+    {
+     "id": "5811901247190415780",
+     "name": "Manga Million",
+     "lang": "mni"
+    },
+    {
+     "id": "4345174336752891639",
+     "name": "Manga Million",
+     "lang": "mr"
+    },
+    {
+     "id": "7787356654974754550",
+     "name": "Manga Million",
+     "lang": "mt"
+    },
+    {
+     "id": "4800648865078737843",
+     "name": "Manga Million",
+     "lang": "mww"
+    },
+    {
+     "id": "1802992798406129052",
+     "name": "Manga Million",
+     "lang": "my"
+    },
+    {
+     "id": "6689704801281094754",
+     "name": "Manga Million",
+     "lang": "ne"
+    },
+    {
+     "id": "5897946776363059777",
+     "name": "Manga Million",
+     "lang": "nso"
+    },
+    {
+     "id": "4939099015813575199",
+     "name": "Manga Million",
+     "lang": "ny"
+    },
+    {
+     "id": "4981801343671181438",
+     "name": "Manga Million",
+     "lang": "or"
+    },
+    {
+     "id": "5588923649729104048",
+     "name": "Manga Million",
+     "lang": "pa"
+    },
+    {
+     "id": "2249151303899858757",
+     "name": "Manga Million",
+     "lang": "qu"
+    },
+    {
+     "id": "9222598220899280074",
+     "name": "Manga Million",
+     "lang": "ro-MD"
+    },
+    {
+     "id": "4383326882432232725",
+     "name": "Manga Million",
+     "lang": "rw"
+    },
+    {
+     "id": "8028445692840375802",
+     "name": "Manga Million",
+     "lang": "sa"
+    },
+    {
+     "id": "8085814830678949590",
+     "name": "Manga Million",
+     "lang": "sd"
+    },
+    {
+     "id": "8389235245594996421",
+     "name": "Manga Million",
+     "lang": "si"
+    },
+    {
+     "id": "5129922190807736746",
+     "name": "Manga Million",
+     "lang": "sk"
+    },
+    {
+     "id": "7699490908204038470",
+     "name": "Manga Million",
+     "lang": "sl"
+    },
+    {
+     "id": "4823638889764957944",
+     "name": "Manga Million",
+     "lang": "sm"
+    },
+    {
+     "id": "2498847956286711932",
+     "name": "Manga Million",
+     "lang": "sn"
+    },
+    {
+     "id": "2214921022051163417",
+     "name": "Manga Million",
+     "lang": "sw"
+    },
+    {
+     "id": "2387145796512839007",
+     "name": "Manga Million",
+     "lang": "ta"
+    },
+    {
+     "id": "3410467517391157548",
+     "name": "Manga Million",
+     "lang": "te"
+    },
+    {
+     "id": "8682211298851595282",
+     "name": "Manga Million",
+     "lang": "ts"
+    },
+    {
+     "id": "4271245827756537297",
+     "name": "Manga Million",
+     "lang": "uk"
+    },
+    {
+     "id": "2339118782898784757",
+     "name": "Manga Million",
+     "lang": "xh"
+    },
+    {
+     "id": "5256277817512389247",
+     "name": "Manga Million",
+     "lang": "yi"
+    },
+    {
+     "id": "6036938223018876930",
+     "name": "Manga Million",
+     "lang": "yo"
+    }
+   ],
+   "languages": [
+    "af",
+    "am",
+    "ar",
+    "as",
+    "be",
+    "bg",
+    "bho",
+    "bo",
+    "ca",
+    "ceb",
+    "cnr",
+    "cs",
+    "cy",
+    "da",
+    "de",
+    "doi",
+    "dv",
+    "ee",
+    "el",
+    "en",
+    "es",
+    "es-AR",
+    "es-MX",
+    "et",
+    "eu",
+    "fi",
+    "fr",
+    "ga",
+    "gl",
+    "gn",
+    "gu",
+    "haw",
+    "he",
+    "hi",
+    "hmn",
+    "hr",
+    "hu",
+    "hy",
+    "id",
+    "ig",
+    "ilo",
+    "is",
+    "it",
+    "ka",
+    "km",
+    "kn",
+    "ko-KR",
+    "kok",
+    "la",
+    "lb",
+    "lg",
+    "ln",
+    "lo",
+    "lt",
+    "lus",
+    "lv",
+    "mai",
+    "mg",
+    "mi",
+    "mk",
+    "ml",
+    "mn",
+    "mni",
+    "mr",
+    "ms",
+    "mt",
+    "mww",
+    "my",
+    "ne",
+    "nl",
+    "no",
+    "nso",
+    "ny",
+    "or",
+    "pa",
+    "pl",
+    "pt",
+    "pt-BR",
+    "qu",
+    "ro",
+    "ro-MD",
+    "ru",
+    "rw",
+    "sa",
+    "sd",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "sr",
+    "sv",
+    "sw",
+    "ta",
+    "te",
+    "th",
+    "tl",
+    "tr",
+    "ts",
+    "uk",
+    "vi",
+    "xh",
+    "yi",
+    "yo",
+    "zh-CN",
+    "zh-HK",
+    "zh-TW",
+    "zu"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "b44d150fa26f65e78bb6e0087c071543e8d1ff91a9ae776766d32610960e899a",
+   "unpacked_size": 1658402
+  },
+  {
+   "name": "Manga Multi",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangamulti",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangamulti-1.6.2.js.gz",
+   "sha256": "a27b11e536c1cad4619e60dda97ecacfe103d75ebe4d30d4433d060ed42eee8b",
+   "size": 606374,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangamulti/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4285486314572394667",
+     "name": "Manga Multi",
+     "lang": "tr"
+    },
+    {
+     "id": "7309212159933705862",
+     "name": "Manga Multi",
+     "lang": "en"
+    },
+    {
+     "id": "5330962775201048363",
+     "name": "Manga Multi",
+     "lang": "fr"
+    },
+    {
+     "id": "4781927734331776823",
+     "name": "Manga Multi",
+     "lang": "es"
+    },
+    {
+     "id": "7423224432435999454",
+     "name": "Manga Multi",
+     "lang": "ru"
+    },
+    {
+     "id": "4120878138151019796",
+     "name": "Manga Multi",
+     "lang": "ar"
+    },
+    {
+     "id": "7372134775230993426",
+     "name": "Manga Multi",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "es",
+    "fr",
+    "pt-BR",
+    "ru",
+    "tr"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "1b8c3eec20443bd91d27504e867ae9331627d5b5b688cab699c34352dcce4e21",
+   "unpacked_size": 1835805
+  },
+  {
+   "name": "Manga Omega",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangaomega",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangaomega-1.6.2.js.gz",
+   "sha256": "d31679555647d22efa18b511bede362f6f96d36dd5a542cf661690c10c87d40e",
+   "size": 634745,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangaomega/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2894342535414560681",
+     "name": "Manga Omega",
+     "lang": "en"
+    },
+    {
+     "id": "8289860289735224810",
+     "name": "Manga Omega",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "985b4d09cf40f274148356d883e3ff3906f476eea60953445e406a24485829f6",
+   "unpacked_size": 1913159
   },
   {
    "name": "MANGA Plus by SHUEISHA",
@@ -2453,6 +3980,141 @@
    "unpacked_size": 1648927
   },
   {
+   "name": "MANGA Plus Creators by SHUEISHA",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangapluscreators",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangapluscreators-1.6.2.js.gz",
+   "sha256": "615ce1ca624274d7d73ebf01e6c16609f3c80318445a6a86aff60ae99923317f",
+   "size": 661103,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangapluscreators/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4994699950662723787",
+     "name": "MANGA Plus Creators by SHUEISHA",
+     "lang": "en"
+    },
+    {
+     "id": "1894436225000314286",
+     "name": "MANGA Plus Creators by SHUEISHA",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "80b556a09cf60809027c044d6f45b9cd980b31fd057a9170980e13e91df8d964",
+   "unpacked_size": 1989327
+  },
+  {
+   "name": "MangaTaro",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangataro",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangataro-1.6.2.js.gz",
+   "sha256": "76fd55df6a21607ed7316c1b922f59341c761e61df530859dd4db2e1bbef6252",
+   "size": 685099,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangataro/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8358097306709528603",
+     "name": "MangaTaro",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "ea57d6882e0c7525b29de0bf39b655df128351d8452a83159ca52fc481ab084d",
+   "unpacked_size": 2062731
+  },
+  {
+   "name": "MangaToon (Limited)",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangatoon",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mangatoon-1.6.4.js.gz",
+   "sha256": "5e93b6d658a096f48cad3114aba39532638ddc3328fa8d58db06b3ea5cb318de",
+   "size": 632159,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangatoon/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5676233752760414531",
+     "name": "MangaToon (Limited)",
+     "lang": "zh"
+    },
+    {
+     "id": "4795663388852759880",
+     "name": "MangaToon (Limited)",
+     "lang": "en"
+    },
+    {
+     "id": "6572636034693050219",
+     "name": "MangaToon (Limited)",
+     "lang": "id"
+    },
+    {
+     "id": "6849356311438092898",
+     "name": "MangaToon (Limited)",
+     "lang": "vi"
+    },
+    {
+     "id": "958417049187203678",
+     "name": "MangaToon (Limited)",
+     "lang": "es"
+    },
+    {
+     "id": "6266226783871841407",
+     "name": "MangaToon (Limited)",
+     "lang": "th"
+    },
+    {
+     "id": "6666752184827525866",
+     "name": "MangaToon (Limited)",
+     "lang": "fr"
+    },
+    {
+     "id": "2064722193112934135",
+     "name": "MangaToon (Limited)",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "id",
+    "pt-BR",
+    "th",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "234f52eaafa0460310c65d9f1abe2cdf88d017bf89511e4e61749b00c4124f2e",
+   "unpacked_size": 1900130
+  },
+  {
    "name": "Manga UP!",
    "pkg": "eu.kanade.tachiyomi.extension.all.mangaup",
    "version": "1.6.4",
@@ -2480,6 +4142,1652 @@
    "encoding": "gzip",
    "unpacked_sha256": "75a1a952eb5db05f12c50cad235feb1ab6e40dfa599a2d8d15a03cf228865b93",
    "unpacked_size": 1746811
+  },
+  {
+   "name": "Mango",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mango",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mango-1.6.2.js.gz",
+   "sha256": "d3476022658238342a2812786e849536846ff68e6c47d0e90c0ad5c5899d3262",
+   "size": 508120,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mango/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2882993841250976719",
+     "name": "Mango",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "b957f5288fc05ceb7bffc45074f8a59f68dac5e17c374ec2c5117ce10b6ff9de",
+   "unpacked_size": 1519115
+  },
+  {
+   "name": "Manhuarm",
+   "pkg": "eu.kanade.tachiyomi.extension.all.manhuarm",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.manhuarm-1.6.4.js.gz",
+   "sha256": "f270fdb8fc88f4e2f66233cfeb39f9dc78a947d8a34aeed7440238a9a41247cc",
+   "size": 865362,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/manhuarm/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "797946349800265191",
+     "name": "Manhuarm",
+     "lang": "ar"
+    },
+    {
+     "id": "7690709834650404718",
+     "name": "Manhuarm",
+     "lang": "en"
+    },
+    {
+     "id": "8547169224512757621",
+     "name": "Manhuarm",
+     "lang": "es"
+    },
+    {
+     "id": "8537659881437820380",
+     "name": "Manhuarm",
+     "lang": "fr"
+    },
+    {
+     "id": "6421419166134585378",
+     "name": "Manhuarm",
+     "lang": "id"
+    },
+    {
+     "id": "7611240442736670513",
+     "name": "Manhuarm",
+     "lang": "it"
+    },
+    {
+     "id": "5618121635049025093",
+     "name": "Manhuarm",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "es",
+    "fr",
+    "id",
+    "it",
+    "pt-BR"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "2257f08995170de77b4a834ee22aa8cbadafe6c0b507f1ef04d312e36b9def17",
+   "unpacked_size": 2447034
+  },
+  {
+   "name": "Manta Comics",
+   "pkg": "eu.kanade.tachiyomi.extension.all.manta",
+   "version": "1.6.12",
+   "code": 106012,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.manta-1.6.12.js.gz",
+   "sha256": "95a6614ae337a0214c0b7feffe8b60f61ae91b592eaaaa708d5e69fd14767028",
+   "size": 514543,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/manta/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8753096034341798862",
+     "name": "Manta",
+     "lang": "en"
+    },
+    {
+     "id": "2857546552946901153",
+     "name": "Manta",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.12",
+   "encoding": "gzip",
+   "unpacked_sha256": "fe36eefce8490fe01d4c0ff501a70f73ad44e5aa3c1d569be81de393261302ec",
+   "unpacked_size": 1539847
+  },
+  {
+   "name": "MayoTune",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mayotune",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.mayotune-1.6.2.js.gz",
+   "sha256": "9f7e7385872a8ec55f9e23b1a3c1876b21dbcd3560f85e886475d2c110bc1806",
+   "size": 614333,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mayotune/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1480743237782384863",
+     "name": "MayoTune",
+     "lang": "en"
+    },
+    {
+     "id": "6644592287307303034",
+     "name": "MayoTune",
+     "lang": "ja"
+    }
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "96aa62aeb7f84478e53d57ff332639edb78489d5a09f980a71dedde23489443b",
+   "unpacked_size": 1852266
+  },
+  {
+   "name": "Miau Scan",
+   "pkg": "eu.kanade.tachiyomi.extension.all.miauscan",
+   "version": "1.6.10",
+   "code": 106010,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.miauscan-1.6.10.js.gz",
+   "sha256": "993a3fde4784bb3c541067212eead55b76ba32f1b756a8a1dab6477e939c7beb",
+   "size": 690990,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/miauscan/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2886862669347225416",
+     "name": "Miau Scan",
+     "lang": "es"
+    },
+    {
+     "id": "6705370418823255358",
+     "name": "Miau Scan",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "es",
+    "pt-BR"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.10",
+   "encoding": "gzip",
+   "unpacked_sha256": "1f7e210525013e4af341828cf680d798cc620f60b374632acad5feeebc4c492b",
+   "unpacked_size": 2084743
+  },
+  {
+   "name": "NamiComi",
+   "pkg": "eu.kanade.tachiyomi.extension.all.namicomi",
+   "version": "1.6.3",
+   "code": 106003,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.namicomi-1.6.3.js.gz",
+   "sha256": "ff2987a095faf280493e59b1cbadeff5db270e5b5e11353768999112bf64674b",
+   "size": 590091,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/namicomi/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6815287454679474132",
+     "name": "NamiComi",
+     "lang": "en"
+    },
+    {
+     "id": "7830959603474646022",
+     "name": "NamiComi",
+     "lang": "ar"
+    },
+    {
+     "id": "7871287213449294583",
+     "name": "NamiComi",
+     "lang": "bg"
+    },
+    {
+     "id": "5335008997233394468",
+     "name": "NamiComi",
+     "lang": "ca"
+    },
+    {
+     "id": "1163192659786040070",
+     "name": "NamiComi",
+     "lang": "zh-Hans"
+    },
+    {
+     "id": "7859611418350123856",
+     "name": "NamiComi",
+     "lang": "zh-Hant"
+    },
+    {
+     "id": "2037282477963681758",
+     "name": "NamiComi",
+     "lang": "cs"
+    },
+    {
+     "id": "7548417938714777333",
+     "name": "NamiComi",
+     "lang": "da"
+    },
+    {
+     "id": "7846542287071503597",
+     "name": "NamiComi",
+     "lang": "fil"
+    },
+    {
+     "id": "2688801006759321823",
+     "name": "NamiComi",
+     "lang": "fr"
+    },
+    {
+     "id": "6619013782987672377",
+     "name": "NamiComi",
+     "lang": "de"
+    },
+    {
+     "id": "961340698570426919",
+     "name": "NamiComi",
+     "lang": "he"
+    },
+    {
+     "id": "5974308089281665684",
+     "name": "NamiComi",
+     "lang": "hi"
+    },
+    {
+     "id": "7787558791584052317",
+     "name": "NamiComi",
+     "lang": "hu"
+    },
+    {
+     "id": "1325956500558078102",
+     "name": "NamiComi",
+     "lang": "id"
+    },
+    {
+     "id": "5975471501347973768",
+     "name": "NamiComi",
+     "lang": "it"
+    },
+    {
+     "id": "6873060443067341608",
+     "name": "NamiComi",
+     "lang": "ja"
+    },
+    {
+     "id": "1524915323009957887",
+     "name": "NamiComi",
+     "lang": "ko"
+    },
+    {
+     "id": "6113965282317121452",
+     "name": "NamiComi",
+     "lang": "ms"
+    },
+    {
+     "id": "5296681357952677059",
+     "name": "NamiComi",
+     "lang": "pl"
+    },
+    {
+     "id": "1401973320108574400",
+     "name": "NamiComi",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "4804474291848639489",
+     "name": "NamiComi",
+     "lang": "pt"
+    },
+    {
+     "id": "296214928329015811",
+     "name": "NamiComi",
+     "lang": "ru"
+    },
+    {
+     "id": "3720618907480183068",
+     "name": "NamiComi",
+     "lang": "es-419"
+    },
+    {
+     "id": "7482985666811016125",
+     "name": "NamiComi",
+     "lang": "es"
+    },
+    {
+     "id": "6825567325220655211",
+     "name": "NamiComi",
+     "lang": "th"
+    },
+    {
+     "id": "1404231504220588104",
+     "name": "NamiComi",
+     "lang": "tr"
+    },
+    {
+     "id": "7458865308108369667",
+     "name": "NamiComi",
+     "lang": "uk"
+    }
+   ],
+   "languages": [
+    "ar",
+    "bg",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "en",
+    "es",
+    "es-419",
+    "fil",
+    "fr",
+    "he",
+    "hi",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "ms",
+    "pl",
+    "pt",
+    "pt-BR",
+    "ru",
+    "th",
+    "tr",
+    "uk",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "96ea2c8fa810c6b746d5fc2bb02ddba4aaa7c4dd124494c1dd2db2cd11aabe61",
+   "unpacked_size": 1781790
+  },
+  {
+   "name": "Network Share",
+   "pkg": "eu.kanade.tachiyomi.extension.all.networkshare",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.networkshare-1.6.0.js.gz",
+   "sha256": "e2929d7a8407d697bc40ba92694f1bb9253c36432407e7c3141f6082e099c08a",
+   "size": 786360,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/networkshare/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "73316654420445950",
+     "name": "Network Share",
+     "lang": "all"
+    },
+    {
+     "id": "4148417041769313906",
+     "name": "Network Share (2)",
+     "lang": "all"
+    },
+    {
+     "id": "6392810705613023115",
+     "name": "Network Share (3)",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "b21d6ae88ea0a483d5b7a85abacb63c9edc613eb13dde09e19352d6720e30e06",
+   "unpacked_size": 2373748
+  },
+  {
+   "name": "Niadd",
+   "pkg": "eu.kanade.tachiyomi.extension.all.niadd",
+   "version": "1.6.7",
+   "code": 106007,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.niadd-1.6.7.js.gz",
+   "sha256": "2758081b7bd77fa9960000e3740c7f134c966dba25979ec116cda3e28a349630",
+   "size": 692795,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/niadd/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7623485147777438032",
+     "name": "Niadd",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "6237269852978906906",
+     "name": "Niadd",
+     "lang": "en"
+    },
+    {
+     "id": "1369970040009723082",
+     "name": "Niadd",
+     "lang": "es"
+    },
+    {
+     "id": "8223107200339513324",
+     "name": "Niadd",
+     "lang": "it"
+    },
+    {
+     "id": "1044418267385230402",
+     "name": "Niadd",
+     "lang": "ru"
+    },
+    {
+     "id": "3358885026101433827",
+     "name": "Niadd",
+     "lang": "de"
+    },
+    {
+     "id": "2892666872128744723",
+     "name": "Niadd",
+     "lang": "fr"
+    }
+   ],
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pt-BR",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.7",
+   "encoding": "gzip",
+   "unpacked_sha256": "fda3ff1e3be05887e31980a8f49e3f7413cb991a77d0b3dc771429fa7b515868",
+   "unpacked_size": 2091700
+  },
+  {
+   "name": "NovelCool",
+   "pkg": "eu.kanade.tachiyomi.extension.all.novelcool",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.novelcool-1.6.2.js.gz",
+   "sha256": "3ba4f43c141cf2cf9fa3572527c56027da8a42af55c260cb6a26d211f2e3e215",
+   "size": 690664,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/novelcool/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7570101320206504111",
+     "name": "NovelCool",
+     "lang": "en"
+    },
+    {
+     "id": "438359803442833644",
+     "name": "NovelCool",
+     "lang": "es"
+    },
+    {
+     "id": "4806085996472938237",
+     "name": "NovelCool",
+     "lang": "de"
+    },
+    {
+     "id": "2000643041937250352",
+     "name": "NovelCool",
+     "lang": "ru"
+    },
+    {
+     "id": "1430309870605719983",
+     "name": "NovelCool",
+     "lang": "it"
+    },
+    {
+     "id": "2431307934077353736",
+     "name": "NovelCool",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "1619259951234748770",
+     "name": "NovelCool",
+     "lang": "fr"
+    }
+   ],
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pt-BR",
+    "ru"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "1ff11c36021faaf3f02195a2605f52cacdef3ce41bdff5d0fafe70cec4c34860",
+   "unpacked_size": 2083393
+  },
+  {
+   "name": "One Piece Fans",
+   "pkg": "eu.kanade.tachiyomi.extension.all.onepiecefans",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.onepiecefans-1.6.2.js.gz",
+   "sha256": "934e371a696fcea060beb313858559eb3d502734fb120ea7e99f7305a4b34499",
+   "size": 504379,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/onepiecefans/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3010838382018156522",
+     "name": "One Piece Fans",
+     "lang": "es"
+    },
+    {
+     "id": "6602141352900990132",
+     "name": "One Piece Fans",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "b078681464d808019a3147552f95b703fd00e2f279766b000749999521b48a62",
+   "unpacked_size": 1508962
+  },
+  {
+   "name": "OniSaga",
+   "pkg": "eu.kanade.tachiyomi.extension.all.onisaga",
+   "version": "1.6.7",
+   "code": 106007,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.onisaga-1.6.7.js.gz",
+   "sha256": "eff0e30b6ee9474faf63fd8bb26217cbd741e9ab725305352058af73df9d0172",
+   "size": 668227,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/onisaga/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8616495687402045560",
+     "name": "OniSaga",
+     "lang": "all"
+    },
+    {
+     "id": "2644848669022862951",
+     "name": "OniSaga",
+     "lang": "en"
+    },
+    {
+     "id": "5431409047697637162",
+     "name": "OniSaga",
+     "lang": "fr"
+    },
+    {
+     "id": "5205171098698400162",
+     "name": "OniSaga",
+     "lang": "ja"
+    },
+    {
+     "id": "5348722599884573141",
+     "name": "OniSaga",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "3793216737618759530",
+     "name": "OniSaga",
+     "lang": "pt"
+    },
+    {
+     "id": "5869426157802671832",
+     "name": "OniSaga",
+     "lang": "es-419"
+    },
+    {
+     "id": "9030342464252097773",
+     "name": "OniSaga",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "all",
+    "en",
+    "es",
+    "es-419",
+    "fr",
+    "ja",
+    "pt",
+    "pt-BR"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.7",
+   "encoding": "gzip",
+   "unpacked_sha256": "d5f96bf9d3296c86063f6e4a0ce7bcb6c1a42739462acdd0f0f38793c9fa6dab",
+   "unpacked_size": 2028147
+  },
+  {
+   "name": "Pepper&Carrot",
+   "pkg": "eu.kanade.tachiyomi.extension.all.peppercarrot",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.peppercarrot-1.6.1.js.gz",
+   "sha256": "c7dfecb15e7f96159c2a5d1978e8e24e8d959b05e302d4177e39d7371fa75a45",
+   "size": 679766,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/peppercarrot/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "279282683217001983",
+     "name": "Pepper&Carrot",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "3444e573c15aeac8829411934b8f96b51163815e0a1f309ca16820f73d6a59d7",
+   "unpacked_size": 2050568
+  },
+  {
+   "name": "Pixiv",
+   "pkg": "eu.kanade.tachiyomi.extension.all.pixiv",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.pixiv-1.6.1.js.gz",
+   "sha256": "28d7f5de8ada539bb2fdd8168c70b8dd59e9fdd9a47e44c133b0aa2e77b13a11",
+   "size": 652810,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/pixiv/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4964829535501435742",
+     "name": "Pixiv",
+     "lang": "en"
+    },
+    {
+     "id": "2134233417037741790",
+     "name": "Pixiv",
+     "lang": "ja"
+    },
+    {
+     "id": "6934645150441404855",
+     "name": "Pixiv",
+     "lang": "zh"
+    },
+    {
+     "id": "7732030561788182970",
+     "name": "Pixiv",
+     "lang": "zh-tw"
+    },
+    {
+     "id": "5123765142540943901",
+     "name": "Pixiv",
+     "lang": "ko"
+    }
+   ],
+   "languages": [
+    "en",
+    "ja",
+    "ko",
+    "zh",
+    "zh-tw"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "b2c5aab7cc6a478a1c2ddb761af8d43de80bb792db64ea9ae79baa8d2dc6032c",
+   "unpacked_size": 1978660
+  },
+  {
+   "name": "Plumics",
+   "pkg": "eu.kanade.tachiyomi.extension.all.plumics",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.plumics-1.6.1.js.gz",
+   "sha256": "95818dd7dc0d23c0e9cffd8536f1861428ae5ddc9840c0c8732f28b45afe0ba7",
+   "size": 528079,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/plumics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6064081531524027890",
+     "name": "Plumics",
+     "lang": "fr"
+    },
+    {
+     "id": "6032776058439691872",
+     "name": "Plumics",
+     "lang": "en"
+    },
+    {
+     "id": "70765312798086453",
+     "name": "Plumics",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "fr"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "4d330acc5cb6461aaa51732a5ca547078454525f384dece2d441683ffa7069dc",
+   "unpacked_size": 1576937
+  },
+  {
+   "name": "Project Suki",
+   "pkg": "eu.kanade.tachiyomi.extension.all.projectsuki",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.projectsuki-1.6.2.js.gz",
+   "sha256": "d41780071baf26c1b3e6656e85a444363c9432535bdf935574fa2c8a716c961c",
+   "size": 678561,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/projectsuki/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8965918600406781666",
+     "name": "Project Suki",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "82dbe48dd58492476573515b255505b7535890c38f5d6cee0e73c4c948eb2d40",
+   "unpacked_size": 2055443
+  },
+  {
+   "name": "Qtoon (unoriginal)",
+   "pkg": "eu.kanade.tachiyomi.extension.all.qtoonunoriginal",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.qtoonunoriginal-1.6.2.js.gz",
+   "sha256": "a027c6001e3d8ee23da4c4af19a7d6665b6c27c4a0c482eb9a75532e9ea2ab09",
+   "size": 669348,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/qtoonunoriginal/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7737368858056367259",
+     "name": "Qtoon (unoriginal)",
+     "lang": "en"
+    },
+    {
+     "id": "2899806380745042388",
+     "name": "Qtoon (unoriginal)",
+     "lang": "es"
+    },
+    {
+     "id": "632251902725479642",
+     "name": "Qtoon (unoriginal)",
+     "lang": "fr"
+    },
+    {
+     "id": "4901123399146575201",
+     "name": "Qtoon (unoriginal)",
+     "lang": "pt-BR"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "pt-BR"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "b6d3696c0da3a50958b8700ba24a96be0debe8d0ea25463daf8a1182883473f9",
+   "unpacked_size": 2014476
+  },
+  {
+   "name": "MangaMachina",
+   "pkg": "eu.kanade.tachiyomi.extension.all.rawkumame",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.rawkumame-1.6.4.js.gz",
+   "sha256": "dc4fda06463287837150105595411ff8a1e85aead0c85ca8f0c27e95b55c3def",
+   "size": 640903,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/rawkumame/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5509878196968851775",
+     "name": "MangaMachina",
+     "lang": "en"
+    },
+    {
+     "id": "3962273475579482161",
+     "name": "MangaMachina",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "0d515ebbb9d51b2cd4f63539695d4340537e6a72abc8a854e4536ca84ac908da",
+   "unpacked_size": 1935115
+  },
+  {
+   "name": "Sandra and Woo",
+   "pkg": "eu.kanade.tachiyomi.extension.all.sandraandwoo",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.sandraandwoo-1.6.1.js.gz",
+   "sha256": "ab9d920ed8ac87798763d3df0dda7925ac134003638a4e415d087ac3d7a70014",
+   "size": 633636,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/sandraandwoo/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8111958912268118735",
+     "name": "Sandra und Woo",
+     "lang": "de"
+    },
+    {
+     "id": "8566345145646340492",
+     "name": "Sandra and Woo",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "de",
+    "en"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "f056badfc4a77d1d50177ed62ca5c6b429976b523f084e06cba8d83ded38d6da",
+   "unpacked_size": 1912239
+  },
+  {
+   "name": "SayManhwa",
+   "pkg": "eu.kanade.tachiyomi.extension.all.saymanhwa",
+   "version": "1.6.5",
+   "code": 106005,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.saymanhwa-1.6.5.js.gz",
+   "sha256": "2f866467924a3ceb30b58bce830fc3dffdc850d8a023d030983d8bbd80629a19",
+   "size": 647014,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/saymanhwa/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7915151531599641879",
+     "name": "SayManhwa",
+     "lang": "ar"
+    },
+    {
+     "id": "8656057657953253875",
+     "name": "Say Comics",
+     "lang": "ar"
+    },
+    {
+     "id": "718198470352266702",
+     "name": "SayManhwa",
+     "lang": "de"
+    },
+    {
+     "id": "2359706315597130352",
+     "name": "Say Comics",
+     "lang": "de"
+    },
+    {
+     "id": "160957764321519511",
+     "name": "SayManhwa",
+     "lang": "en"
+    },
+    {
+     "id": "2550435243743833052",
+     "name": "Say Comics",
+     "lang": "en"
+    },
+    {
+     "id": "4746791862486594870",
+     "name": "SayManhwa",
+     "lang": "es"
+    },
+    {
+     "id": "1068327431025196131",
+     "name": "Say Comics",
+     "lang": "es"
+    },
+    {
+     "id": "8842126332542772866",
+     "name": "SayManhwa",
+     "lang": "fil"
+    },
+    {
+     "id": "9102369228946215108",
+     "name": "Say Comics",
+     "lang": "fil"
+    },
+    {
+     "id": "1085765242853690038",
+     "name": "SayManhwa",
+     "lang": "fr"
+    },
+    {
+     "id": "2543172976701949017",
+     "name": "Say Comics",
+     "lang": "fr"
+    },
+    {
+     "id": "2860030111448556554",
+     "name": "SayManhwa",
+     "lang": "id"
+    },
+    {
+     "id": "7296443789601785456",
+     "name": "Say Comics",
+     "lang": "id"
+    },
+    {
+     "id": "3346867097478116902",
+     "name": "SayManhwa",
+     "lang": "ja"
+    },
+    {
+     "id": "8859801074806913109",
+     "name": "Say Comics",
+     "lang": "ja"
+    },
+    {
+     "id": "6718937619873538111",
+     "name": "SayManhwa",
+     "lang": "pt"
+    },
+    {
+     "id": "2446410753629858618",
+     "name": "Say Comics",
+     "lang": "pt"
+    },
+    {
+     "id": "3836842608420894997",
+     "name": "SayManhwa",
+     "lang": "th"
+    },
+    {
+     "id": "3919309447326796331",
+     "name": "Say Comics",
+     "lang": "th"
+    },
+    {
+     "id": "8278038049426902994",
+     "name": "SayManhwa",
+     "lang": "vi"
+    },
+    {
+     "id": "3058494338487277477",
+     "name": "Say Comics",
+     "lang": "vi"
+    },
+    {
+     "id": "6326978194357900073",
+     "name": "SayManhwa",
+     "lang": "zh-Hans"
+    },
+    {
+     "id": "6142980169750450846",
+     "name": "Say Comics",
+     "lang": "zh-Hans"
+    },
+    {
+     "id": "9161706686520081002",
+     "name": "SayManhwa",
+     "lang": "zh-Hant"
+    },
+    {
+     "id": "2965005857105803235",
+     "name": "Say Comics",
+     "lang": "zh-Hant"
+    }
+   ],
+   "languages": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fil",
+    "fr",
+    "id",
+    "ja",
+    "pt",
+    "th",
+    "vi",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "376eb608f7249455a101437e794d959a02aa27f741d6de7a18e97776d7b5dd9a",
+   "unpacked_size": 1955875
+  },
+  {
+   "name": "Seanime",
+   "pkg": "eu.kanade.tachiyomi.extension.all.seanime",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.seanime-1.6.0.js.gz",
+   "sha256": "352939df6a931040f58640b538902c3ab11139692a3395541a21ffb478cf136f",
+   "size": 679277,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/seanime/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1489296881212382145",
+     "name": "Seanime",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "f9bf16030470af4bd10ce47ab0bb755fa2ec96e2dbe576f0fb4a40e5b368edfa",
+   "unpacked_size": 2037105
+  },
+  {
+   "name": "Seinagi",
+   "pkg": "eu.kanade.tachiyomi.extension.all.seinagi",
+   "version": "1.6.7",
+   "code": 106007,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.seinagi-1.6.7.js.gz",
+   "sha256": "ca012f783823e0bb1d437e35678a7eb76972581db15871b448df5855d03cdcd7",
+   "size": 657423,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/seinagi/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "89967806248598714",
+     "name": "Seinagi",
+     "lang": "en"
+    },
+    {
+     "id": "7420083686986747493",
+     "name": "Seinagi",
+     "lang": "es"
+    },
+    {
+     "id": "6038504732416624502",
+     "name": "Seinagi Adulto",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.7",
+   "encoding": "gzip",
+   "unpacked_sha256": "57b44fcd812957768076f8dda3ab023425037d6a6b68dcdc9e7ca4ee31045740",
+   "unpacked_size": 1978986
+  },
+  {
+   "name": "Swarm",
+   "pkg": "eu.kanade.tachiyomi.extension.all.swarm",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.swarm-1.6.0.js.gz",
+   "sha256": "a6efe7a99a8e85e03aed776f12838f378b03432d514fd75e3f92b44c9612b54b",
+   "size": 710344,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/swarm/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7695050792030357361",
+     "name": "Swarm",
+     "lang": "en"
+    },
+    {
+     "id": "8371905513614203015",
+     "name": "Swarm",
+     "lang": "es"
+    },
+    {
+     "id": "8444178327069169054",
+     "name": "Swarm",
+     "lang": "es-419"
+    },
+    {
+     "id": "6651925182941355310",
+     "name": "Swarm",
+     "lang": "fr"
+    },
+    {
+     "id": "2526207649120912532",
+     "name": "Swarm",
+     "lang": "id"
+    },
+    {
+     "id": "3833934207520015622",
+     "name": "Swarm",
+     "lang": "ko"
+    },
+    {
+     "id": "7891324774646423787",
+     "name": "Swarm",
+     "lang": "pl"
+    },
+    {
+     "id": "2379543450603951409",
+     "name": "Swarm",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "4856362822234453672",
+     "name": "Swarm",
+     "lang": "ru"
+    },
+    {
+     "id": "1130156635017499693",
+     "name": "Swarm",
+     "lang": "th"
+    },
+    {
+     "id": "8800126243432184157",
+     "name": "Swarm",
+     "lang": "tr"
+    },
+    {
+     "id": "2686427454710368146",
+     "name": "Swarm",
+     "lang": "vi"
+    },
+    {
+     "id": "4054994833878525767",
+     "name": "Swarm",
+     "lang": "zh"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "es-419",
+    "fr",
+    "id",
+    "ko",
+    "pl",
+    "pt-BR",
+    "ru",
+    "th",
+    "tr",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "5ea8bd3ece3ef0ed8fc335b220fada6fbdddde380a10674e6f2f1a8cde160d67",
+   "unpacked_size": 2139796
+  },
+  {
+   "name": "SwordMangas",
+   "pkg": "eu.kanade.tachiyomi.extension.all.swordmangas",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.swordmangas-1.6.1.js.gz",
+   "sha256": "250a6ca00d0e16363ece511031a66fbbd482217ee77951a0e515e073985d0e23",
+   "size": 623354,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/swordmangas/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1932567923574648765",
+     "name": "SwordMangas",
+     "lang": "es"
+    },
+    {
+     "id": "6517303589557585080",
+     "name": "SwordMangas",
+     "lang": "en"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "de616eb0ee9c19b78991f73a93004d0dacc546d4e76c8f44c123b7edea9a4d09",
+   "unpacked_size": 1884197
+  },
+  {
+   "name": "Taddy INK (Webtoons)",
+   "pkg": "eu.kanade.tachiyomi.extension.all.taddyink",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.taddyink-1.6.1.js.gz",
+   "sha256": "3490c58ba9137affd97f15a7a0eb1730c89e0d1dad31c386a4636acd136ced68",
+   "size": 513224,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/taddyink/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2332326521515456967",
+     "name": "Taddy INK (Webtoons)",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "ba22638bd753827a8a5617328774b2ee7ea28f63a1d6d79f20b4a22228578a7d",
+   "unpacked_size": 1535511
+  },
+  {
+   "name": "Tappytoon",
+   "pkg": "eu.kanade.tachiyomi.extension.all.tappytoon",
+   "version": "1.6.4",
+   "code": 106004,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.tappytoon-1.6.4.js.gz",
+   "sha256": "c01ea10e9bf04e618a8c20d0da620a2fac846f78a3d357fd9c29328aab15f523",
+   "size": 668049,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/tappytoon/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7049142072741547166",
+     "name": "Tappytoon",
+     "lang": "en"
+    },
+    {
+     "id": "8311223969496865438",
+     "name": "Tappytoon",
+     "lang": "fr"
+    },
+    {
+     "id": "8708489334089410870",
+     "name": "Tappytoon",
+     "lang": "de"
+    }
+   ],
+   "languages": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "f99e49f24ca6c896d1bb19211c9811396584926b4dc05b1c3658c82f00142318",
+   "unpacked_size": 2009168
+  },
+  {
+   "name": "The Library of Ohara",
+   "pkg": "eu.kanade.tachiyomi.extension.all.thelibraryofohara",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.thelibraryofohara-1.6.2.js.gz",
+   "sha256": "f78075f7d0febf8d0beb8e3f72d5856f593e43e2da0c831dc98c05c89baffcbe",
+   "size": 593411,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/thelibraryofohara/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4379246890416497052",
+     "name": "The Library of Ohara",
+     "lang": "id"
+    },
+    {
+     "id": "2727140669803764425",
+     "name": "The Library of Ohara",
+     "lang": "en"
+    },
+    {
+     "id": "1081764220356482621",
+     "name": "The Library of Ohara",
+     "lang": "es"
+    },
+    {
+     "id": "282587253597010652",
+     "name": "The Library of Ohara",
+     "lang": "it"
+    },
+    {
+     "id": "8205252065972088770",
+     "name": "The Library of Ohara",
+     "lang": "ar"
+    },
+    {
+     "id": "7219503638837099253",
+     "name": "The Library of Ohara",
+     "lang": "fr"
+    }
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "es",
+    "fr",
+    "id",
+    "it"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "adb5956ab3fdb5c9d0ff5d876cff74ca91728392203281f03cdeb0c981b72267",
+   "unpacked_size": 1799229
+  },
+  {
+   "name": "Toonsutra",
+   "pkg": "eu.kanade.tachiyomi.extension.all.toonsutra",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.toonsutra-1.6.0.js.gz",
+   "sha256": "61587b33963cca666d1e7b29e8fd76c42a37ceab69b75577a235e446f03353be",
+   "size": 650692,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/toonsutra/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8744370575262715547",
+     "name": "Toonsutra",
+     "lang": "en"
+    },
+    {
+     "id": "8816744463756298750",
+     "name": "Toonsutra",
+     "lang": "hi"
+    },
+    {
+     "id": "7517155222716094461",
+     "name": "Toonsutra",
+     "lang": "ta"
+    },
+    {
+     "id": "144029926526451672",
+     "name": "Toonsutra",
+     "lang": "te"
+    },
+    {
+     "id": "6572594807693685551",
+     "name": "Toonsutra",
+     "lang": "kn"
+    },
+    {
+     "id": "581616612619236990",
+     "name": "Toonsutra",
+     "lang": "ml"
+    },
+    {
+     "id": "8361191131163912507",
+     "name": "Toonsutra",
+     "lang": "mr"
+    },
+    {
+     "id": "4161768495874660292",
+     "name": "Toonsutra",
+     "lang": "gu"
+    },
+    {
+     "id": "4123051650560352884",
+     "name": "Toonsutra",
+     "lang": "bn"
+    },
+    {
+     "id": "3870353767862949183",
+     "name": "Toonsutra",
+     "lang": "id"
+    },
+    {
+     "id": "4874013473487383838",
+     "name": "Toonsutra",
+     "lang": "es"
+    },
+    {
+     "id": "5031886295571815977",
+     "name": "Toonsutra",
+     "lang": "pt"
+    }
+   ],
+   "languages": [
+    "bn",
+    "en",
+    "es",
+    "gu",
+    "hi",
+    "id",
+    "kn",
+    "ml",
+    "mr",
+    "pt",
+    "ta",
+    "te"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "encoding": "gzip",
+   "unpacked_sha256": "2d9a92983c9c1271f604e373923f6969364ab332298aefe8efe7480eb6070341",
+   "unpacked_size": 1967476
+  },
+  {
+   "name": "Twicomi",
+   "pkg": "eu.kanade.tachiyomi.extension.all.twicomi",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.twicomi-1.6.1.js.gz",
+   "sha256": "6867b0f9f1bd457170f131729a3940be7d942ffc62dcd942e149ce131d07af9e",
+   "size": 554218,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/twicomi/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4589056979500242728",
+     "name": "Twicomi",
+     "lang": "all"
+    }
+   ],
+   "languages": [
+    "all"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "b621ba6f7c620a1138aa3376a780c2221b568bbb4550275292e6005b02cd97dc",
+   "unpacked_size": 1653876
+  },
+  {
+   "name": "Vinne Veritas - CCC",
+   "pkg": "eu.kanade.tachiyomi.extension.all.vinnieVeritas",
+   "version": "1.6.1",
+   "code": 106001,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.vinnieVeritas-1.6.1.js.gz",
+   "sha256": "66ac6ed43d68475e847f267f2861bb57cbc5d677d4c28f223367df6c3e265304",
+   "size": 589821,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/vinnieVeritas/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9005452006043030878",
+     "name": "Vinnie Veritas - CCC",
+     "lang": "en"
+    },
+    {
+     "id": "2264075849201286666",
+     "name": "Vinnie Veritas - CCC",
+     "lang": "es"
+    }
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "dfd287ac186f352e1b84bd8d8e324bbb24fa7c7fdf86cf9f7d179b926cfeb705",
+   "unpacked_size": 1785664
+  },
+  {
+   "name": "Webcomics",
+   "pkg": "eu.kanade.tachiyomi.extension.all.webcomics",
+   "version": "1.6.14",
+   "code": 106014,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.webcomics-1.6.14.js.gz",
+   "sha256": "b4af5c8d0bd1ae02afa4eb78e95646587e6292f22225deba30c7d9b0290535e6",
+   "size": 644739,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/webcomics/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5830834696627804450",
+     "name": "Webcomics",
+     "lang": "en"
+    },
+    {
+     "id": "5885774493166465039",
+     "name": "Webcomics",
+     "lang": "fr"
+    },
+    {
+     "id": "3396104446323720599",
+     "name": "Webcomics",
+     "lang": "pt"
+    },
+    {
+     "id": "8965174723997547979",
+     "name": "Webcomics",
+     "lang": "es"
+    },
+    {
+     "id": "1203016038113719139",
+     "name": "Webcomics",
+     "lang": "id"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "id",
+    "pt"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "c7744bbbbc403c2ad9ecc340532715ccc67985917e1db4428e6bc86bdd9a3136",
+   "unpacked_size": 1947191
   },
   {
    "name": "Webtoons.com",
@@ -2545,6 +5853,544 @@
    "encoding": "gzip",
    "unpacked_sha256": "132470e18b3941e49fec5bd144a86a993851ef7ac7092e8a2a7108560b25a130",
    "unpacked_size": 1949326
+  },
+  {
+   "name": "XCOMIC",
+   "pkg": "eu.kanade.tachiyomi.extension.all.xcomic",
+   "version": "1.6.11",
+   "code": 106011,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.xcomic-1.6.11.js.gz",
+   "sha256": "24aca0e42444bab7a86497188247bf741ce3bd2812a1ad3ad1a3c2293a14602f",
+   "size": 705757,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xcomic/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7503768123990313103",
+     "name": "XCOMIC",
+     "lang": "all"
+    },
+    {
+     "id": "1951931397842101209",
+     "name": "XCOMIC",
+     "lang": "en"
+    },
+    {
+     "id": "2216072015554312879",
+     "name": "XCOMIC",
+     "lang": "fr"
+    },
+    {
+     "id": "572420542053895720",
+     "name": "XCOMIC",
+     "lang": "es"
+    },
+    {
+     "id": "6439485858797526203",
+     "name": "XCOMIC",
+     "lang": "es-419"
+    },
+    {
+     "id": "8533093209370387548",
+     "name": "XCOMIC",
+     "lang": "pt"
+    },
+    {
+     "id": "1660243857802336382",
+     "name": "XCOMIC",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "8216866031691391623",
+     "name": "XCOMIC",
+     "lang": "ja"
+    },
+    {
+     "id": "6880113725177268823",
+     "name": "XCOMIC",
+     "lang": "ko"
+    },
+    {
+     "id": "2745995474917358674",
+     "name": "XCOMIC",
+     "lang": "zh"
+    },
+    {
+     "id": "7613068814739763778",
+     "name": "XCOMIC",
+     "lang": "zh-Hant"
+    },
+    {
+     "id": "6988172276198305441",
+     "name": "XCOMIC",
+     "lang": "ru"
+    },
+    {
+     "id": "3342417417593468107",
+     "name": "XCOMIC",
+     "lang": "id"
+    },
+    {
+     "id": "5728564989597951801",
+     "name": "XCOMIC",
+     "lang": "af"
+    },
+    {
+     "id": "5553485924656356372",
+     "name": "XCOMIC",
+     "lang": "sq"
+    },
+    {
+     "id": "1056878809650357054",
+     "name": "XCOMIC",
+     "lang": "ar"
+    },
+    {
+     "id": "5327289751828743191",
+     "name": "XCOMIC",
+     "lang": "az"
+    },
+    {
+     "id": "7523608306021299096",
+     "name": "XCOMIC",
+     "lang": "be"
+    },
+    {
+     "id": "6254472971589097316",
+     "name": "XCOMIC",
+     "lang": "bn"
+    },
+    {
+     "id": "2273537187174793317",
+     "name": "XCOMIC",
+     "lang": "bg"
+    },
+    {
+     "id": "4724913414181893079",
+     "name": "XCOMIC",
+     "lang": "my"
+    },
+    {
+     "id": "7688084400938949137",
+     "name": "XCOMIC",
+     "lang": "km"
+    },
+    {
+     "id": "1397059280149027571",
+     "name": "XCOMIC",
+     "lang": "ca"
+    },
+    {
+     "id": "6682070255174061291",
+     "name": "XCOMIC",
+     "lang": "ceb"
+    },
+    {
+     "id": "2613927518629217319",
+     "name": "XCOMIC",
+     "lang": "hr"
+    },
+    {
+     "id": "4176156175816655300",
+     "name": "XCOMIC",
+     "lang": "cs"
+    },
+    {
+     "id": "7194363928743278896",
+     "name": "XCOMIC",
+     "lang": "cv"
+    },
+    {
+     "id": "4542123677259112068",
+     "name": "XCOMIC",
+     "lang": "da"
+    },
+    {
+     "id": "5159790660090858526",
+     "name": "XCOMIC",
+     "lang": "nl"
+    },
+    {
+     "id": "4237179401763840936",
+     "name": "XCOMIC",
+     "lang": "et"
+    },
+    {
+     "id": "2125420972287630427",
+     "name": "XCOMIC",
+     "lang": "eo"
+    },
+    {
+     "id": "8171598833682246858",
+     "name": "XCOMIC",
+     "lang": "eu"
+    },
+    {
+     "id": "5444937582138684030",
+     "name": "XCOMIC",
+     "lang": "fil"
+    },
+    {
+     "id": "4278174372753762939",
+     "name": "XCOMIC",
+     "lang": "fi"
+    },
+    {
+     "id": "1259989312146662534",
+     "name": "XCOMIC",
+     "lang": "ka"
+    },
+    {
+     "id": "780073044470059268",
+     "name": "XCOMIC",
+     "lang": "de"
+    },
+    {
+     "id": "2610384477305802087",
+     "name": "XCOMIC",
+     "lang": "el"
+    },
+    {
+     "id": "1260385570722906246",
+     "name": "XCOMIC",
+     "lang": "gu"
+    },
+    {
+     "id": "1981608347047307401",
+     "name": "XCOMIC",
+     "lang": "he"
+    },
+    {
+     "id": "3943603818795183482",
+     "name": "XCOMIC",
+     "lang": "hi"
+    },
+    {
+     "id": "1768336766100079834",
+     "name": "XCOMIC",
+     "lang": "hu"
+    },
+    {
+     "id": "8671928911161063890",
+     "name": "XCOMIC",
+     "lang": "is"
+    },
+    {
+     "id": "6247109808466815737",
+     "name": "XCOMIC",
+     "lang": "ga"
+    },
+    {
+     "id": "39492592969752036",
+     "name": "XCOMIC",
+     "lang": "gl"
+    },
+    {
+     "id": "7006606499227655211",
+     "name": "XCOMIC",
+     "lang": "it"
+    },
+    {
+     "id": "9103598443106676547",
+     "name": "XCOMIC",
+     "lang": "jv"
+    },
+    {
+     "id": "5662825458844463537",
+     "name": "XCOMIC",
+     "lang": "kk"
+    },
+    {
+     "id": "5513250945759736859",
+     "name": "XCOMIC",
+     "lang": "la"
+    },
+    {
+     "id": "5873548813612603937",
+     "name": "XCOMIC",
+     "lang": "lv"
+    },
+    {
+     "id": "7669766997961625074",
+     "name": "XCOMIC",
+     "lang": "lt"
+    },
+    {
+     "id": "7225841250679865793",
+     "name": "XCOMIC",
+     "lang": "ms"
+    },
+    {
+     "id": "9161882230332210842",
+     "name": "XCOMIC",
+     "lang": "ml"
+    },
+    {
+     "id": "8815142912334455952",
+     "name": "XCOMIC",
+     "lang": "mr"
+    },
+    {
+     "id": "2785458817444909955",
+     "name": "XCOMIC",
+     "lang": "mo"
+    },
+    {
+     "id": "2969083037541457169",
+     "name": "XCOMIC",
+     "lang": "mn"
+    },
+    {
+     "id": "7708594112065781714",
+     "name": "XCOMIC",
+     "lang": "ne"
+    },
+    {
+     "id": "2990284342797257304",
+     "name": "XCOMIC",
+     "lang": "no"
+    },
+    {
+     "id": "771703135489548626",
+     "name": "XCOMIC",
+     "lang": "fa"
+    },
+    {
+     "id": "847318645250524482",
+     "name": "XCOMIC",
+     "lang": "pl"
+    },
+    {
+     "id": "4676314052275465233",
+     "name": "XCOMIC",
+     "lang": "ro"
+    },
+    {
+     "id": "3866187795273682124",
+     "name": "XCOMIC",
+     "lang": "sr"
+    },
+    {
+     "id": "2763632522440069842",
+     "name": "XCOMIC",
+     "lang": "sh"
+    },
+    {
+     "id": "2334798442696489929",
+     "name": "XCOMIC",
+     "lang": "ss"
+    },
+    {
+     "id": "837476130197093292",
+     "name": "XCOMIC",
+     "lang": "si"
+    },
+    {
+     "id": "2930316817181494078",
+     "name": "XCOMIC",
+     "lang": "sk"
+    },
+    {
+     "id": "340134905673471737",
+     "name": "XCOMIC",
+     "lang": "sl"
+    },
+    {
+     "id": "5793474496376459492",
+     "name": "XCOMIC",
+     "lang": "sv"
+    },
+    {
+     "id": "5554000687864573164",
+     "name": "XCOMIC",
+     "lang": "ta"
+    },
+    {
+     "id": "3308329928237254709",
+     "name": "XCOMIC",
+     "lang": "te"
+    },
+    {
+     "id": "6507587179337765602",
+     "name": "XCOMIC",
+     "lang": "th"
+    },
+    {
+     "id": "6593451456647607548",
+     "name": "XCOMIC",
+     "lang": "tr"
+    },
+    {
+     "id": "2213301583269440589",
+     "name": "XCOMIC",
+     "lang": "uk"
+    },
+    {
+     "id": "1367173742044652281",
+     "name": "XCOMIC",
+     "lang": "ur"
+    },
+    {
+     "id": "2649592580793982649",
+     "name": "XCOMIC",
+     "lang": "uz"
+    },
+    {
+     "id": "4245057044546585936",
+     "name": "XCOMIC",
+     "lang": "vi"
+    },
+    {
+     "id": "7623598553676151454",
+     "name": "XCOMIC",
+     "lang": "zu"
+    },
+    {
+     "id": "2042352429095291511",
+     "name": "XCOMIC",
+     "lang": "other"
+    }
+   ],
+   "languages": [
+    "af",
+    "all",
+    "ar",
+    "az",
+    "be",
+    "bg",
+    "bn",
+    "ca",
+    "ceb",
+    "cs",
+    "cv",
+    "da",
+    "de",
+    "el",
+    "en",
+    "eo",
+    "es",
+    "es-419",
+    "et",
+    "eu",
+    "fa",
+    "fi",
+    "fil",
+    "fr",
+    "ga",
+    "gl",
+    "gu",
+    "he",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "is",
+    "it",
+    "ja",
+    "jv",
+    "ka",
+    "kk",
+    "km",
+    "ko",
+    "la",
+    "lt",
+    "lv",
+    "ml",
+    "mn",
+    "mo",
+    "mr",
+    "ms",
+    "my",
+    "ne",
+    "nl",
+    "no",
+    "other",
+    "pl",
+    "pt",
+    "pt-BR",
+    "ro",
+    "ru",
+    "sh",
+    "si",
+    "sk",
+    "sl",
+    "sq",
+    "sr",
+    "ss",
+    "sv",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh",
+    "zh-Hant",
+    "zu"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.11",
+   "encoding": "gzip",
+   "unpacked_sha256": "9e0dfad1b8ebe0e360050e0dd1a5e00dcf9faa56b401d79884b22802af1fc582",
+   "unpacked_size": 2163189
+  },
+  {
+   "name": "xkcd",
+   "pkg": "eu.kanade.tachiyomi.extension.all.xkcd",
+   "version": "1.6.2",
+   "code": 106002,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-8/eu.kanade.tachiyomi.extension.all.xkcd-1.6.2.js.gz",
+   "sha256": "3ee967d70726cade40f71c24acf64c4e82828549bb5af70d2d73ce8ef453f96d",
+   "size": 697432,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xkcd/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 5,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1538249443376436084",
+     "name": "xkcd",
+     "lang": "en"
+    },
+    {
+     "id": "6901469937775055420",
+     "name": "xkcd",
+     "lang": "es"
+    },
+    {
+     "id": "8162821425156695837",
+     "name": "xkcd",
+     "lang": "zh"
+    },
+    {
+     "id": "987306860406766740",
+     "name": "xkcd",
+     "lang": "fr"
+    },
+    {
+     "id": "3742763978853704441",
+     "name": "xkcd",
+     "lang": "ru"
+    }
+   ],
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "ru",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "79a8929d099ab813a5460dc071f7d1d5c2a06096ed2274015e4b3e6bb4c77a50",
+   "unpacked_size": 2048780
   },
   {
    "name": "Aethon Webcomics",
