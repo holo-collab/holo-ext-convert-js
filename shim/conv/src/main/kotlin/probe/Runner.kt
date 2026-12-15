@@ -150,8 +150,12 @@ object Contract {
         return screen
     }
 
-    /** True when the source has at least one row to show. Never throws. */
-    fun hasSettings(src: Source): Boolean = try { screen(src)?.let { rows(it).isNotEmpty() } ?: false } catch (t: Throwable) { false }
+    /**
+     * True when the source has settings, decided the way Mihon decides it: by being configurable. Building the
+     * screen to count its rows ran the source's own setup, which can visit the site (MangaDot reads its whole tag
+     * list there), once per language, so listing a many-language source ran out of time.
+     */
+    fun hasSettings(src: Source): Boolean = src is eu.kanade.tachiyomi.source.ConfigurableSource
 
     internal fun rows(group: androidx.preference.PreferenceGroup): List<androidx.preference.Preference> {
         val out = ArrayList<androidx.preference.Preference>()

@@ -110,7 +110,8 @@ object AnimeRunner {
         return screen
     }
 
-    private fun hasSettings(src: AnimeSource): Boolean = try { screen(src)?.let { Contract.rows(it).isNotEmpty() } ?: false } catch (t: Throwable) { false }
+    /** Configurable, as Aniyomi decides it (see Runner's hasSettings). */
+    private fun hasSettings(src: AnimeSource): Boolean = src is ConfigurableAnimeSource
 
     // ---- tokens: everything a later command needs, so nothing is kept in the module between commands
     private val b64e get() = java.util.Base64.getUrlEncoder().withoutPadding()
