@@ -1848,6 +1848,137 @@
    "unpacked_size": 2015874
   },
   {
+   "name": "Kagane",
+   "pkg": "eu.kanade.tachiyomi.extension.all.kagane",
+   "version": "1.6.43",
+   "code": 106043,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-30/eu.kanade.tachiyomi.extension.all.kagane-1.6.43.js.gz",
+   "sha256": "b1655c51e718896367f5e63324f17d4775e72bf63b3a5bf37ae57803f5a6533b",
+   "size": 683301,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kagane/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4024736764982024684",
+     "name": "Kagane",
+     "lang": "en"
+    },
+    {
+     "id": "1157710231944574609",
+     "name": "Kagane",
+     "lang": "ja"
+    },
+    {
+     "id": "1720654391539317254",
+     "name": "Kagane",
+     "lang": "ko"
+    },
+    {
+     "id": "538178062602483073",
+     "name": "Kagane",
+     "lang": "zh"
+    },
+    {
+     "id": "6291099060619088371",
+     "name": "Kagane",
+     "lang": "es"
+    },
+    {
+     "id": "3249170492103400191",
+     "name": "Kagane",
+     "lang": "es-419"
+    },
+    {
+     "id": "6053574930456302165",
+     "name": "Kagane",
+     "lang": "fr"
+    },
+    {
+     "id": "253007717341293260",
+     "name": "Kagane",
+     "lang": "de"
+    },
+    {
+     "id": "3281832279225761326",
+     "name": "Kagane",
+     "lang": "pt"
+    },
+    {
+     "id": "8929946374100381402",
+     "name": "Kagane",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "8751507648303673848",
+     "name": "Kagane",
+     "lang": "ru"
+    },
+    {
+     "id": "1471532184931679941",
+     "name": "Kagane",
+     "lang": "it"
+    },
+    {
+     "id": "7702420917357144001",
+     "name": "Kagane",
+     "lang": "id"
+    },
+    {
+     "id": "8791972639916297003",
+     "name": "Kagane",
+     "lang": "vi"
+    },
+    {
+     "id": "2006734767320263070",
+     "name": "Kagane",
+     "lang": "th"
+    },
+    {
+     "id": "1008382500205235233",
+     "name": "Kagane",
+     "lang": "pl"
+    },
+    {
+     "id": "9016992318016575502",
+     "name": "Kagane",
+     "lang": "hi"
+    },
+    {
+     "id": "7861921616625741963",
+     "name": "Kagane",
+     "lang": "ar"
+    }
+   ],
+   "languages": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "es-419",
+    "fr",
+    "hi",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pl",
+    "pt",
+    "pt-BR",
+    "ru",
+    "th",
+    "vi",
+    "zh"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.43",
+   "encoding": "gzip",
+   "unpacked_sha256": "5afe413d6d52aacca6b82e0516dfbb28d20d9dfed09c88aac34383852f0acb66",
+   "unpacked_size": 2071384
+  },
+  {
    "name": "Kodoku Studio",
    "pkg": "eu.kanade.tachiyomi.extension.all.kodokustudio",
    "version": "1.6.58",
@@ -8522,9 +8653,9 @@
    "code": 106030,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-9/eu.kanade.tachiyomi.extension.en.atsumaru-1.6.30.js.gz",
-   "sha256": "7940693afa444e4f97d9dba98d47455e9a3a938f4283fdac1ce5886fe5116f18",
-   "size": 565250,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-30/eu.kanade.tachiyomi.extension.en.atsumaru-1.6.30.js.gz",
+   "sha256": "6ad8af0e926271aa597f1a3ed6432a94aeab51debdb37f2f3b92099b10b6bd5c",
+   "size": 565171,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/atsumaru/res/mipmap-xhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -8541,8 +8672,8 @@
    "upstream": "keiyoushi/extensions-source",
    "upstream_version": "1.6.30",
    "encoding": "gzip",
-   "unpacked_sha256": "2dcdd60b2e767d2f9eb9c9c1c79e1f4646b4ebc1f31a19202a8f5e370afa4341",
-   "unpacked_size": 1692284
+   "unpacked_sha256": "ba341446e293f58a990ef57e4d9bef6251100c96a5c5d96f98efb66c7d987834",
+   "unpacked_size": 1694747
   },
   {
    "name": "aurora",
@@ -9334,9 +9465,9 @@
    "code": 106013,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-10/eu.kanade.tachiyomi.extension.en.comizy-1.6.13.js.gz",
-   "sha256": "cc8a248bddbb0e5a77c95b3af11a5c1a1fb926080645c10ff34d028a280014a7",
-   "size": 656517,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-30/eu.kanade.tachiyomi.extension.en.comizy-1.6.13.js.gz",
+   "sha256": "e8a69f0a898e8e24478d163769b1a8daf49ffa8d87c439c89347b8cf3cf1ddbc",
+   "size": 657221,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comizy/res/mipmap-xhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -9353,8 +9484,8 @@
    "upstream": "keiyoushi/extensions-source",
    "upstream_version": "1.6.13",
    "encoding": "gzip",
-   "unpacked_sha256": "a2f7cf16da2246c4ae4c65989637fcfa7683251f5553111afaeffe473353ef30",
-   "unpacked_size": 1982855
+   "unpacked_sha256": "5fb4b8ba4a5229a98c2f6d3e07094580b4fcf053ca3a34f680b67e0ac7c3f8c0",
+   "unpacked_size": 1985199
   },
   {
    "name": "Complex Bowler",
@@ -12234,9 +12365,9 @@
    "code": 106044,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-11/eu.kanade.tachiyomi.extension.en.mangabuddy-1.6.44.js.gz",
-   "sha256": "fd3d17e57e4afe61802cc054f17c1251325d0fc326393ae861d6a62da11b1085",
-   "size": 656515,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-30/eu.kanade.tachiyomi.extension.en.mangabuddy-1.6.44.js.gz",
+   "sha256": "5a677eb59a34fed1e64f5439479403d10e928ed36c6e5f8cdc69ab9b2bd3e35a",
+   "size": 657218,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangabuddy/res/mipmap-xhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -12253,8 +12384,8 @@
    "upstream": "keiyoushi/extensions-source",
    "upstream_version": "1.6.44",
    "encoding": "gzip",
-   "unpacked_sha256": "265cf4484382a394e14991f04e757ec5f17dc560fec0905c5046587ae444da98",
-   "unpacked_size": 1982855
+   "unpacked_sha256": "014f534ea9e78b4cd7a57400fbfdf33a84615a580cd2a0acbf1e1aa8ec192798",
+   "unpacked_size": 1985199
   },
   {
    "name": "MangaCherri",
@@ -16298,9 +16429,9 @@
    "code": 106010,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-13/eu.kanade.tachiyomi.extension.en.reimanga-1.6.10.js.gz",
-   "sha256": "b58708634d584eceaef7cedb6b274af8cae94cff90be074f84eb9a907388fc57",
-   "size": 693125,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-30/eu.kanade.tachiyomi.extension.en.reimanga-1.6.10.js.gz",
+   "sha256": "830f7ac3caf03411d7eb4cbf28d93bd112c8dc028bded36a947a51eb70ab7f06",
+   "size": 693830,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/reimanga/res/mipmap-xhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -16317,8 +16448,8 @@
    "upstream": "keiyoushi/extensions-source",
    "upstream_version": "1.6.10",
    "encoding": "gzip",
-   "unpacked_sha256": "c3342b9408e32c86f2d6b09b044aa688e4096a9a1608af3f09367c6cf6449ca9",
-   "unpacked_size": 2095735
+   "unpacked_sha256": "1f916d1bbcef2fe068686b3e3cb99eeedd892eac49498b0156e9a30ef624ea4a",
+   "unpacked_size": 2096731
   },
   {
    "name": "Renascans",

@@ -29,12 +29,6 @@
   "detail": "java.net.Authenticator; java.net.CookieManager; javax.net.ssl.HttpsURLConnection; java.net.URL.openConnection",
   "version": "14.22"
  },
- "eu.kanade.tachiyomi.extension.all.kagane": {
-  "category": "module_trap",
-  "converter": "d5e602de4bae",
-  "detail": "sources: the extension didn't answer within 60 s",
-  "version": "1.6.43"
- },
  "eu.kanade.tachiyomi.extension.all.webtoons": {
   "category": "missing_stand_in",
   "converter": "d5e602de4bae",

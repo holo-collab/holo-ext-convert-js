@@ -9053,9 +9053,9 @@
    "code": 106015,
    "lang": "en",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-14/eu.kanade.tachiyomi.extension.en.toonilyme-1.6.15.js.gz",
-   "sha256": "be00792cf68d92246cae4e9704c69d01edc94c0a1def90c222024714ba36f12a",
-   "size": 657053,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-30/eu.kanade.tachiyomi.extension.en.toonilyme-1.6.15.js.gz",
+   "sha256": "988b3f2d692dcb918bb0b9868811d7f2a1d80c93e9d028505494152bbdbc6b41",
+   "size": 658152,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/toonilyme/res/mipmap-xhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -9072,8 +9072,8 @@
    "upstream": "keiyoushi/extensions-source",
    "upstream_version": "1.6.15",
    "encoding": "gzip",
-   "unpacked_sha256": "a5a7c916af13d427dc17518e4dec8952a1fccda450ace7cd08faee6caa320693",
-   "unpacked_size": 1986240
+   "unpacked_sha256": "6196f8f257f0152bc0b89822185c89e683a9dacfc7507a6164b8f4eed53cb085",
+   "unpacked_size": 1988135
   },
   {
    "name": "Toptoon",
