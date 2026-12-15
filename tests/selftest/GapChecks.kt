@@ -214,4 +214,56 @@ fun gapChecks2(c: Checks) {
         expect("split", "a|b", pa.split("a12b").joinToString("|"))
         expect("replaceAll", "X-X", pa.matcher("12-34").replaceAll("X"))
     }
+    // Jsoup.connect: jsoup's own downloader needs Java networking a module lacks; the page is asked of the module's client
+    c.check("Jsoup.connect builds its request for the module's network client") {
+        val conn = org.jsoup.Jsoup.connect("https://jsoup.invalid/list?x=1")
+            .userAgent("UA").referrer("https://ref.invalid/").header("X-Test", "y")
+            .cookie("a", "1").cookie("b", "2").data("q", "one two")
+        if (conn !is probe.HostJsoupConnection) throw AssertionError("not the module's stand-in")
+        val req = conn.buildRequest()
+        expect("get method", "GET", req.method)
+        expect("get url", "https://jsoup.invalid/list?x=1&q=one%20two", req.url.toString())
+        expect("user agent", "UA", req.header("User-Agent") ?: "null")
+        expect("referer", "https://ref.invalid/", req.header("Referer") ?: "null")
+        expect("header", "y", req.header("X-Test") ?: "null")
+        expect("cookies", "a=1; b=2", req.header("Cookie") ?: "null")
+        val post = org.jsoup.Jsoup.connect("https://jsoup.invalid/send").data("k", "v w").method(org.jsoup.Connection.Method.POST)
+        val preq = (post as probe.HostJsoupConnection).buildRequest()
+        expect("post method", "POST", preq.method)
+        val buf = okio.Buffer(); preq.body!!.writeTo(buf)
+        expect("post body", "k=v+w", buf.readUtf8())
+        val raw = org.jsoup.Jsoup.connect("https://jsoup.invalid/json").requestBody("{\"a\":1}").header("Content-Type", "application/json").method(org.jsoup.Connection.Method.POST)
+        val rreq = (raw as probe.HostJsoupConnection).buildRequest()
+        val rbuf = okio.Buffer(); rreq.body!!.writeTo(rbuf)
+        expect("raw body", "{\"a\":1}", rbuf.readUtf8())
+        expect("raw type", "application/json", rreq.body!!.contentType()?.toString()?.substringBefore(';') ?: "null")
+    }
+    // P-256 keys and SHA256withECDSA (MadaraDex signs its requests): made and checked in the module itself
+    c.check("EC P-256 key pairs and SHA256withECDSA signatures") {
+        val hex = { b: ByteArray -> b.joinToString("") { "%02x".format(it.toInt() and 0xff) } }
+        // The public key of private key 7, as the JDK derives it (it accepts the JDK's signatures made with key 7).
+        expect("fixed point", "3059301306072a8648ce3d020106082a8648ce3d030107034200048e533b6fa0bf7b4625bb30667c01fb607ef9f8b8a80fef5b300628703187b2a373eb1dbde03318366d069f83a6f5900053c73633cb041b21c55e1a86c1f400b4",
+            hex(probe.holo.ec.P256.publicKeyX509(probe.holo.ec.P256.publicPoint(java.math.BigInteger.valueOf(7)))))
+        val g = java.security.KeyPairGenerator.getInstance("EC")
+        g.initialize(java.security.spec.ECGenParameterSpec("secp256r1"))
+        val kp = g.generateKeyPair()
+        expect("public format", "X.509", kp.public.format)
+        expect("public length", "91", kp.public.encoded.size.toString())
+        if (System.getProperty("probe.jvm") == null) {
+            val msg = "sign me".toByteArray()
+            val s = java.security.Signature.getInstance("SHA256withECDSA")
+            s.initSign(kp.private); s.update(msg)
+            val sig = s.sign()
+            val v = java.security.Signature.getInstance("SHA256withECDSA")
+            v.initVerify(kp.public); v.update(msg)
+            expect("verifies", "true", v.verify(sig).toString())
+            v.initVerify(kp.public); v.update("other".toByteArray())
+            expect("other data", "false", v.verify(sig).toString())
+        }
+        val other = java.security.KeyPairGenerator.getInstance("EC")
+        other.initialize(java.security.spec.ECGenParameterSpec("secp384r1"))
+        try { other.generateKeyPair(); throw AssertionError("secp384r1 should be refused") } catch (e: IllegalStateException) {
+            expect("refusal", "key pair generation (EC secp384r1) is not available in a module", e.message ?: "null")
+        }
+    }
 }

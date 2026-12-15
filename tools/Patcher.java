@@ -41,6 +41,7 @@ public class Patcher {
         r("java/nio/charset/Charset", "forName", "(Ljava/lang/String;)Ljava/nio/charset/Charset;", "charsetForName", "(Ljava/lang/String;)Ljava/nio/charset/Charset;");
         r("java/net/URL", "openStream", "()Ljava/io/InputStream;", "urlOpenStream", "(Ljava/net/URL;)Ljava/io/InputStream;");
         r("java/net/URL", "openConnection", "()Ljava/net/URLConnection;", "openConnection", "(Ljava/net/URL;)Ljava/net/URLConnection;");
+        r("org/jsoup/Jsoup", "connect", "(Ljava/lang/String;)Lorg/jsoup/Connection;", "jsoupConnect", "(Ljava/lang/String;)Lorg/jsoup/Connection;");
         r("java/lang/Thread", "sleep", "(J)V", "sleep", "(J)V");
         r("java/util/concurrent/ConcurrentHashMap", "newKeySet", "()Ljava/util/HashSet;", "newKeySet", "()Ljava/util/HashSet;");
         // One thread only: a started thread runs to its end at once, so joining it has nothing to wait for.

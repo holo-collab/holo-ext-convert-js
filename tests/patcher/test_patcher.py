@@ -28,6 +28,9 @@ class Rewrite(unittest.TestCase):
         shutil.rmtree(base, ignore_errors=True)
         (base / "src/okhttp3").mkdir(parents=True)
         (base / "src/x").mkdir(parents=True)
+        (base / "src/org/jsoup").mkdir(parents=True)
+        (base / "src/org/jsoup/Connection.java").write_text("package org.jsoup; public interface Connection { }")
+        (base / "src/org/jsoup/Jsoup.java").write_text("package org.jsoup; public class Jsoup { public static Connection connect(String u) { return null; } }")
         (base / "src/okhttp3/CacheControl.java").write_text(
             "package okhttp3; public class CacheControl { public static class Builder { public Builder maxAge_LRDsOJo(long d) { return this; } "
             "public Builder keepMe_other(long d) { return this; } } }")
@@ -57,6 +60,7 @@ class Rewrite(unittest.TestCase):
             "java.security.AccessController.getContext().checkPermission(null); "
             "Thread th = new Thread(new ThreadGroup(\"A\"), () -> {}, \"t\", 8388608L); th.start(); try { th.join(); } catch (Exception e) {} th.interrupt(); "
             "Object lk = new Object(); synchronized (lk) { try { lk.wait(5L, 1); lk.wait(5L); lk.wait(); } catch (Exception e) {} } "
+            "org.jsoup.Jsoup.connect(\"https://a.invalid/\"); "
             "java.util.regex.Pattern p = java.util.regex.Pattern.compile(\"a\"); java.util.regex.Matcher m = p.matcher(\"a\"); java.util.regex.MatchResult mr = m; m.find(); mr.groupCount(); "
             "java.lang.invoke.VarHandle.fullFence(); java.lang.invoke.VarHandle.acquireFence(); "
             "return b.maxAge_LRDsOJo(5).keepMe_other(1); } }")
@@ -94,6 +98,7 @@ class Rewrite(unittest.TestCase):
         self.assertIn("probe/Compat.objectWait:(Ljava/lang/Object;J)V", p)
         self.assertIn("probe/Compat.objectWait:(Ljava/lang/Object;)V", p)
         self.assertNotIn("java/lang/Object.wait", p)
+        self.assertIn("probe/Compat.jsoupConnect", p)                      # jsoup's own downloader needs Java networking
         self.assertIn("\"equals-impl0\"", p)                              # the "-impl0" form (equals of an inline class)
         self.assertIn("other_impl_not", p)
         self.assertIn("probe/holo/java/util/regex/Pattern", p)

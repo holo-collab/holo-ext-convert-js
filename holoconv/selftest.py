@@ -280,7 +280,7 @@ def anime(S, log, wasm=None):
            got == ["words [ab:200][ :0][12:100][,:0]", "norm abc x", "search 1 3 -1 cmp 0", "iter xydone"], f"{got} {err}")
         got, err = rows_of(93)
         ok("key pairs refuse; a thread with a group runs; web view: without the app it asks the person to open the page (a tagged error), with a test double the page's requests reach the client",
-           got == ["keys: key pair generation (EC) is not available in a module", "thread ran",
+           got == ["keys: key pair generation (RSA) is not available in a module", "thread ran",
                    "ls1 null", "ls2 null", "ls3 \"tok\"", "ls4 null", "ls5 null",
                    "webview: HOLO_BROWSER_CHALLENGE \"https://a.invalid/page\"", "challenge url https://a.invalid/page", "again: web view is not available: the app does not provide one for modules yet",
                    "script result {\"len\":4}", "GET https://a.invalid/x.m3u8 main=false ref=https://a.invalid/", "finished https://a.invalid/page#done", "error boom"], f"{got} {err}")

@@ -171,6 +171,9 @@ public final class Compat {
 
     public static java.io.InputStream urlOpenStream(java.net.URL url) throws java.io.IOException { return probe.UrlFetchKt.fetchUrl(url); }
 
+    /** Jsoup.connect: the page is asked of the module's network client (jsoup's own downloader needs Java networking). */
+    public static org.jsoup.Connection jsoupConnect(String url) { return new probe.HostJsoupConnection(url); }
+
     public static int availableProcessors(Runtime r) { return 1; }
 
     public static java.lang.reflect.Type getGenericSuperclass(Class<?> c) { return null; }

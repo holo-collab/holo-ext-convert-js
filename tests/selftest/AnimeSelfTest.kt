@@ -129,7 +129,7 @@ class AnimeSelfTestSource : AnimeHttpSource(), ConfigurableAnimeSource {
             }
             93 -> {
                 // key pairs and thread groups (script engines on a big stack), then the web view
-                try { java.security.KeyPairGenerator.getInstance("EC").generateKeyPair(); rows.add("no error") } catch (e: IllegalStateException) { rows.add("keys: ${e.message}") }
+                try { java.security.KeyPairGenerator.getInstance("RSA").generateKeyPair(); rows.add("no error") } catch (e: IllegalStateException) { rows.add("keys: ${e.message}") }
                 var ran = ""
                 val th = Thread(ThreadGroup("A"), { ran += "ran" }, "thread_rhino", 8388608L)
                 th.start(); th.join()
