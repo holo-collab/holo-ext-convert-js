@@ -333,7 +333,7 @@ object Runner {
                     val cookies = src.client.cookieJar().loadForRequest(req.url)
                     if (cookies.isNotEmpty()) out.append("header\tCookie\t").append(esc(cookies.joinToString("; ") { "${it.name}=${it.value}" })).append('\n')
                 }
-                if (parts[0] == "image" && hasCustomInterceptors(src)) {
+                if ((parts[0] == "image" || parts[0] == "cover") && hasCustomInterceptors(src)) {
                     out.append("intercept\ttrue\n")
                 }
             }

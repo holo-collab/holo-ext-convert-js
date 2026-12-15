@@ -186,4 +186,16 @@ public final class Compat {
     public static Class<?>[] getClassContext(SecurityManager m) { return new Class<?>[0]; }
     public static void accessCheck(java.security.AccessControlContext c, java.security.Permission p) {}
     public static void varHandleFence() {}
+
+    private static final StackTraceElement[] SYNTHETIC_STACK_TRACE = new StackTraceElement[] {
+        new StackTraceElement("_COROUTINE._BOUNDARY", "_", "_", -1)
+    };
+
+    /** TeaVM JS returns an empty stack trace array when debug tables are omitted; provide a synthetic frame so
+     *  callers like kotlinx.coroutines StackTraceRecoveryKt do not crash reading stackTrace[0].fileName. */
+    public static StackTraceElement[] getStackTrace(Throwable t) {
+        if (t == null) return SYNTHETIC_STACK_TRACE;
+        StackTraceElement[] st = t.getStackTrace();
+        return (st != null && st.length > 0) ? st : SYNTHETIC_STACK_TRACE;
+    }
 }

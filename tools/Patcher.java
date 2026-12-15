@@ -69,6 +69,9 @@ public class Patcher {
         r("java/lang/invoke/VarHandle", "releaseFence", "()V", "varHandleFence", "()V");
         r("java/lang/invoke/VarHandle", "loadLoadFence", "()V", "varHandleFence", "()V");
         r("java/lang/invoke/VarHandle", "storeStoreFence", "()V", "varHandleFence", "()V");
+        // TeaVM JS leaves Throwable.getStackTrace() empty in release builds; kotlinx.coroutines' StackTraceRecoveryKt
+        // dereferences stackTrace[0].fileName in <clinit> and crashes coroutine exception propagation when empty.
+        r("java/lang/Throwable", "getStackTrace", "()[Ljava/lang/StackTraceElement;", "getStackTrace", "(Ljava/lang/Throwable;)[Ljava/lang/StackTraceElement;");
     }
 
     /**
@@ -193,6 +196,10 @@ public class Patcher {
                         if (to == null && op == Opcodes.INVOKEVIRTUAL && mname.equals("getClassContext") && mdesc.equals("()[Ljava/lang/Class;")) {
                             // SecurityManager subclasses invoke getClassContext() on `this`.
                             to = REDIRECT.get("java/lang/SecurityManager." + mname + mdesc);
+                        }
+                        if (to == null && op == Opcodes.INVOKEVIRTUAL && mname.equals("getStackTrace") && mdesc.equals("()[Ljava/lang/StackTraceElement;")) {
+                            // Exception/Throwable subclasses call getStackTrace() on subclasses.
+                            to = REDIRECT.get("java/lang/Throwable." + mname + mdesc);
                         }
                         if (to != null) {
                             rewritten++;

@@ -3,6 +3,7 @@ package probe;
 /** Module entry: serve host commands until the host says stop. */
 public final class Main {
     public static void main(String[] args) {
+        System.setProperty("kotlinx.coroutines.stacktrace.recovery", "false");
         while (true) {
             String cmd = Host.nextCommand();
             if (cmd == null) {
