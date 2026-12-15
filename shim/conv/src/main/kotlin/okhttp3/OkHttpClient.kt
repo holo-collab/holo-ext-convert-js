@@ -170,7 +170,13 @@ internal class ProbeCall(private val client: OkHttpClient, private val originalR
 
     override fun execute(): Response {
         executed = true
-        val chain = ProbeChain(this, client, client.interceptors() + client.networkInterceptors() + HostInterceptor(client), 0, originalRequest)
+        val chain = ProbeChain(
+            this,
+            client,
+            client.interceptors() + RedirectInterceptor(client) + client.networkInterceptors() + HostInterceptor(client),
+            0,
+            originalRequest,
+        )
         return chain.proceed(originalRequest)
     }
 
@@ -197,44 +203,54 @@ internal class ProbeCall(private val client: OkHttpClient, private val originalR
     override fun clone(): Call = ProbeCall(client, originalRequest)
 }
 
-/** The last step: hand the request to the host, follow redirects, build an OkHttp Response. */
-internal class HostInterceptor(private val client: OkHttpClient) : Interceptor {
+/** Follows redirects outside networkInterceptors (so networkInterceptors run per-hop and see the final request URL). */
+internal class RedirectInterceptor(private val client: OkHttpClient) : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
         var request = chain.request()
         var redirects = 0
         while (true) {
-            val cookies = client.cookieJar().loadForRequest(request.url)
-            if (cookies.isNotEmpty() && request.header("Cookie") == null) {
-                request = request.newBuilder().header("Cookie", cookies.joinToString("; ") { "${it.name}=${it.value}" }).build()
-            }
-            val bodyBytes = request.body?.let { b -> okio.Buffer().also { b.writeTo(it) }.readByteArray() }
-            val contentType = request.body?.contentType()?.toString()
-            val raw = Host.http(request.method, request.url.toString(), request.headers.toMultimapFlat(contentType), bodyBytes)
-                ?: throw IOException("host: network error for ${request.url}")
-            val headers = Headers.Builder().apply { for ((k, v) in raw.headers) addUnsafeNonAscii(k, v) }.build()
-            val cookiesSet = Cookie.parseAll(request.url, headers)
-            if (cookiesSet.isNotEmpty()) client.cookieJar().saveFromResponse(request.url, cookiesSet)
-            val location = headers["Location"]
-            if (client.followRedirects() && raw.status in setOf(301, 302, 303, 307, 308) && location != null && redirects < 10) {
-                val next = request.url.resolve(location) ?: throw IOException("bad redirect")
-                val b = request.newBuilder().url(next)
-                if (raw.status == 303 || ((raw.status == 301 || raw.status == 302) && request.method == "POST")) b.method("GET", null)
-                request = b.build()
-                redirects++
-                continue
-            }
-            val mediaType = headers["Content-Type"]?.toMediaTypeOrNull()
-            return Response.Builder()
-                .request(request)
-                .protocol(Protocol.HTTP_1_1)
-                .code(raw.status)
-                .message(raw.reason)
-                .headers(headers)
-                .body(raw.body.toResponseBody(mediaType))
-                .sentRequestAtMillis(raw.sentAt)
-                .receivedResponseAtMillis(raw.receivedAt)
-                .build()
+            val response = chain.proceed(request)
+            val code = response.code
+            val location = response.header("Location")
+            val shouldFollow = client.followRedirects() && code in setOf(301, 302, 303, 307, 308) && location != null && redirects < 10
+            if (!shouldFollow) return response
+            val next = request.url.resolve(location!!) ?: return response
+            if (!client.followSslRedirects() && next.scheme != request.url.scheme) return response
+            response.close()
+            val b = request.newBuilder().url(next)
+            if (code == 303 || ((code == 301 || code == 302) && request.method == "POST")) b.method("GET", null)
+            request = b.build()
+            redirects++
         }
+    }
+}
+
+/** The last step: execute one hop via the host and build an OkHttp Response. */
+internal class HostInterceptor(private val client: OkHttpClient) : Interceptor {
+    override fun intercept(chain: Interceptor.Chain): Response {
+        var request = chain.request()
+        val cookies = client.cookieJar().loadForRequest(request.url)
+        if (cookies.isNotEmpty() && request.header("Cookie") == null) {
+            request = request.newBuilder().header("Cookie", cookies.joinToString("; ") { "${it.name}=${it.value}" }).build()
+        }
+        val bodyBytes = request.body?.let { b -> okio.Buffer().also { b.writeTo(it) }.readByteArray() }
+        val contentType = request.body?.contentType()?.toString()
+        val raw = Host.http(request.method, request.url.toString(), request.headers.toMultimapFlat(contentType), bodyBytes)
+            ?: throw IOException("host: network error for ${request.url}")
+        val headers = Headers.Builder().apply { for ((k, v) in raw.headers) addUnsafeNonAscii(k, v) }.build()
+        val cookiesSet = Cookie.parseAll(request.url, headers)
+        if (cookiesSet.isNotEmpty()) client.cookieJar().saveFromResponse(request.url, cookiesSet)
+        val mediaType = headers["Content-Type"]?.toMediaTypeOrNull()
+        return Response.Builder()
+            .request(request)
+            .protocol(Protocol.HTTP_1_1)
+            .code(raw.status)
+            .message(raw.reason)
+            .headers(headers)
+            .body(raw.body.toResponseBody(mediaType))
+            .sentRequestAtMillis(raw.sentAt)
+            .receivedResponseAtMillis(raw.receivedAt)
+            .build()
     }
 
     private fun Headers.toMultimapFlat(contentType: String?): List<Pair<String, String>> {
