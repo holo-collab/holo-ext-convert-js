@@ -1,43 +1,43 @@
 {
  "eu.kanade.tachiyomi.animeextension.all.hentaitorrent": {
   "category": "missing_stand_in",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.6"
  },
  "eu.kanade.tachiyomi.animeextension.all.nyaatorrent": {
   "category": "missing_stand_in",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.7"
  },
  "eu.kanade.tachiyomi.animeextension.all.ptorrent": {
   "category": "missing_stand_in",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.6"
  },
  "eu.kanade.tachiyomi.animeextension.en.hanime": {
   "category": "teavm_error",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "/home/debian/holo-ext-convert-js/work/build/yuzono/eu.kanade.tachiyomi.animeextension.en.hanime/conv/src/main/java/probe/Compat.java:185: warning: [removal] SecurityManager in java.lang has been deprecated and marked for removal | public st",
   "version": "16.26"
  },
  "eu.kanade.tachiyomi.animeextension.es.hentaijk": {
   "category": "missing_stand_in",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "java.net.Authenticator; java.net.CookieManager; javax.net.ssl.HttpsURLConnection; java.net.URL.openConnection",
   "version": "14.22"
  },
  "eu.kanade.tachiyomi.extension.all.kagane": {
   "category": "module_trap",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "sources: the extension didn't answer within 60 s",
   "version": "1.6.43"
  },
  "eu.kanade.tachiyomi.extension.en.madaradex": {
   "category": "module_trap",
-  "converter": "f6b995ead628",
+  "converter": "d5e602de4bae",
   "detail": "sources: key pair generation (EC) is not available in a module",
   "version": "1.6.76"
  }
