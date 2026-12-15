@@ -12597,9 +12597,9 @@
    "code": 106034,
    "lang": "all",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-29/eu.kanade.tachiyomi.extension.en.mangadotnet-1.6.34.js.gz",
-   "sha256": "7b2d9aa16a2743bb24bc606ed86098a657c09fc3186be87505534ac15efc37b8",
-   "size": 588309,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-31/eu.kanade.tachiyomi.extension.en.mangadotnet-1.6.34.js.gz",
+   "sha256": "08b9bd933d06509af610f2c6a4f0dfb1d0ca6fe175480931781245ecee8c1638",
+   "size": 588544,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangadotnet/res/mipmap-xhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -13258,8 +13258,8 @@
    "upstream": "keiyoushi/extensions-source",
    "upstream_version": "1.6.34",
    "encoding": "gzip",
-   "unpacked_sha256": "4201f4ce2ca7cdffcde6f686e16fd02d69eafefa0947c830d725b75f35e8abb0",
-   "unpacked_size": 1785299
+   "unpacked_sha256": "d4c7c25768a27800cd3dd00edcd332119a80b548cf6af1c9b72734385ddd3bce",
+   "unpacked_size": 1785736
   },
   {
    "name": "Manga Eclipse",
