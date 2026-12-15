@@ -1,19 +1,19 @@
 {
  "eu.kanade.tachiyomi.animeextension.all.hentaitorrent": {
   "category": "missing_stand_in",
-  "converter": "d5e602de4bae",
+  "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.6"
  },
  "eu.kanade.tachiyomi.animeextension.all.nyaatorrent": {
   "category": "missing_stand_in",
-  "converter": "d5e602de4bae",
+  "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.7"
  },
  "eu.kanade.tachiyomi.animeextension.all.ptorrent": {
   "category": "missing_stand_in",
-  "converter": "d5e602de4bae",
+  "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.6"
  }
