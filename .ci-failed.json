@@ -17,12 +17,6 @@
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "14.6"
  },
- "eu.kanade.tachiyomi.animeextension.en.hanime": {
-  "category": "teavm_error",
-  "converter": "d5e602de4bae",
-  "detail": "/home/debian/holo-ext-convert-js/work/build/yuzono/eu.kanade.tachiyomi.animeextension.en.hanime/conv/src/main/java/probe/Compat.java:185: warning: [removal] SecurityManager in java.lang has been deprecated and marked for removal | public st",
-  "version": "16.26"
- },
  "eu.kanade.tachiyomi.animeextension.es.hentaijk": {
   "category": "missing_stand_in",
   "converter": "d5e602de4bae",

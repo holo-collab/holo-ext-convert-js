@@ -16779,6 +16779,36 @@
    "unpacked_size": 1552759
   },
   {
+   "name": "hanime.tv",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.hanime",
+   "version": "16.26",
+   "code": 26,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-36/eu.kanade.tachiyomi.animeextension.en.hanime-16.26.js.gz",
+   "sha256": "b32a2742ff1b4346b7f02c5a4224c4b0f007a4ec91de318b861826989579f48a",
+   "size": 569205,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2649711761599612719",
+     "name": "hanime.tv",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.26",
+   "encoding": "gzip",
+   "unpacked_sha256": "3eb5bc39244fc8f7d7acfcc371d4a5bdedd8b2eb53cd2dfe7353ea2c6a570dac",
+   "unpacked_size": 1765323
+  },
+  {
    "name": "HentaiHaven",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
    "version": "16.10",
