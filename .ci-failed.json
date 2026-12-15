@@ -34,5 +34,11 @@
   "converter": "2d0f9083015b",
   "detail": "sources: the extension didn't answer within 60 s",
   "version": "1.6.43"
+ },
+ "eu.kanade.tachiyomi.extension.en.madaradex": {
+  "category": "module_trap",
+  "converter": "2d0f9083015b",
+  "detail": "sources: key pair generation (EC) is not available in a module",
+  "version": "1.6.76"
  }
 }
