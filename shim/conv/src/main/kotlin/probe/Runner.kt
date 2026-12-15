@@ -231,7 +231,28 @@ object Runner {
 
     private fun esc(s: String?): String = s?.replace("\\", "\\\\")?.replace("\t", "\\t")?.replace("\n", "\\n") ?: ""
 
-    private fun mangaWithUrl(url: String, title: String = "") = SManga.create().apply { this.url = url; this.title = title }
+    private fun encodeMemoUrl(url: String?, memo: JsonObject): String {
+        val u = url ?: ""
+        if (memo.isEmpty()) return u
+        val b64 = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(memo.toString().encodeToByteArray())
+        return "$u#holo_memo=$b64"
+    }
+
+    private fun decodeMemoUrl(raw: String): Pair<String, JsonObject> {
+        val idx = raw.lastIndexOf("#holo_memo=")
+        if (idx < 0) return raw to JsonObject(emptyMap())
+        val base = raw.substring(0, idx)
+        val b64 = raw.substring(idx + 11)
+        val memo = runCatching {
+            Json.parseToJsonElement(java.util.Base64.getUrlDecoder().decode(b64).decodeToString()) as? JsonObject
+        }.getOrNull() ?: JsonObject(emptyMap())
+        return base to memo
+    }
+
+    private fun mangaWithUrl(url: String, title: String = ""): SManga {
+        val (u, m) = decodeMemoUrl(url)
+        return SManga.create().apply { this.url = u; this.title = title; this.memo = m }
+    }
 
     private fun urlAndTitle(arg: String): Pair<String, String> {
         val f = arg.split('\t', limit = 2)
@@ -316,7 +337,7 @@ object Runner {
                     }
                 }
                 out.append("hasNextPage\t").append(page.hasNextPage).append('\n')
-                for (m in page.mangas) out.append(esc(m.url)).append('\t').append(esc(m.title)).append('\t').append(esc(m.thumbnail_url)).append('\n')
+                for (m in page.mangas) out.append(esc(encodeMemoUrl(m.url, m.memo))).append('\t').append(esc(m.title)).append('\t').append(esc(m.thumbnail_url)).append('\n')
             }
             "image", "cover" -> {
                 // "image <lang> <index>\t<page url>\t<image url>" or "cover <lang> <url>": the request the
@@ -351,10 +372,11 @@ object Runner {
             "chapters", "chapters2" -> {
                 val (u, t) = if (parts[0] == "chapters2") urlAndTitle(parts[2]) else parts[2] to ""
                 val chapters = runSync { source(parts[1]).getMangaUpdate(mangaWithUrl(u, t), emptyList(), false, true).resolveChapters() }
-                for (c in chapters) out.append(esc(c.url)).append('\t').append(esc(c.name)).append('\t').append(c.chapter_number).append('\t').append(c.date_upload).append('\t').append(esc(c.scanlator)).append('\n')
+                for (c in chapters) out.append(esc(encodeMemoUrl(c.url, c.memo))).append('\t').append(esc(c.name)).append('\t').append(c.chapter_number).append('\t').append(c.date_upload).append('\t').append(esc(c.scanlator)).append('\n')
             }
             "pages" -> {
-                val ch = eu.kanade.tachiyomi.source.model.SChapter.create().apply { url = parts[2]; name = "" }
+                val (cu, cm) = decodeMemoUrl(parts[2])
+                val ch = eu.kanade.tachiyomi.source.model.SChapter.create().apply { url = cu; name = ""; memo = cm }
                 val src = source(parts[1])
                 val pages = runSync { src.getPageList(ch) }
                 for (p in pages) {
