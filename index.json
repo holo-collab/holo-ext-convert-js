@@ -1088,6 +1088,1742 @@
    "unpacked_size": 1818443
   },
   {
+   "name": "AnimeOnsen",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.animeonsen",
+   "version": "16.12",
+   "code": 12,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.animeonsen-16.12.js.gz",
+   "sha256": "07d3ce6b399ba360f57ed49fff7c4889c9c1e14e18499ac36d62dba424ec1542",
+   "size": 567619,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.animeonsen.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8542735178285060053",
+     "name": "AnimeOnsen",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.12",
+   "encoding": "gzip",
+   "unpacked_sha256": "0c5d7e4179f2469ca9f22146cd2ada0dbb73110c3596c0286e1df5f57ebbd9e7",
+   "unpacked_size": 1735694
+  },
+  {
+   "name": "AnimeXin",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.animexin",
+   "version": "14.33",
+   "code": 33,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.animexin-14.33.js.gz",
+   "sha256": "59ff982db24293bb4efbbecad3a1241f52f7aa00cb9e0d31d811a37a85424826",
+   "size": 594403,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.animexin.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4620219025406449669",
+     "name": "AnimeXin",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.33",
+   "encoding": "gzip",
+   "unpacked_sha256": "1641037d57901d73cac7f329baaf41ff57971301c69d8ef96bc5102e59154c9e",
+   "unpacked_size": 1823569
+  },
+  {
+   "name": "AniZone",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.anizone",
+   "version": "16.16",
+   "code": 16,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.anizone-16.16.js.gz",
+   "sha256": "43cdc443035291e3037ea253d25176ea3fe7115e85596be277ef7e0d68c0f371",
+   "size": 548738,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.anizone.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "954848840440936266",
+     "name": "AniZone",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.16",
+   "encoding": "gzip",
+   "unpacked_sha256": "4ea922eea5139d10a7858515eb1de4a438ab7287d42fa2e23fea7999bc231d79",
+   "unpacked_size": 1682301
+  },
+  {
+   "name": "ChineseAnime",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.chineseanime",
+   "version": "14.38",
+   "code": 38,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.chineseanime-14.38.js.gz",
+   "sha256": "f7519a92647064d539949192784ded0444bf3e0f956c29da434be1259ed8770f",
+   "size": 767675,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.chineseanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8639880285552928628",
+     "name": "ChineseAnime",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.38",
+   "encoding": "gzip",
+   "unpacked_sha256": "b8f7bbc9bf4b4fbd996bc3e983d0e8e96c9072da81b96331fdb550cd9af3026d",
+   "unpacked_size": 2368537
+  },
+  {
+   "name": "Debrid Index",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.debridindex",
+   "version": "16.3",
+   "code": 3,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.debridindex-16.3.js.gz",
+   "sha256": "ce212c80fa5c7541116bfe1ce699400abe6852a9cb9bdda8afdd1d47e8e6e8b2",
+   "size": 467014,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.debridindex.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "824133852049869443",
+     "name": "Debrid Index",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "bcc9f6b466d677b4f24a542ef58a5f70b889e4f0856873b4af0ca999044ff3ed",
+   "unpacked_size": 1438246
+  },
+  {
+   "name": "4KHDHub",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
+   "version": "16.1",
+   "code": 1,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.fourkhdhub-16.1.js.gz",
+   "sha256": "f7397002ca7cab1cc39aff8cbe9ddf53d12acc95130b1570d8686c83286a2021",
+   "size": 588819,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.fourkhdhub.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3182148692117841976",
+     "name": "4KHDHub",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "4ed083354f0517beda609f97ef5d3de5e047dfa7da58a2cbe43e6a2f38d5504e",
+   "unpacked_size": 1803756
+  },
+  {
+   "name": "Google Drive",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.googledrive",
+   "version": "16.19",
+   "code": 19,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.googledrive-16.19.js.gz",
+   "sha256": "0dc9e61b149258c7a8e08087a28c138ab17983d48dd3d7a4b1e86e48f5ed4dc1",
+   "size": 561170,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.googledrive.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4222017068256633289",
+     "name": "Google Drive",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.19",
+   "encoding": "gzip",
+   "unpacked_sha256": "15450111928b9c058240eb2925ede701bd88c5cf8e55744db778d6d404e17cad",
+   "unpacked_size": 1715098
+  },
+  {
+   "name": "GoogleDriveIndex",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.googledriveindex",
+   "version": "14.8",
+   "code": 8,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.googledriveindex-14.8.js.gz",
+   "sha256": "490260f08961bcbd30f687d175aff12b6fe6650c4ad135733ff162691b501c70",
+   "size": 520482,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.googledriveindex.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7558489246571085102",
+     "name": "GoogleDriveIndex",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.8",
+   "encoding": "gzip",
+   "unpacked_sha256": "c85ddde1defbba172acbc1a0c42f7bf98fd6789dbbc8c2929410b105116212b4",
+   "unpacked_size": 1596727
+  },
+  {
+   "name": "Jellyfin",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.jellyfin",
+   "version": "16.33",
+   "code": 33,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.jellyfin-16.33.js.gz",
+   "sha256": "2d330fa808674ae3fcaf7a79dae55256a049198ef35f6ef5fef9aa0ce0ea2352",
+   "size": 550170,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.jellyfin.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9033626646636195598",
+     "name": "Jellyfin (1)",
+     "lang": "all"
+    },
+    {
+     "id": "4904658814710554862",
+     "name": "Jellyfin (2)",
+     "lang": "all"
+    },
+    {
+     "id": "7533223929553449342",
+     "name": "Jellyfin (3)",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.33",
+   "encoding": "gzip",
+   "unpacked_sha256": "66470908fbfd0966c5d9e1f41e4b016406dd92c11785c0c20e7753c2c5564dfe",
+   "unpacked_size": 1675514
+  },
+  {
+   "name": "Kartoons",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.kartoons",
+   "version": "16.4",
+   "code": 4,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.kartoons-16.4.js.gz",
+   "sha256": "57ad399ddbcba69b3cbe987594001d045369c77af59e3e7badaa2d9d3b7f5291",
+   "size": 483480,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.kartoons.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8038306726265589667",
+     "name": "Kartoons",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "a9046ca7f938d9b29bbd34d55a677624336a22887ce23db1da50e37d566a7d3b",
+   "unpacked_size": 1489433
+  },
+  {
+   "name": "LMAnime",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.lmanime",
+   "version": "14.31",
+   "code": 31,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.lmanime-14.31.js.gz",
+   "sha256": "6cd361722c7fa502192849094cc9db7227d32b95ee88eb92fd647a3b2423c2e9",
+   "size": 765855,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.lmanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7296222662412524790",
+     "name": "LMAnime",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.31",
+   "encoding": "gzip",
+   "unpacked_sha256": "e1d14ae7c33861ed59771a5bea6312c02d7592c13d3d8118f11a49f9571227d8",
+   "unpacked_size": 2361808
+  },
+  {
+   "name": "Movy",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.movy",
+   "version": "16.5",
+   "code": 5,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.movy-16.5.js.gz",
+   "sha256": "5271c8968424e35f7a975460517744fab92f66ed79ef8cb48da54ffba561adc4",
+   "size": 486922,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.movy.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8881276529694565186",
+     "name": "Movy",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.5",
+   "encoding": "gzip",
+   "unpacked_sha256": "858b9a9f0d4a5991e651c9a2da5d1dbf4495d9ec6187f6537ef266efce94ee2a",
+   "unpacked_size": 1503862
+  },
+  {
+   "name": "NetMirror",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
+   "version": "16.3",
+   "code": 3,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.netmirror-16.3.js.gz",
+   "sha256": "d1962ec5d368cec4debdc49fc0b765e28a4c5992706602f881202fdd87db6635",
+   "size": 576342,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.netmirror.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3283448669051288826",
+     "name": "Netflix",
+     "lang": "all"
+    },
+    {
+     "id": "3005230886814906489",
+     "name": "Prime Video",
+     "lang": "all"
+    },
+    {
+     "id": "6987612825125549417",
+     "name": "Hotstar",
+     "lang": "all"
+    },
+    {
+     "id": "7603322996207490882",
+     "name": "Disney",
+     "lang": "all"
+    },
+    {
+     "id": "2298919224493029286",
+     "name": "Marvel",
+     "lang": "all"
+    },
+    {
+     "id": "2941670699342839936",
+     "name": "Star Wars",
+     "lang": "all"
+    },
+    {
+     "id": "8798245974048091402",
+     "name": "Pixar",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "d9666dbcf0a5f558463f18ef0cc8b9a25f699743816f8b1ad033e228ae301a41",
+   "unpacked_size": 1760732
+  },
+  {
+   "name": "NetMovie",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.netmovie",
+   "version": "16.2",
+   "code": 2,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.netmovie-16.2.js.gz",
+   "sha256": "3573977441c493e7ba905ff89d8b14c8d4b6322cf37b68d21aea04cc1dfdd0b0",
+   "size": 489922,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.netmovie.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8915758360368909138",
+     "name": "NetMovie",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "5c69a30b1cbd53941b719caafd58542ecc4a418c090a6ac90d4fc3703d29de9e",
+   "unpacked_size": 1507559
+  },
+  {
+   "name": "Newgrounds",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.newgrounds",
+   "version": "16.4",
+   "code": 4,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.newgrounds-16.4.js.gz",
+   "sha256": "43e19cdfc85f5109e2351adf4ad07d5def0e097f566dc391e6187e13a544a852",
+   "size": 555857,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.newgrounds.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1105406593306973475",
+     "name": "Newgrounds",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "1295a44e2e6848ff6122d22425a5e7d641e713405ada000336d25bc0b7999598",
+   "unpacked_size": 1704121
+  },
+  {
+   "name": "StreamingCommunity",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.streamingcommunity",
+   "version": "16.26",
+   "code": 26,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.streamingcommunity-16.26.js.gz",
+   "sha256": "d9edab178f0b065a5f455a602a799919ad8064ff92d774904f22331cf70e4fa1",
+   "size": 583768,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.streamingcommunity.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "665657603807796138",
+     "name": "StreamingUnity (Movie)",
+     "lang": "en"
+    },
+    {
+     "id": "502708102217708509",
+     "name": "StreamingUnity (Movie)",
+     "lang": "it"
+    },
+    {
+     "id": "349088835984594821",
+     "name": "StreamingUnity (Tv)",
+     "lang": "en"
+    },
+    {
+     "id": "7246470104959245892",
+     "name": "StreamingUnity (Tv)",
+     "lang": "it"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en",
+    "it"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.26",
+   "encoding": "gzip",
+   "unpacked_sha256": "4d222a55d9811e19f016353c1444ea81c1c201ec83514f82c0bbf8112dd37e70",
+   "unpacked_size": 1779366
+  },
+  {
+   "name": "Stremio",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.stremio",
+   "version": "16.14",
+   "code": 14,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.stremio-16.14.js.gz",
+   "sha256": "10a2f8facbf3a8438243361521fb07c4f22f3af731486b8f9f88d42990fc6ffd",
+   "size": 491285,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.stremio.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8425771932667600381",
+     "name": "Stremio",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "ac62572c8e20e19853da3d405900f4c23584137c02eb2ca08878caa37890d6f5",
+   "unpacked_size": 1517023
+  },
+  {
+   "name": "Subsplease",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.subsplease",
+   "version": "16.9",
+   "code": 9,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.subsplease-16.9.js.gz",
+   "sha256": "dbf6f1122b37d43c203f77803bd190e0776307f99daaf729c1c0af2c2d30af44",
+   "size": 554345,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.subsplease.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8766955949256845198",
+     "name": "Subsplease",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.9",
+   "encoding": "gzip",
+   "unpacked_sha256": "f6bde983d7553712bbd7eef032fdb41df2020406ebc8ff58b6daf7784e477fa8",
+   "unpacked_size": 1695715
+  },
+  {
+   "name": "Torbox",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.torbox",
+   "version": "14.2",
+   "code": 2,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.torbox-14.2.js.gz",
+   "sha256": "19ce1f7685d267d091a857e66f9e4a30a36cb42d5ac146fa7a2c996132384e75",
+   "size": 449138,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.torbox.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8698648801670924388",
+     "name": "Torbox",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "3e40b98dee740bd8171d23eef660d80a21513165f437b06023d0c98ef14e356b",
+   "unpacked_size": 1384614
+  },
+  {
+   "name": "Torrentio (Torrent / Debrid)",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.torrentio",
+   "version": "16.14",
+   "code": 14,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.torrentio-16.14.js.gz",
+   "sha256": "1bd406479f87274597840622f5855d168f77374b3a35c76bcd39457ed465fdc1",
+   "size": 492232,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentio.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3688044905832724625",
+     "name": "Torrentio (Torrent / Debrid)",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "7212c289ec506fdbb8867a0b38d7d07630856757b978cb0f5f54eaf0ae6b7e5d",
+   "unpacked_size": 1519532
+  },
+  {
+   "name": "Torrentio Anime (Torrent / Debrid)",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.torrentioanime",
+   "version": "16.26",
+   "code": 26,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.all.torrentioanime-16.26.js.gz",
+   "sha256": "85ef790e6bc415e4c78b3e6780d1964c2ae0802acbc6262c0715aefdde216cdf",
+   "size": 491457,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.torrentioanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7490206640756700883",
+     "name": "Torrentio Anime (Torrent / Debrid)",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.26",
+   "encoding": "gzip",
+   "unpacked_sha256": "0c4414cb4b7e9c8430444e8c807faeaab5be9ae73931572f137d623fba82b203",
+   "unpacked_size": 1520614
+  },
+  {
+   "name": "Anime Blkom",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.animeblkom",
+   "version": "14.31",
+   "code": 31,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.animeblkom-14.31.js.gz",
+   "sha256": "ef779fbb32e3f0041d001405df1474fa102c256c6e9d0928952d1aab87188489",
+   "size": 508502,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.animeblkom.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5743347900850233900",
+     "name": "أنمي بالكوم",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.31",
+   "encoding": "gzip",
+   "unpacked_sha256": "15c9ea8e624f4898b8d49229a8c35eb526c45e9d448ff8a2fa6b69c8d0d3159c",
+   "unpacked_size": 1569165
+  },
+  {
+   "name": "Animerco",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.animerco",
+   "version": "14.62",
+   "code": 62,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.animerco-14.62.js.gz",
+   "sha256": "7092d1761fc40dfbb6d650a8e521b8e375f1992778b5ed63be5d328ed245003d",
+   "size": 734508,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.animerco.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4435835034990361158",
+     "name": "Animerco",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.62",
+   "encoding": "gzip",
+   "unpacked_sha256": "5b9502a9f65ed789247475f8a5120ba657f4ef0e68c59b71a5b3d5f117a47f0e",
+   "unpacked_size": 2261537
+  },
+  {
+   "name": "ArabAnime",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.arabanime",
+   "version": "14.3",
+   "code": 3,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.arabanime-14.3.js.gz",
+   "sha256": "5d48a863806f21172b86d1f7eacf21ec36f0af790beff3a258c9b200622ce4a5",
+   "size": 512887,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.arabanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7694781769943581537",
+     "name": "ArabAnime",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "0aea7ea6f4c91d09e615465634481032963b3f04592ff2c33da6df3e171325b6",
+   "unpacked_size": 1578453
+  },
+  {
+   "name": "Arab Seed",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.arabseed",
+   "version": "16.34",
+   "code": 34,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.arabseed-16.34.js.gz",
+   "sha256": "d0604ae2630f96949b54cc3a63e86fddb01f994058c121b6893c54c3b1f516e7",
+   "size": 781489,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.arabseed.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4544379135186887077",
+     "name": "عرب سيد",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.34",
+   "encoding": "gzip",
+   "unpacked_sha256": "1286376e8bfeec684b22ed12575c566f53f964c3703891be1b45ba7e83d20e9b",
+   "unpacked_size": 2406658
+  },
+  {
+   "name": "asia2tv",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.asia2tv",
+   "version": "16.40",
+   "code": 40,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.asia2tv-16.40.js.gz",
+   "sha256": "7728a150056ac530391b559a4ad5d84976e58d47c7d8f33d2a19261281bdcee1",
+   "size": 753087,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.asia2tv.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2083042094654392493",
+     "name": "Asia2TV",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.40",
+   "encoding": "gzip",
+   "unpacked_sha256": "c9093272d76e3e18f5a9e6e4206654b617ca98e531bd9c724f248f6000aef54f",
+   "unpacked_size": 2315231
+  },
+  {
+   "name": "Cimaleek",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.cimaleek",
+   "version": "14.14",
+   "code": 14,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.cimaleek-14.14.js.gz",
+   "sha256": "aa697d60fb18c52a1fd4b2be80d8742c76b9451306bb9c8c040a919f2fb9290a",
+   "size": 519571,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.cimaleek.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9014633682469494124",
+     "name": "سيما ليك",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "147bb792f083dc98f1848e5d70787283699f7cca77663b9c6f4d5896ab423428",
+   "unpacked_size": 1593301
+  },
+  {
+   "name": "Egy Dead",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.egydead",
+   "version": "14.32",
+   "code": 32,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.egydead-14.32.js.gz",
+   "sha256": "e660a3fbe155617982c06f7cf0548f909919ea4d1c27655d1dbff1911b5542d0",
+   "size": 720469,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.egydead.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8402300441936118056",
+     "name": "Egy Dead",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.32",
+   "encoding": "gzip",
+   "unpacked_sha256": "8233c3c7dd6f20883d97c6f23fda7a2f592b40e4ac4ae3bb17f51d25a79dc0c7",
+   "unpacked_size": 2218491
+  },
+  {
+   "name": "FASELHD",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.faselhd",
+   "version": "16.32",
+   "code": 32,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.faselhd-16.32.js.gz",
+   "sha256": "8d833254a54c896cacc9d58ecf51c0ce6ffec7411a4b0a0f14e9fdfec0540f4b",
+   "size": 732742,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.faselhd.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1378291029586884571",
+     "name": "فاصل اعلاني",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.32",
+   "encoding": "gzip",
+   "unpacked_sha256": "c7ca68a267a412eefb75550d0f5e8996ab58afe97bd955f268c86014481cf13d",
+   "unpacked_size": 2247682
+  },
+  {
+   "name": "Tuktuk Cinema",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.tuktukcinema",
+   "version": "14.13",
+   "code": 13,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema-14.13.js.gz",
+   "sha256": "4a30da08ab06afbd9ab64a47824701d280b4d7ba47177abcf45a797c349e8c89",
+   "size": 739191,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7363299109912773155",
+     "name": "توك توك سينما",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.13",
+   "encoding": "gzip",
+   "unpacked_sha256": "7a6d871588a4c3c0b18419bdcdf195e09d13fafc5644c45b4afc2498158babe2",
+   "unpacked_size": 2275042
+  },
+  {
+   "name": "WIT ANIME",
+   "pkg": "eu.kanade.tachiyomi.animeextension.ar.witanime",
+   "version": "14.67",
+   "code": 67,
+   "lang": "ar",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.ar.witanime-14.67.js.gz",
+   "sha256": "cbe831de20e07d3cd36073afe58f069ffa5232dbaf899a191ad8eccf95bf4c24",
+   "size": 575934,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.witanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8940958730943730988",
+     "name": "WIT ANIME",
+     "lang": "ar"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "ar"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.67",
+   "encoding": "gzip",
+   "unpacked_sha256": "071d2ed841828313180784129d992a41220ef6e2d3babdf7b25f26d23d1e77c4",
+   "unpacked_size": 1766965
+  },
+  {
+   "name": "FilmiFen",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bg.filmifen",
+   "version": "16.4",
+   "code": 4,
+   "lang": "bg",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bg.filmifen-16.4.js.gz",
+   "sha256": "6d8292a97274e5dac19b131718763865eecbe33ca146401721e42b342f09afa0",
+   "size": 578513,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bg.filmifen.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2519606900652086617",
+     "name": "FilmiFen",
+     "lang": "bg"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bg"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "f0a50406a4d69c36ba26ac799f6ae82952297c901375b5349baa94f7c011ab57",
+   "unpacked_size": 1773811
+  },
+  {
+   "name": "AgniSYS",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.agnisys",
+   "version": "16.2",
+   "code": 2,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.agnisys-16.2.js.gz",
+   "sha256": "ecd468ddc76f1ed50d2fbaf9de11b2f17a090503508efc7c2cba4cbe615d3379",
+   "size": 500074,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.agnisys.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4451630128151415904",
+     "name": "AgniSYS",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "0e1606a98a616c4251afc8bdbacdf871f4ca8652154daf717be21a0d228b12af",
+   "unpacked_size": 1534865
+  },
+  {
+   "name": "Amader FTP",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.amaderftp",
+   "version": "16.2",
+   "code": 2,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.amaderftp-16.2.js.gz",
+   "sha256": "ed5e0e54acc1ec4dcab61b3f16cb1e26dc0aa10933a5927b625ae8d12d274de0",
+   "size": 507389,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.amaderftp.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2688910832866325183",
+     "name": "Amader FTP",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "4d49c6e872fc51225ce53a549156ba1abe220b5ea46a0f934995a60dc83c7b36",
+   "unpacked_size": 1556421
+  },
+  {
+   "name": "Fanush",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.fanush",
+   "version": "16.2",
+   "code": 2,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.fanush-16.2.js.gz",
+   "sha256": "06ebd5613728193e9499b763568f9642b5266ce454950a170fbfe332bc54e6fe",
+   "size": 506149,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.fanush.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4178313091122649270",
+     "name": "Fanush",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "77cc3b6a45cf0a305a08461bbda6cd459bdd937ffdb5fab8d8a2b0cfaba59de0",
+   "unpacked_size": 1553796
+  },
+  {
+   "name": "FM FTP",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.fmftp",
+   "version": "16.1",
+   "code": 1,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.fmftp-16.1.js.gz",
+   "sha256": "dea372eb87f2d1c86f3eef93cd5f00ff0d02ba99ffeaf00f7572bae95cecf159",
+   "size": 467710,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.fmftp.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1425651484399947758",
+     "name": "FM FTP",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "c48b5720064fa099152960fd894529beafbf135458509293ae1552f529a31146",
+   "unpacked_size": 1444052
+  },
+  {
+   "name": "Fojik",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.fojik",
+   "version": "16.1",
+   "code": 1,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.fojik-16.1.js.gz",
+   "sha256": "7a70c0ee282313faec421510b68256d4b9f96e578cf1dc9cca32b1c7f75b31fd",
+   "size": 544155,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.fojik.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2076164030475023198",
+     "name": "Fojik",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "7ecf8db2f7fe576324197cb2d96afd4cdf4f702854c68f2596ce1007055014db",
+   "unpacked_size": 1674328
+  },
+  {
+   "name": "Bijoy",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy",
+   "version": "16.2",
+   "code": 2,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy-16.2.js.gz",
+   "sha256": "71f2b58697cc128615973f3f2c683590ab7fd284b906eed4036c1df5dc14da6b",
+   "size": 498414,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7309731732699516411",
+     "name": "Bijoy",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "f24d729ca996e664f4e1135e853da5cd4a688470336526502d6e85942f1bac8c",
+   "unpacked_size": 1529803
+  },
+  {
+   "name": "RoarZone",
+   "pkg": "eu.kanade.tachiyomi.animeextension.bn.roarzone",
+   "version": "16.2",
+   "code": 2,
+   "lang": "bn",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.bn.roarzone-16.2.js.gz",
+   "sha256": "ca0aed8049ac6fd6c0ceda67568520f647b8e18028507c240e06835aa990375b",
+   "size": 507099,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.bn.roarzone.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2547646051989995049",
+     "name": "RoarZone",
+     "lang": "bn"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "bn"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "8af2648b5854965e05d04096ac26af50ac493452846ffceb530709b81a9ed4ce",
+   "unpacked_size": 1556440
+  },
+  {
+   "name": "Anime-Base",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.animebase",
+   "version": "14.49",
+   "code": 49,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.animebase-14.49.js.gz",
+   "sha256": "8af1c7363d43384b53a89cd99866424deef0d0b0af8b4f15fca0b456f617a4cd",
+   "size": 730875,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.animebase.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "891780646468545269",
+     "name": "Anime-Base",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.49",
+   "encoding": "gzip",
+   "unpacked_sha256": "c390ae240c0f76db0010de1fdb0840b4326e176041d528cfecb69b1c50dfa16d",
+   "unpacked_size": 2249615
+  },
+  {
+   "name": "Anime-Loads",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.animeloads",
+   "version": "14.29",
+   "code": 29,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.animeloads-14.29.js.gz",
+   "sha256": "bcf218dd523b4d4e367b5d7fc427f9fecf95e5fd6671dd87644c242047b79e4b",
+   "size": 526093,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.animeloads.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "655155856096",
+     "name": "Anime-Loads",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.29",
+   "encoding": "gzip",
+   "unpacked_sha256": "2a0ad3af496d4caaef4a25e111e815b2af693892099107b39301a1f49b0bf7fb",
+   "unpacked_size": 1627239
+  },
+  {
+   "name": "Anime-Stream",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.animestream",
+   "version": "14.3",
+   "code": 3,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.animestream-14.3.js.gz",
+   "sha256": "3ea5b5a9a28710c8afcd0ec6f05933becdf8910df2702900780220be1c6706ff",
+   "size": 482990,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.animestream.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "314593699490737069",
+     "name": "Anime-Stream",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "34781e728696a94b36a86bba78de42cb9c7a4931acae56ba6c1aeaa59115f0e0",
+   "unpacked_size": 1498201
+  },
+  {
+   "name": "AnimeToast",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.animetoast",
+   "version": "14.38",
+   "code": 38,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.animetoast-14.38.js.gz",
+   "sha256": "e422f377252ddad3f73de5387d0833c5fdfc8857e56e93b94053b041ab7a2d87",
+   "size": 565539,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.animetoast.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2386616842414617638",
+     "name": "AnimeToast",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.38",
+   "encoding": "gzip",
+   "unpacked_sha256": "47f5b63e87808d7eca23b6d480276289f705bf1035d9c1255ee8aefbb6d2842d",
+   "unpacked_size": 1735854
+  },
+  {
+   "name": "AniWorld",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.aniworld",
+   "version": "16.43",
+   "code": 43,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.aniworld-16.43.js.gz",
+   "sha256": "c92997edecad14ea1d8264b2134f9fc946fbb3b6a2ea9541cc74d835bfec96ba",
+   "size": 599257,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.aniworld.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8286900189409315836",
+     "name": "AniWorld",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.43",
+   "encoding": "gzip",
+   "unpacked_sha256": "62b53e678d1dfe6bdac731a5520dc0613c8029a077c45e60a9e87ab8631f690f",
+   "unpacked_size": 1835193
+  },
+  {
+   "name": "FilmPalast",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.filmpalast",
+   "version": "14.29",
+   "code": 29,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.filmpalast-14.29.js.gz",
+   "sha256": "98604a0fb68254b35de9b6af69cbff1a06472140fb08a23cd77af1a1467e367d",
+   "size": 519871,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.filmpalast.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3592180368623395225",
+     "name": "FilmPalast",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.29",
+   "encoding": "gzip",
+   "unpacked_sha256": "d19e52a61a5e6f8be9982d5b93c70cf4fd5fa9f2217682879feb44b2e00e20c6",
+   "unpacked_size": 1606246
+  },
+  {
+   "name": "Kinoking",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.kinoking",
+   "version": "14.38",
+   "code": 38,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.kinoking-14.38.js.gz",
+   "sha256": "edefde3f97da7767782bedae34968bb2ee5151331af334e88d1955d5e8159859",
+   "size": 525988,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.kinoking.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "996816978236636598",
+     "name": "Kinoking",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.38",
+   "encoding": "gzip",
+   "unpacked_sha256": "ca50c5188a5464bf51b33694d87ceb7e0e766e881d11003ec3d712e4d9af4d28",
+   "unpacked_size": 1620392
+  },
+  {
+   "name": "Kool",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.kool",
+   "version": "14.29",
+   "code": 29,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.kool-14.29.js.gz",
+   "sha256": "1564dbe44a256fb0f7ad05559297653e564e2c6ad627bff2ffe7c18bbdf12033",
+   "size": 565051,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.kool.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5602415922350710914",
+     "name": "Kool",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.29",
+   "encoding": "gzip",
+   "unpacked_sha256": "d9ed82a258c72908bbf19b87c219480dbecd4e07f20ef567f25cc6b7730e87c6",
+   "unpacked_size": 1739979
+  },
+  {
+   "name": "Moflix-Stream",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
+   "version": "14.31",
+   "code": 31,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.moflixstream-14.31.js.gz",
+   "sha256": "9cf5b3f48afb83392de3a43bfa4bc1a04e6c22d404aec8704505502ca1cb2be9",
+   "size": 731591,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.moflixstream.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6760309784631443658",
+     "name": "Moflix-Stream",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.31",
+   "encoding": "gzip",
+   "unpacked_sha256": "0f70eeb196828523c09b2968d15e41e0510b14e306c137b0e5865f112c288d83",
+   "unpacked_size": 2259502
+  },
+  {
+   "name": "Serienstream",
+   "pkg": "eu.kanade.tachiyomi.animeextension.de.serienstream",
+   "version": "14.36",
+   "code": 36,
+   "lang": "de",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.de.serienstream-14.36.js.gz",
+   "sha256": "43df54d15f1878bb77023a833b3fb2b7520d7b8ba3bcc990de647c9f5313d497",
+   "size": 552017,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.serienstream.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5798377917298605009",
+     "name": "Serienstream",
+     "lang": "de"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "de"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.36",
+   "encoding": "gzip",
+   "unpacked_sha256": "ef36592568d64e49d6626c629a581fc3f3456218766374b0a0ec8d58faf0d8a6",
+   "unpacked_size": 1695034
+  },
+  {
+   "name": "AniChan",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anichan",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anichan-16.1.js.gz",
+   "sha256": "e3aa657f9b9ad68acae8fff0061f69f7207ae79abcbf822c9a2470defa12369b",
+   "size": 606247,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anichan.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1376941743793088814",
+     "name": "AniChan",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "eef5e85cbf6f1bb9c4f184aa582bd03f0f32d1ac56b99a5ef1e30e519ad1052b",
+   "unpacked_size": 1853674
+  },
+  {
+   "name": "Anichi",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anichi",
+   "version": "16.14",
+   "code": 14,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anichi-16.14.js.gz",
+   "sha256": "80696aad8c7c35389786b35cb34a69967de3ae44153d11d894a5ca3265507494",
+   "size": 594886,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anichi.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1023516189537091690",
+     "name": "Anichi",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "1b242e53ed2ec1de00a4544fc1b5067653a518f12482380c5df7f099b4cdfac4",
+   "unpacked_size": 1816943
+  },
+  {
+   "name": "AniDB",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anidb",
+   "version": "16.14",
+   "code": 14,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anidb-16.14.js.gz",
+   "sha256": "f9ab73332356e4547148a37d4ff3f6aba3a625f557e55997c82588ae2a726d97",
+   "size": 459942,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anidb.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3556703948634317295",
+     "name": "AniDB",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "44361fe5dbd1152de735460d6c7f5a5b3d050b78a95ba3a342b987edc873d82f",
+   "unpacked_size": 1415590
+  },
+  {
+   "name": "AniHQ",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anihq",
+   "version": "16.6",
+   "code": 6,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anihq-16.6.js.gz",
+   "sha256": "c8f00ca95dcd0e1ef7b35d608032781f184ec3acacc84fb3b630a84b03f3af22",
+   "size": 596055,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anihq.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3771329310132042509",
+     "name": "AniHQ",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "693d32e4ac1ad36058d273d909c52bae3125ef5d23f3fc1461fe3150a8e92aa2",
+   "unpacked_size": 1818476
+  },
+  {
+   "name": "Anikage",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anikage",
+   "version": "14.10",
+   "code": 10,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anikage-14.10.js.gz",
+   "sha256": "028efd9f5ac92c6441ca34347b681e2dbe81dd2ea60fe4d4a0b073dd1d1a064f",
+   "size": 556535,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anikage.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "975930199828232260",
+     "name": "Anikage",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.10",
+   "encoding": "gzip",
+   "unpacked_sha256": "c1d9e8ddd10cf5378917e8e44f3c2f64c406478966c42c165156fa05c5ff9421",
+   "unpacked_size": 1705639
+  },
+  {
+   "name": "Anikoto",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anikoto",
+   "version": "16.14",
+   "code": 14,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anikoto-16.14.js.gz",
+   "sha256": "6b12505b655b2cab252b32c97cf7f6e624380764afbb74902d05201e21268883",
+   "size": 595236,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anikoto.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4697393375201558791",
+     "name": "Anikoto",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "947fe351ba6ece8496aa15976460589f91fe56818c9991f3b551a76b0f4056ab",
+   "unpacked_size": 1818813
+  },
+  {
+   "name": "AniList",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anilist",
+   "version": "16.16",
+   "code": 16,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anilist-16.16.js.gz",
+   "sha256": "893e7a2175d016f284a43bf8e22aab4a97352d391120c8ce6f9ad4b291b6b3c4",
+   "size": 560028,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anilist.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "297628545340942341",
+     "name": "AniList",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.16",
+   "encoding": "gzip",
+   "unpacked_sha256": "c51c161475746ad5ec6e76510633b3f47f54cd8f545dbfd2d799db09fd6f6ea8",
+   "unpacked_size": 1724098
+  },
+  {
    "name": "AnimeGG",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.animegg",
    "version": "16.3",
@@ -1148,6 +2884,66 @@
    "unpacked_size": 1631029
   },
   {
+   "name": "AnimeKhor",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animekhor",
+   "version": "14.31",
+   "code": 31,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animekhor-14.31.js.gz",
+   "sha256": "f8d244a57fd94cd2c43bb4f71b96f3b3fe07eccedd6488923293d54381f1c4a5",
+   "size": 775395,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animekhor.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2156984402743841841",
+     "name": "AnimeKhor",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.31",
+   "encoding": "gzip",
+   "unpacked_sha256": "4a75b97f7d4da4ac9f2dc6d7e9a8d2dbcf4d30b8a2f184dc093cc666f92dee5f",
+   "unpacked_size": 2393271
+  },
+  {
+   "name": "Animenosub",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animenosub",
+   "version": "14.33",
+   "code": 33,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animenosub-14.33.js.gz",
+   "sha256": "e11c726123019f110e158be01fb597054f70483a849dfbe8602629d3434deff6",
+   "size": 740822,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animenosub.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6722573244246256733",
+     "name": "Animenosub",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.33",
+   "encoding": "gzip",
+   "unpacked_sha256": "344935d6e111125a0469149cf7af75ac3e53fdb4dc501972d0c705c7830a013e",
+   "unpacked_size": 2281403
+  },
+  {
    "name": "AnimePahe",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
    "version": "16.60",
@@ -1176,6 +2972,96 @@
    "encoding": "gzip",
    "unpacked_sha256": "8e1e1a14e5680ee349d77e50e77c6e19949dfef97631a0bca00ba8dfeb6ba282",
    "unpacked_size": 1696782
+  },
+  {
+   "name": "AnimeParadise",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animeparadise",
+   "version": "16.4",
+   "code": 4,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animeparadise-16.4.js.gz",
+   "sha256": "b29d5f17c02112de7667057d5c3bde5f722c74c9599433c58ab36f3e11ef4ccf",
+   "size": 452992,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animeparadise.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3319373396687010408",
+     "name": "AnimeParadise",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.4",
+   "encoding": "gzip",
+   "unpacked_sha256": "56efc074f4913d0bee26cf7cba88c30042cc3e9414b1e42773e8c092410f502a",
+   "unpacked_size": 1398062
+  },
+  {
+   "name": "Animesalt",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animesalt",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animesalt-16.1.js.gz",
+   "sha256": "bfb69f01612e3197ec28d400d205a1bf118c80df088fee622ed3f9608e6a7bbc",
+   "size": 586609,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animesalt.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2506580508258452219",
+     "name": "AnimeSalt",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "11a51e96e2a33c8cecbde17e5eb67832e862c12ab276861b68b39683c25fdbb5",
+   "unpacked_size": 1790246
+  },
+  {
+   "name": "AnimeSogo",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animesogo",
+   "version": "16.13",
+   "code": 13,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animesogo-16.13.js.gz",
+   "sha256": "7ebdf2a0c09a57970046f04404273f3410194fcd89aebd7aca8ba6a7563b0f53",
+   "size": 595199,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animesogo.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8456322126210259639",
+     "name": "AnimeSogo",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.13",
+   "encoding": "gzip",
+   "unpacked_sha256": "1f1d5d3d3e2df729b86b2f1389ad64481fc849f2a3846c00ef5beaf89c7e850b",
+   "unpacked_size": 1818113
   },
   {
    "name": "AnimeSuge",
@@ -1208,6 +3094,96 @@
    "unpacked_size": 1806248
   },
   {
+   "name": "AnimeToki",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animetoki",
+   "version": "16.3",
+   "code": 3,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animetoki-16.3.js.gz",
+   "sha256": "6bcfaf16f690c48c5b9b82dd4de672317fcbd99db756a0c8d790efe4751db7b2",
+   "size": 534412,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animetoki.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3337936007905599978",
+     "name": "AnimeToki",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "09e290ede5355fb0eb640c74f252b6f5b7cf155b96ffbf21cfe2644164b9e21e",
+   "unpacked_size": 1642739
+  },
+  {
+   "name": "Animostream",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animostream",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.animostream-16.1.js.gz",
+   "sha256": "7091da665d5860de232a2673407818b3730a0f154abfbb89415f771ba093984a",
+   "size": 799272,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animostream.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4342025866776215131",
+     "name": "Animostream",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "1069b029002dea6416ffdd581ea20783f6f1903b8d1e3bb904d5c951d6a7950a",
+   "unpacked_size": 2462813
+  },
+  {
+   "name": "AniPM",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anipm",
+   "version": "16.10",
+   "code": 10,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.anipm-16.10.js.gz",
+   "sha256": "bc82e752f4bea51506d830a645583555ae7d90d7d692d47ab18e314cbc4b6d46",
+   "size": 553475,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anipm.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3404118931365067168",
+     "name": "AniPM",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.10",
+   "encoding": "gzip",
+   "unpacked_sha256": "2aebc7a72a1e20d0127ba01e27925377a1afed51b0096a21f963c96c2c335a39",
+   "unpacked_size": 1693880
+  },
+  {
    "name": "AniWave (Unoriginal)",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.aniwave",
    "version": "16.16",
@@ -1236,6 +3212,516 @@
    "encoding": "gzip",
    "unpacked_sha256": "7aaa0a6a753ef6d3513321a7786a125871de2f45f18527be57fc708441093acf",
    "unpacked_size": 1818597
+  },
+  {
+   "name": "AsiaFlix",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.asiaflix",
+   "version": "14.34",
+   "code": 34,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.asiaflix-14.34.js.gz",
+   "sha256": "0ec2ffdbb6a49ecd7c1d869ccdb3d8a027e0e6503a00dfee7fc80b17c4f237ce",
+   "size": 734958,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.asiaflix.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5831315710159126556",
+     "name": "AsiaFlix",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.34",
+   "encoding": "gzip",
+   "unpacked_sha256": "26537513d062f9a368471c3189d1d2bb80111974f3afd3883296bff5cd06c246",
+   "unpacked_size": 2272042
+  },
+  {
+   "name": "AV1Encodes",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.av1encodes",
+   "version": "16.6",
+   "code": 6,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.av1encodes-16.6.js.gz",
+   "sha256": "704571ec50033122a09e97bdb30af0c433f15c68d4de91e4b287dfee626b5673",
+   "size": 540825,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.av1encodes.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1014227790860730234",
+     "name": "AV1Encodes",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "b8e910e2738ae4eefe134265a758daab8a5d189ec950520c914fbb32ccdb1939",
+   "unpacked_size": 1659879
+  },
+  {
+   "name": "Chikianimation",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.chikianimation",
+   "version": "16.2",
+   "code": 2,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.chikianimation-16.2.js.gz",
+   "sha256": "8f1a292b63ce660fafe2a1070ec68a9364dcde866a962332e9c98f7505a46ad3",
+   "size": 582706,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.chikianimation.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4754747369317005541",
+     "name": "Chikianimation",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "df288c7ef687a54b03a2a4ac127013fb7ef8a06b965e47fecd7aa111e074d9a7",
+   "unpacked_size": 1779918
+  },
+  {
+   "name": "Cinejoy",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.cinejoy",
+   "version": "16.3",
+   "code": 3,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.cinejoy-16.3.js.gz",
+   "sha256": "d031a6fb8a38cd5d89d570f21af2d3d5bd7273a9e6a5d25581298e8810331281",
+   "size": 514614,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.cinejoy.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3466517675390920839",
+     "name": "Cinejoy",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "73dba3880ffd5c5a9401b04fcb0bafd06e527f0e1510746670c3ed56313122d2",
+   "unpacked_size": 1588439
+  },
+  {
+   "name": "DonghuaStream",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.donghuastream",
+   "version": "14.33",
+   "code": 33,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.donghuastream-14.33.js.gz",
+   "sha256": "765ed650abc1e6a0238acffe720d80b3b65842fd1b82e049ef285923a5f22d1c",
+   "size": 584053,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.donghuastream.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5750955808412743706",
+     "name": "DonghuaStream",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.33",
+   "encoding": "gzip",
+   "unpacked_sha256": "13a05014c59c33eeab0346e188993089734c2b16f3305290adc764c10d86d93b",
+   "unpacked_size": 1789731
+  },
+  {
+   "name": "Dramanice",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.dramanice",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.dramanice-16.1.js.gz",
+   "sha256": "7c0e1740bd83d8c0bbe597e83ec07aedcfe871c7fd3d878596bbcf6cdf813e01",
+   "size": 603758,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.dramanice.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4845587833704076862",
+     "name": "Dramanice",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "f4bf10ab1152438451b480b774d7ca24c57df33f8193e76caf3dbe2f2399fd46",
+   "unpacked_size": 1850536
+  },
+  {
+   "name": "FlixHub",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.flixhub",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.flixhub-16.1.js.gz",
+   "sha256": "f605e5bafe772bd8efe9d7a2e523ddfb3d145e277081849bd15e3586ba154e18",
+   "size": 544406,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.flixhub.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5264620024545157065",
+     "name": "FlixHub",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "5b09aed2b86a6f9a6c894bb66a61acd051e6785c825c984ea5705d23be337440",
+   "unpacked_size": 1668319
+  },
+  {
+   "name": "Gotaku",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.gotaku",
+   "version": "16.12",
+   "code": 12,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.gotaku-16.12.js.gz",
+   "sha256": "507c46c3efc47519f8a7fdfe8d009c0a849f2979b2beea799e53cf904515dfea",
+   "size": 626719,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.gotaku.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5194074774836006982",
+     "name": "Gotaku",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.12",
+   "encoding": "gzip",
+   "unpacked_sha256": "e390e922937918469e8e5f44d988dbf81ff28b52acbf2af53a3540a090bfcf47",
+   "unpacked_size": 1919949
+  },
+  {
+   "name": "HexaWatch",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.hexawatch",
+   "version": "16.10",
+   "code": 10,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.hexawatch-16.10.js.gz",
+   "sha256": "55a0e5358e96ab930b641af85670a295c9ac0c0af509e28659d482b69758b412",
+   "size": 491360,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hexawatch.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "8787688252737895237",
+     "name": "HexaWatch",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.10",
+   "encoding": "gzip",
+   "unpacked_sha256": "b07af88792ccf1c1633745fb00ffe779b17f23f7526891e5368a5e9b5ad880db",
+   "unpacked_size": 1517317
+  },
+  {
+   "name": "KickAssAnime",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.kickassanime",
+   "version": "14.65",
+   "code": 65,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.kickassanime-14.65.js.gz",
+   "sha256": "e11e1ccc06c15816722f4a09123e625314bf527d21b4e6a937ee852bb2ee6904",
+   "size": 563434,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.kickassanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2081771513481539599",
+     "name": "KickAssAnime",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.65",
+   "encoding": "gzip",
+   "unpacked_sha256": "605b2de04313e92098d264d8f96185143a979f2f618e91ee7f920cda681e3b37",
+   "unpacked_size": 1726851
+  },
+  {
+   "name": "KimoiTV",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.kimoitv",
+   "version": "14.2",
+   "code": 2,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.kimoitv-14.2.js.gz",
+   "sha256": "ce09dbd5981e3d95003dd087ff12c842a89983ab47dda2cf79e476b1904e75b1",
+   "size": 489218,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.kimoitv.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6358473316829302267",
+     "name": "KimoiTV",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.2",
+   "encoding": "gzip",
+   "unpacked_sha256": "4833cc6869211f6533e3973e1c6728e74dcd53c1353b2130860f4537795df611",
+   "unpacked_size": 1520449
+  },
+  {
+   "name": "KissKH",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.kisskh",
+   "version": "16.13",
+   "code": 13,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.kisskh-16.13.js.gz",
+   "sha256": "0a2f3b3db58fc3c3eb29edf3c3424da70177b725c447bbe5811503ed180a897f",
+   "size": 471267,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.kisskh.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2434089544252410046",
+     "name": "KissKH",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.13",
+   "encoding": "gzip",
+   "unpacked_sha256": "48c6fd64b7b6c1ef80002f2b8bd6e51d4c7d9af4cb3a43c8116b4b6805260dfe",
+   "unpacked_size": 1453711
+  },
+  {
+   "name": "AnimeKai (Unoriginal)",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.kotokai",
+   "version": "16.14",
+   "code": 14,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.kotokai-16.14.js.gz",
+   "sha256": "ed1a2ffec0807857da8bfe40ca815736f76b0218b9d432d7c26f1eefd47c5c10",
+   "size": 595280,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.kotokai.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1571236147208399860",
+     "name": "AnimeKai (Unoriginal)",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.14",
+   "encoding": "gzip",
+   "unpacked_sha256": "65ae727d79ba228c36b19828e158ed4a4a7ef0dd820bdf1f23f5695a20e7aad4",
+   "unpacked_size": 1818644
+  },
+  {
+   "name": "LuciferDonghua",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.luciferdonghua",
+   "version": "14.29",
+   "code": 29,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.luciferdonghua-14.29.js.gz",
+   "sha256": "e4eb3c296d606ccde6d6bf91df935fdf4121791a909c7dd60438b8f7e58851a4",
+   "size": 578729,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.luciferdonghua.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1480485712825107891",
+     "name": "LuciferDonghua",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "14.29",
+   "encoding": "gzip",
+   "unpacked_sha256": "cc0933087c4d524d88aecbabe46e720b742456b555c1f2de787396c8b69e67c9",
+   "unpacked_size": 1777420
+  },
+  {
+   "name": "Mapple",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.mapple",
+   "version": "16.10",
+   "code": 10,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.mapple-16.10.js.gz",
+   "sha256": "f26f99ede6339fa834e8ac51c784a3f80adbd6b34df09942fd2be3ebcd6820d7",
+   "size": 472311,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.mapple.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4419717598017841435",
+     "name": "Mapple",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.10",
+   "encoding": "gzip",
+   "unpacked_sha256": "ab35c7b71b57f87f8ee1037f4561360524ffd9107f9b3f29df56fa4ac0e0a278",
+   "unpacked_size": 1457981
+  },
+  {
+   "name": "MKissa",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.mkissa",
+   "version": "16.77",
+   "code": 77,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.mkissa-16.77.js.gz",
+   "sha256": "e661da8f2e806d0c23addb6bf883da72269495993d010e1bdf1d16ba9cf242fe",
+   "size": 800253,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.mkissa.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4709139914729853090",
+     "name": "MKissa",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.77",
+   "encoding": "gzip",
+   "unpacked_sha256": "1591ec244029f7a39d2b898971c6521c55c15576625d3af223e9be6a6f149f8c",
+   "unpacked_size": 2470514
+  },
+  {
+   "name": "MoviesMod",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.moviesmod",
+   "version": "16.6",
+   "code": 6,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-5/eu.kanade.tachiyomi.animeextension.en.moviesmod-16.6.js.gz",
+   "sha256": "fa43f34a22272efe5d26064e6576ce51f6d8a694e233dd9f8c6fefa0b939d24b",
+   "size": 542399,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.moviesmod.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2828515480418041073",
+     "name": "Movies Mod",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.6",
+   "encoding": "gzip",
+   "unpacked_sha256": "d1d30c74e2398a3aedaf4211d84a30d2e477232c17db0814afd66161d6b37fcd",
+   "unpacked_size": 1667202
   }
  ]
 }
