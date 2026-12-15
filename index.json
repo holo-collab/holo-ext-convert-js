@@ -4,13 +4,485 @@
  "name": "Converted extensions",
  "extensions": [
   {
+   "name": "MangaDex",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangadex",
+   "version": "1.6.7",
+   "code": 106007,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-3/eu.kanade.tachiyomi.extension.all.mangadex-1.6.7.js.gz",
+   "sha256": "81932398a78bdc99adbdca1efad17aded5974ff2cd423dbb10bc66cc05bff5b1",
+   "size": 659811,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangadex/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "6404943692147160087",
+     "name": "MangaDex",
+     "lang": "all"
+    },
+    {
+     "id": "4638673959522768501",
+     "name": "MangaDex",
+     "lang": "af"
+    },
+    {
+     "id": "987803387023224960",
+     "name": "MangaDex",
+     "lang": "sq"
+    },
+    {
+     "id": "3339599426223341161",
+     "name": "MangaDex",
+     "lang": "ar"
+    },
+    {
+     "id": "9127464796236242233",
+     "name": "MangaDex",
+     "lang": "az"
+    },
+    {
+     "id": "1553736397938752611",
+     "name": "MangaDex",
+     "lang": "eu"
+    },
+    {
+     "id": "3601180820582582605",
+     "name": "MangaDex",
+     "lang": "be"
+    },
+    {
+     "id": "4150470519566206911",
+     "name": "MangaDex",
+     "lang": "bn"
+    },
+    {
+     "id": "5463447640980279236",
+     "name": "MangaDex",
+     "lang": "bg"
+    },
+    {
+     "id": "1347402746269051958",
+     "name": "MangaDex",
+     "lang": "my"
+    },
+    {
+     "id": "5860541308324630662",
+     "name": "MangaDex",
+     "lang": "ca"
+    },
+    {
+     "id": "5148895169070562838",
+     "name": "MangaDex",
+     "lang": "zh-Hans"
+    },
+    {
+     "id": "1493666528525752601",
+     "name": "MangaDex",
+     "lang": "zh-Hant"
+    },
+    {
+     "id": "2072928884077964642",
+     "name": "MangaDex",
+     "lang": "cv"
+    },
+    {
+     "id": "8548374501079910130",
+     "name": "MangaDex",
+     "lang": "hr"
+    },
+    {
+     "id": "3578612018159256808",
+     "name": "MangaDex",
+     "lang": "cs"
+    },
+    {
+     "id": "425785191804166217",
+     "name": "MangaDex",
+     "lang": "da"
+    },
+    {
+     "id": "6750440049024086587",
+     "name": "MangaDex",
+     "lang": "nl"
+    },
+    {
+     "id": "2499283573021220255",
+     "name": "MangaDex",
+     "lang": "en"
+    },
+    {
+     "id": "2819252027406613931",
+     "name": "MangaDex",
+     "lang": "eo"
+    },
+    {
+     "id": "8773024089257004344",
+     "name": "MangaDex",
+     "lang": "et"
+    },
+    {
+     "id": "8578871918181236609",
+     "name": "MangaDex",
+     "lang": "fil"
+    },
+    {
+     "id": "8254121249433835847",
+     "name": "MangaDex",
+     "lang": "fi"
+    },
+    {
+     "id": "4505830566611664829",
+     "name": "MangaDex",
+     "lang": "fr"
+    },
+    {
+     "id": "8952567078513962586",
+     "name": "MangaDex",
+     "lang": "ka"
+    },
+    {
+     "id": "5098537545549490547",
+     "name": "MangaDex",
+     "lang": "de"
+    },
+    {
+     "id": "3260701926561129943",
+     "name": "MangaDex",
+     "lang": "el"
+    },
+    {
+     "id": "1424273154577029558",
+     "name": "MangaDex",
+     "lang": "he"
+    },
+    {
+     "id": "6840513937945146538",
+     "name": "MangaDex",
+     "lang": "hi"
+    },
+    {
+     "id": "4284949320785450865",
+     "name": "MangaDex",
+     "lang": "hu"
+    },
+    {
+     "id": "3686775439235747344",
+     "name": "MangaDex",
+     "lang": "ga"
+    },
+    {
+     "id": "3807502156582598786",
+     "name": "MangaDex",
+     "lang": "id"
+    },
+    {
+     "id": "1952071260038453057",
+     "name": "MangaDex",
+     "lang": "it"
+    },
+    {
+     "id": "1411768577036936240",
+     "name": "MangaDex",
+     "lang": "ja"
+    },
+    {
+     "id": "1573550798452063564",
+     "name": "MangaDex",
+     "lang": "jv"
+    },
+    {
+     "id": "8884149958776527952",
+     "name": "MangaDex",
+     "lang": "kk"
+    },
+    {
+     "id": "3285208643537017688",
+     "name": "MangaDex",
+     "lang": "ko"
+    },
+    {
+     "id": "764587568075398530",
+     "name": "MangaDex",
+     "lang": "la"
+    },
+    {
+     "id": "737986167355114438",
+     "name": "MangaDex",
+     "lang": "lt"
+    },
+    {
+     "id": "1471784905273036181",
+     "name": "MangaDex",
+     "lang": "ms"
+    },
+    {
+     "id": "5967745367608513818",
+     "name": "MangaDex",
+     "lang": "mn"
+    },
+    {
+     "id": "954368055061084457",
+     "name": "MangaDex",
+     "lang": "ne"
+    },
+    {
+     "id": "4872213291993424667",
+     "name": "MangaDex",
+     "lang": "no"
+    },
+    {
+     "id": "3781216447842245147",
+     "name": "MangaDex",
+     "lang": "fa"
+    },
+    {
+     "id": "8033579885162383068",
+     "name": "MangaDex",
+     "lang": "pl"
+    },
+    {
+     "id": "2655149515337070132",
+     "name": "MangaDex",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "5189216366882819742",
+     "name": "MangaDex",
+     "lang": "pt"
+    },
+    {
+     "id": "4774459486579224459",
+     "name": "MangaDex",
+     "lang": "ro"
+    },
+    {
+     "id": "2098905203823335614",
+     "name": "MangaDex",
+     "lang": "ru"
+    },
+    {
+     "id": "3507378005483435886",
+     "name": "MangaDex",
+     "lang": "sr"
+    },
+    {
+     "id": "2875503798326600410",
+     "name": "MangaDex",
+     "lang": "sk"
+    },
+    {
+     "id": "4938773340256184018",
+     "name": "MangaDex",
+     "lang": "es-419"
+    },
+    {
+     "id": "6400665728063187402",
+     "name": "MangaDex",
+     "lang": "es"
+    },
+    {
+     "id": "1145824452519314725",
+     "name": "MangaDex",
+     "lang": "sv"
+    },
+    {
+     "id": "4273071356706429527",
+     "name": "MangaDex",
+     "lang": "ta"
+    },
+    {
+     "id": "6886894829142702925",
+     "name": "MangaDex",
+     "lang": "te"
+    },
+    {
+     "id": "1713554459881080228",
+     "name": "MangaDex",
+     "lang": "th"
+    },
+    {
+     "id": "3846770256925560569",
+     "name": "MangaDex",
+     "lang": "tr"
+    },
+    {
+     "id": "5779037855201976894",
+     "name": "MangaDex",
+     "lang": "uk"
+    },
+    {
+     "id": "72800122520214493",
+     "name": "MangaDex",
+     "lang": "ur"
+    },
+    {
+     "id": "2838715564514827672",
+     "name": "MangaDex",
+     "lang": "uz"
+    },
+    {
+     "id": "9194073792736219759",
+     "name": "MangaDex",
+     "lang": "vi"
+    }
+   ],
+   "languages": [
+    "af",
+    "all",
+    "ar",
+    "az",
+    "be",
+    "bg",
+    "bn",
+    "ca",
+    "cs",
+    "cv",
+    "da",
+    "de",
+    "el",
+    "en",
+    "eo",
+    "es",
+    "es-419",
+    "et",
+    "eu",
+    "fa",
+    "fi",
+    "fil",
+    "fr",
+    "ga",
+    "he",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "jv",
+    "ka",
+    "kk",
+    "ko",
+    "la",
+    "lt",
+    "mn",
+    "ms",
+    "my",
+    "ne",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "pt-BR",
+    "ro",
+    "ru",
+    "sk",
+    "sq",
+    "sr",
+    "sv",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.7",
+   "encoding": "gzip",
+   "unpacked_sha256": "bb8ab427832023d3636dd37c285259fb5e95fac784ca93a5a613ad69ae275606",
+   "unpacked_size": 1967918
+  },
+  {
+   "name": "MANGA Plus by SHUEISHA",
+   "pkg": "eu.kanade.tachiyomi.extension.all.mangaplus",
+   "version": "1.6.70",
+   "code": 106070,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-3/eu.kanade.tachiyomi.extension.all.mangaplus-1.6.70.js.gz",
+   "sha256": "fc3bb51abb9756c0f84f10035652bac453da73696da2d7775396de729bf470f1",
+   "size": 548767,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/mangaplus/res/mipmap-xhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1998944621602463790",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "en"
+    },
+    {
+     "id": "1286073245950890830",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "es"
+    },
+    {
+     "id": "7642759409549978864",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "fr"
+    },
+    {
+     "id": "932564577108614127",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "id"
+    },
+    {
+     "id": "3444662672352788181",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "pt-BR"
+    },
+    {
+     "id": "3520485566708512181",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "ru"
+    },
+    {
+     "id": "6345211913721743017",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "th"
+    },
+    {
+     "id": "4696259977267090434",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "vi"
+    },
+    {
+     "id": "1893513843840146580",
+     "name": "MANGA Plus by SHUEISHA",
+     "lang": "de"
+    }
+   ],
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "id",
+    "pt-BR",
+    "ru",
+    "th",
+    "vi"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.70",
+   "encoding": "gzip",
+   "unpacked_sha256": "199d1f1fdf74d6084770ce7ad4221a26f200400fa2158eebba5b4370011f01d3",
+   "unpacked_size": 1648927
+  },
+  {
    "name": "MangaKatana",
    "pkg": "eu.kanade.tachiyomi.extension.en.mangakatana",
    "version": "1.6.3",
    "code": 106003,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-2/eu.kanade.tachiyomi.extension.en.mangakatana-1.6.3.js.gz",
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-3/eu.kanade.tachiyomi.extension.en.mangakatana-1.6.3.js.gz",
    "sha256": "8fae727a00107887bffc401d6a53777cd72fee3d98a050c38a4c333150970676",
    "size": 639692,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangakatana/res/mipmap-xhdpi/ic_launcher.png",
@@ -31,6 +503,66 @@
    "encoding": "gzip",
    "unpacked_sha256": "936fe05a5cdcace0b896e8b3983da3c08f8d36e46d469b1f1ea0a0babf0c9a7f",
    "unpacked_size": 1930786
+  },
+  {
+   "name": "AnimeGG",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animegg",
+   "version": "16.3",
+   "code": 3,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-3/eu.kanade.tachiyomi.animeextension.en.animegg-16.3.js.gz",
+   "sha256": "8c65936cb5a953c1ca697fc881235a827578d028cbb72962d41ad2838ef2b363",
+   "size": 542758,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animegg.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2247987965040486818",
+     "name": "AnimeGG",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.3",
+   "encoding": "gzip",
+   "unpacked_sha256": "ff0f0c0eaa8da82472099c3ee3d90910841ff302817ac3fadc76a4c4a01c8312",
+   "unpacked_size": 1661460
+  },
+  {
+   "name": "AnimePahe",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
+   "version": "16.60",
+   "code": 60,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-3/eu.kanade.tachiyomi.animeextension.en.animepahe-16.60.js.gz",
+   "sha256": "0041a9d93e52ab1e7931d272dad8075b452b0e8ca4fcfd2a0efe9886ab880b24",
+   "size": 553788,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animepahe.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "9163675745699695675",
+     "name": "AnimePahe",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.60",
+   "encoding": "gzip",
+   "unpacked_sha256": "8e1e1a14e5680ee349d77e50e77c6e19949dfef97631a0bca00ba8dfeb6ba282",
+   "unpacked_size": 1696782
   }
  ]
 }
