@@ -42978,13 +42978,13 @@
   {
    "name": "Gotaku",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.gotaku",
-   "version": "16.12",
-   "code": 12,
+   "version": "16.13",
+   "code": 13,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-34/eu.kanade.tachiyomi.animeextension.en.gotaku-16.12.js.gz",
-   "sha256": "74860e6a9a3c3ba3d9dd18d16a5214cc811e5bbba8649bafdf429d91bd6ddb71",
-   "size": 626974,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261216/eu.kanade.tachiyomi.animeextension.en.gotaku-16.13.js.gz",
+   "sha256": "fb339ec0e57785de009e70f9e56f135897a0ca24479f6f0237d748cecfc1ac62",
+   "size": 630913,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.gotaku.png",
    "runtime": 4,
    "build": "jsc",
@@ -43000,10 +43000,10 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.12",
+   "upstream_version": "16.13",
    "encoding": "gzip",
-   "unpacked_sha256": "91c8ccc5c734c8720d891aa12490c23efe62d8597637351edf79bdaa6a3f3024",
-   "unpacked_size": 1920431
+   "unpacked_sha256": "3b42ee3aa2df0d69d3dc31fe5c2eda81615fccd0440371ffbd9ed187b9611f45",
+   "unpacked_size": 1935136
   },
   {
    "name": "HexaWatch",
