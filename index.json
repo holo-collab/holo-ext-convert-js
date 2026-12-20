@@ -1848,137 +1848,6 @@
    "unpacked_size": 2019026
   },
   {
-   "name": "Kagane",
-   "pkg": "eu.kanade.tachiyomi.extension.all.kagane",
-   "version": "1.6.43",
-   "code": 106043,
-   "lang": "all",
-   "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-32/eu.kanade.tachiyomi.extension.all.kagane-1.6.43.js.gz",
-   "sha256": "8c2709d7465c3089926d9e031d87b92eaebefd3fae3f7f06f9639d46a1df2e3b",
-   "size": 683505,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kagane/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "4024736764982024684",
-     "name": "Kagane",
-     "lang": "en"
-    },
-    {
-     "id": "1157710231944574609",
-     "name": "Kagane",
-     "lang": "ja"
-    },
-    {
-     "id": "1720654391539317254",
-     "name": "Kagane",
-     "lang": "ko"
-    },
-    {
-     "id": "538178062602483073",
-     "name": "Kagane",
-     "lang": "zh"
-    },
-    {
-     "id": "6291099060619088371",
-     "name": "Kagane",
-     "lang": "es"
-    },
-    {
-     "id": "3249170492103400191",
-     "name": "Kagane",
-     "lang": "es-419"
-    },
-    {
-     "id": "6053574930456302165",
-     "name": "Kagane",
-     "lang": "fr"
-    },
-    {
-     "id": "253007717341293260",
-     "name": "Kagane",
-     "lang": "de"
-    },
-    {
-     "id": "3281832279225761326",
-     "name": "Kagane",
-     "lang": "pt"
-    },
-    {
-     "id": "8929946374100381402",
-     "name": "Kagane",
-     "lang": "pt-BR"
-    },
-    {
-     "id": "8751507648303673848",
-     "name": "Kagane",
-     "lang": "ru"
-    },
-    {
-     "id": "1471532184931679941",
-     "name": "Kagane",
-     "lang": "it"
-    },
-    {
-     "id": "7702420917357144001",
-     "name": "Kagane",
-     "lang": "id"
-    },
-    {
-     "id": "8791972639916297003",
-     "name": "Kagane",
-     "lang": "vi"
-    },
-    {
-     "id": "2006734767320263070",
-     "name": "Kagane",
-     "lang": "th"
-    },
-    {
-     "id": "1008382500205235233",
-     "name": "Kagane",
-     "lang": "pl"
-    },
-    {
-     "id": "9016992318016575502",
-     "name": "Kagane",
-     "lang": "hi"
-    },
-    {
-     "id": "7861921616625741963",
-     "name": "Kagane",
-     "lang": "ar"
-    }
-   ],
-   "languages": [
-    "ar",
-    "de",
-    "en",
-    "es",
-    "es-419",
-    "fr",
-    "hi",
-    "id",
-    "it",
-    "ja",
-    "ko",
-    "pl",
-    "pt",
-    "pt-BR",
-    "ru",
-    "th",
-    "vi",
-    "zh"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.43",
-   "encoding": "gzip",
-   "unpacked_sha256": "2de74577efd050401590e4d9341a7de777b39d4484271c72036bf2a37e3e0e2a",
-   "unpacked_size": 2072022
-  },
-  {
    "name": "Kodoku Studio",
    "pkg": "eu.kanade.tachiyomi.extension.all.kodokustudio",
    "version": "1.6.58",
@@ -17088,35 +16957,6 @@
    "encoding": "gzip",
    "unpacked_sha256": "d09b7fbd8412ee110a4955719c039e33ace7076f597326140ba347325dee633e",
    "unpacked_size": 1533545
-  },
-  {
-   "name": "StreameX (unoriginal)",
-   "pkg": "eu.kanade.tachiyomi.extension.en.streamexunoriginal",
-   "version": "1.6.3",
-   "code": 106003,
-   "lang": "en",
-   "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-32/eu.kanade.tachiyomi.extension.en.streamexunoriginal-1.6.3.js.gz",
-   "sha256": "2d195c1dd227d098bcd4e51d170fa0a25acf97e38787bdf6a6f2847b33069b5c",
-   "size": 609486,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/streamexunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "4588902933476711975",
-     "name": "StreameX (unoriginal)",
-     "lang": "en"
-    }
-   ],
-   "languages": [
-    "en"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.3",
-   "encoding": "gzip",
-   "unpacked_sha256": "2c38935ffdfa8408804cd31c85317d620f843a4897022a975f2cd1fe6094e1be",
-   "unpacked_size": 1839789
   },
   {
    "name": "SUPER MEGA",
@@ -42556,13 +42396,13 @@
    "unpacked_size": 1489989
   },
   {
-   "name": "Animesalt",
+   "name": "Animesalt (Unoriginal)",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.animesalt",
-   "version": "16.1",
-   "code": 1,
+   "version": "16.2",
+   "code": 2,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-33/eu.kanade.tachiyomi.animeextension.en.animesalt-16.1.js.gz",
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-3/eu.kanade.tachiyomi.animeextension.en.animesalt-16.2.js.gz",
    "sha256": "5f4a9810c50b617801dd32b3f13d63f6fcc75968b7755b92de3a0b0ad141e7f3",
    "size": 586818,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animesalt.png",
@@ -42580,7 +42420,7 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.1",
+   "upstream_version": "16.2",
    "encoding": "gzip",
    "unpacked_sha256": "edf84ec7ddccc40a3871341ffd857cd01c0db6d0215ffdf1a28c6ee9f08bb4f5",
    "unpacked_size": 1790856
