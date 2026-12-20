@@ -7,8 +7,8 @@ publish = false
 
 [dependencies]
 # The app's interpreter crate. `holo-convert setup` writes Cargo.toml from this file, putting the
-# location of the app's crates/ext-wasm folder (from the settings) in place of @APP_CRATE@.
-holo-ext-wasm = { path = "@APP_CRATE@", features = ["quickjs"] }
+# location of the app's crates/ext-js folder (from the settings) in place of @APP_CRATE@.
+holo-ext-js = { path = "@APP_CRATE@", features = ["quickjs"] }
 log = "0.4"
 serde_json = "1"
 sha2 = "0.10"

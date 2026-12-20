@@ -5,10 +5,10 @@
 //! it also sends ONE `popular <lang> 1` over the real network (off by default). With --cmd it
 //! sends the given command lines too (network refused unless --live-popular is given).
 
-use holo_ext_wasm::engine::{parse_feed, parse_sources};
-use holo_ext_wasm::instance::{Code, Instance, Prefs, Setup};
-use holo_ext_wasm::net::{Net, Request, Response, Web};
-use holo_ext_wasm::vm::Limits;
+use holo_ext_js::engine::{parse_feed, parse_sources};
+use holo_ext_js::instance::{Code, Instance, Prefs, Setup};
+use holo_ext_js::net::{Net, Request, Response, Web};
+use holo_ext_js::vm::Limits;
 use serde_json::json;
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -57,7 +57,7 @@ impl Net for Logged {
 /// holo-check --verify-index <index.json>: reads the list with the app's own reader and checks that
 /// every entry survives it and that its module file next to the list has the size and checksum.
 fn verify_index(path: &str) {
-    use holo_ext_wasm::index;
+    use holo_ext_js::index;
     use sha2::{Digest, Sha256};
     let bytes = std::fs::read(path).unwrap_or_default();
     let listed = serde_json::from_slice::<serde_json::Value>(&bytes).ok().and_then(|v| v["extensions"].as_array().map(|a| a.len())).unwrap_or(0);
@@ -144,9 +144,9 @@ fn main() {
         prefs: Prefs::load(prefs_file.clone()),
         thread_stack: 16 << 20,
         max_sleep: Duration::from_secs(10),
-        js: Some(Arc::new(holo_ext_wasm::js::quickjs::QuickJsEngine)),
+        js: Some(Arc::new(holo_ext_js::js::quickjs::QuickJsEngine)),
         js_limits: Default::default(),
-        js_module: Some(Arc::new(holo_ext_wasm::js::quickjs::QuickJsEngine)),
+        js_module: Some(Arc::new(holo_ext_js::js::quickjs::QuickJsEngine)),
     };
     let t0 = Instant::now();
     let inst = match Instance::start(setup) {

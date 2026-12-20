@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULTS = {
     "work": str(ROOT / "work"),
     "out": str(ROOT / "out"),
-    "app_crate": "",         # crates/ext-wasm of the app's source (for the check runner)
+    "app_crate": "",         # crates/ext-js of the app's source (for the check runner)
     "jobs": 6,
     "teavm_jobs": 0,        # 0 sizes the pool of reusable Gradle JVMs automatically
     "nice": 10,

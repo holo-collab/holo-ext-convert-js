@@ -75,7 +75,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: holo-collab/holo-manga
-          ref: feat/ios-jsc-extensions
+          ref: master
           path: holo-manga
 
       - uses: actions/setup-java@v4
@@ -102,7 +102,7 @@ jobs:
             convert/runner/target
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: holoconv-${{ hashFiles('convert/tools/Patcher.java', 'convert/shim/conv/**', 'convert/runner/Cargo.toml.in', 'holo-manga/crates/ext-wasm/**', 'holo-manga/crates/securedns/**') }}
+          key: holoconv-${{ hashFiles('convert/tools/Patcher.java', 'convert/shim/conv/**', 'convert/runner/Cargo.toml.in', 'holo-manga/crates/ext-js/**', 'holo-manga/crates/securedns/**') }}
           restore-keys: |
             holoconv-
 
@@ -111,7 +111,7 @@ jobs:
         run: |
           cat <<EOF > settings.json
           {
-            "app_crate": "$GITHUB_WORKSPACE/holo-manga/crates/ext-wasm",
+            "app_crate": "$GITHUB_WORKSPACE/holo-manga/crates/ext-js",
             "min_free_gb": 2,
             "gradle_offline": false,
             "jobs": 4
