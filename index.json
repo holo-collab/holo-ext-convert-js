@@ -41328,13 +41328,13 @@
   {
    "name": "Anime Blkom",
    "pkg": "eu.kanade.tachiyomi.animeextension.ar.animeblkom",
-   "version": "16.32",
-   "code": 32,
+   "version": "16.33",
+   "code": 33,
    "lang": "ar",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.ar.animeblkom-16.32.js.gz",
-   "sha256": "3d70b19f5b8427b713e6daba1671d2620c2e7e367ddf5b3469ff4f0f1803ce6b",
-   "size": 539961,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-2/eu.kanade.tachiyomi.animeextension.ar.animeblkom-16.33.js.gz",
+   "sha256": "e750cf70df8e6ae9884abeea6f469b7468dc0b92c8cf650efdb58fa25e99f2d2",
+   "size": 535138,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.animeblkom.png",
    "runtime": 4,
    "build": "jsc",
@@ -41350,21 +41350,21 @@
     "ar"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.32",
+   "upstream_version": "16.33",
    "encoding": "gzip",
-   "unpacked_sha256": "09fcbd3086a6c1d8da66896b9d4427daa369f40c4051b66ab5fa7efada4ae592",
-   "unpacked_size": 1660061
+   "unpacked_sha256": "02c249fe8f348a6e78701b50172baa492d5995d7cc4f960fae3dddcea1752bb0",
+   "unpacked_size": 1645010
   },
   {
    "name": "Animerco",
    "pkg": "eu.kanade.tachiyomi.animeextension.ar.animerco",
-   "version": "16.63",
-   "code": 63,
+   "version": "16.64",
+   "code": 64,
    "lang": "ar",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.ar.animerco-16.63.js.gz",
-   "sha256": "d4fe1302cefa5b2e117e19a23ec40039c942b1f1b9f36a506f10cb487bf1457e",
-   "size": 763947,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-2/eu.kanade.tachiyomi.animeextension.ar.animerco-16.64.js.gz",
+   "sha256": "2f07a18953f3663afdaa87492731f7df16c66e5ea71680178495dfcf8b24f733",
+   "size": 765093,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.animerco.png",
    "runtime": 4,
    "build": "jsc",
@@ -41380,10 +41380,10 @@
     "ar"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.63",
+   "upstream_version": "16.64",
    "encoding": "gzip",
-   "unpacked_sha256": "6686e813107eaa26fc47c5ef5480af880a4bb77e14594da3e022b323601d42df",
-   "unpacked_size": 2348164
+   "unpacked_sha256": "6a553a8dce77901454f6568eb549cd7fe0529545b995bc3a9b07bcf4de481dfc",
+   "unpacked_size": 2350885
   },
   {
    "name": "ArabAnime",
@@ -41508,13 +41508,13 @@
   {
    "name": "Egy Dead",
    "pkg": "eu.kanade.tachiyomi.animeextension.ar.egydead",
-   "version": "16.33",
-   "code": 33,
+   "version": "16.34",
+   "code": 34,
    "lang": "ar",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.ar.egydead-16.33.js.gz",
-   "sha256": "456dce51448fad51ec2d1b2feda449808e9ba8a86f77c6f5cc151ed9ddec8c92",
-   "size": 750400,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-2/eu.kanade.tachiyomi.animeextension.ar.egydead-16.34.js.gz",
+   "sha256": "c09d8ee72ac46e24a10f5aa9e0f3b56cacc695a228068b003bb046a831e174cf",
+   "size": 794102,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.egydead.png",
    "runtime": 4,
    "build": "jsc",
@@ -41530,10 +41530,10 @@
     "ar"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.33",
+   "upstream_version": "16.34",
    "encoding": "gzip",
-   "unpacked_sha256": "ef927efecaa92d5bd16cf4eaa5551fecc137ba8b34ff619d9bb226e27eb1dc5d",
-   "unpacked_size": 2306490
+   "unpacked_sha256": "e5fe26a26585bd6e30696db4ca9af772a6375e15f3e56f8ed91154ca8d96e41f",
+   "unpacked_size": 2448188
   },
   {
    "name": "FASELHD",
