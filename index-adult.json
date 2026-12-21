@@ -16235,13 +16235,13 @@
   {
    "name": "JavGG",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.javgg",
-   "version": "16.25",
-   "code": 25,
+   "version": "16.26",
+   "code": 26,
    "lang": "all",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-4/eu.kanade.tachiyomi.animeextension.all.javgg-16.25.js.gz",
-   "sha256": "6e3fe34c62398ea644860ff75984cbe38f8cbfa6d9a09fab6920e3d26040b418",
-   "size": 764478,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-2/eu.kanade.tachiyomi.animeextension.all.javgg-16.26.js.gz",
+   "sha256": "6314fcef687877e1a45ce98b7956968e20fac6a8aad9e7132743ab67ff9699e6",
+   "size": 769711,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.javgg.png",
    "runtime": 4,
    "build": "jsc",
@@ -16257,10 +16257,10 @@
     "all"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.25",
+   "upstream_version": "16.26",
    "encoding": "gzip",
-   "unpacked_sha256": "5d4215c82684bed59c6368c3c38957ddb12acccdd0dafa79b414df2bd050a431",
-   "unpacked_size": 2354709
+   "unpacked_sha256": "6ce35e531e92d2d6c93bc1b2de2a3f81e9ea4b410614782b42af30303b205ccf",
+   "unpacked_size": 2370942
   },
   {
    "name": "Jav Guru",
@@ -16325,13 +16325,13 @@
   {
    "name": "MyReadingManga",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.myreadingmanga",
-   "version": "16.4",
-   "code": 4,
+   "version": "16.5",
+   "code": 5,
    "lang": "all",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.all.myreadingmanga-16.4.js.gz",
-   "sha256": "b1161993a7c5cf63cb77668c2ab49fab573124e60eff6c725b304390e91a73d2",
-   "size": 536902,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-2/eu.kanade.tachiyomi.animeextension.all.myreadingmanga-16.5.js.gz",
+   "sha256": "2628cd13454855dfb64c121c76bb3b73693f9bb00c6ee1f020365049b9394d6c",
+   "size": 536063,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.myreadingmanga.png",
    "runtime": 4,
    "build": "jsc",
@@ -16533,10 +16533,10 @@
     "zh-tw"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.4",
+   "upstream_version": "16.5",
    "encoding": "gzip",
-   "unpacked_sha256": "98d14e9c790af473739f118d696b6d0fc10a86e8a6f9d8cbf03f2d241e71295d",
-   "unpacked_size": 1653329
+   "unpacked_sha256": "9b97f4c893983919a3d79f0030655450c9d4de38abd90f6946f82920eb2a3dcf",
+   "unpacked_size": 1648801
   },
   {
    "name": "RouVideo",
@@ -16589,13 +16589,13 @@
   {
    "name": "SupJav",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.supjav",
-   "version": "16.33",
-   "code": 33,
+   "version": "16.34",
+   "code": 34,
    "lang": "all",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.all.supjav-16.33.js.gz",
-   "sha256": "58df0b79eed502ee12cfd8190a0f3cd38f309910d27ea6f58ea1902514c7107a",
-   "size": 751307,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-2/eu.kanade.tachiyomi.animeextension.all.supjav-16.34.js.gz",
+   "sha256": "b1330b43ceeca5df31144f5010b6270413494a4494eb51adeacb96a91feab743",
+   "size": 751905,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.supjav.png",
    "runtime": 4,
    "build": "jsc",
@@ -16623,10 +16623,10 @@
     "zh"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.33",
+   "upstream_version": "16.34",
    "encoding": "gzip",
-   "unpacked_sha256": "cce4b241eea0833ebc62121a07cdd46036f1c47642ef6770dd78397b3628a891",
-   "unpacked_size": 2309925
+   "unpacked_sha256": "d399b6fd180e8f16227991487a442393c5ba581ca6b13de0fdffcdc23e11da81",
+   "unpacked_size": 2310970
   },
   {
    "name": "Xnxx",
@@ -17201,13 +17201,13 @@
   {
    "name": "MiniOppai",
    "pkg": "eu.kanade.tachiyomi.animeextension.id.minioppai",
-   "version": "16.21",
-   "code": 21,
+   "version": "16.22",
+   "code": 22,
    "lang": "id",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.id.minioppai-16.21.js.gz",
-   "sha256": "01c4488b6bb9745e68702f4578d4dd7dfe03b4e24d760b90482c5b67a96dc882",
-   "size": 553169,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-2/eu.kanade.tachiyomi.animeextension.id.minioppai-16.22.js.gz",
+   "sha256": "d4b9f3fd9cd986f342681f92a4be2cc76acb1741e410dc6711d6d84800f79e15",
+   "size": 552359,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.minioppai.png",
    "runtime": 4,
    "build": "jsc",
@@ -17223,10 +17223,10 @@
     "id"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.21",
+   "upstream_version": "16.22",
    "encoding": "gzip",
-   "unpacked_sha256": "bca8f6e5f5b89dfaa197d26924d1ca9ce205723d3fdf4aaa332ee6c14bfbbc31",
-   "unpacked_size": 1701345
+   "unpacked_sha256": "821d6606dc38de1462dc65a13c0af0cb9ee62c59f66f10d535ba2f6596a0fd27",
+   "unpacked_size": 1698749
   },
   {
    "name": "Hentai Saturn",
