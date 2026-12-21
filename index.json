@@ -41858,13 +41858,13 @@
   {
    "name": "FilmPalast",
    "pkg": "eu.kanade.tachiyomi.animeextension.de.filmpalast",
-   "version": "16.30",
-   "code": 30,
+   "version": "16.31",
+   "code": 31,
    "lang": "de",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.de.filmpalast-16.30.js.gz",
-   "sha256": "6cb6e3416513009463de014298a7718671a32b986e9c8166f924b8002bc88234",
-   "size": 549624,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-4/eu.kanade.tachiyomi.animeextension.de.filmpalast-16.31.js.gz",
+   "sha256": "e41e81ced4247c1c26221afa4f1c6c513a3f018add657878f23a8ee7f2ac3b62",
+   "size": 583761,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.filmpalast.png",
    "runtime": 4,
    "build": "jsc",
@@ -41880,10 +41880,10 @@
     "de"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.30",
+   "upstream_version": "16.31",
    "encoding": "gzip",
-   "unpacked_sha256": "c97706a79cc8957e2f2c968ea47ec4b2b3c4d0209d0dd9ae6d1d333bf8f52f4a",
-   "unpacked_size": 1692499
+   "unpacked_sha256": "2239e376c82554ed9ff54fd2dfb582b066f0e7d2090e8ac8c3d77eb31b85dea1",
+   "unpacked_size": 1786552
   },
   {
    "name": "Kinoking",
@@ -41918,13 +41918,13 @@
   {
    "name": "Kool",
    "pkg": "eu.kanade.tachiyomi.animeextension.de.kool",
-   "version": "16.30",
-   "code": 30,
+   "version": "16.31",
+   "code": 31,
    "lang": "de",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.de.kool-16.30.js.gz",
-   "sha256": "659153c602f7180f9d0d7e6d64b423d79b9ebaca8fdb8cc50ef1f2b954aa267e",
-   "size": 598106,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-4/eu.kanade.tachiyomi.animeextension.de.kool-16.31.js.gz",
+   "sha256": "c63400204e3d81a4e6189d41cefbbf164cf0cc31cce1cfd2ca9da7cd6c6721bd",
+   "size": 624224,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.kool.png",
    "runtime": 4,
    "build": "jsc",
@@ -41940,21 +41940,21 @@
     "de"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.30",
+   "upstream_version": "16.31",
    "encoding": "gzip",
-   "unpacked_sha256": "593ace0c44186f7ddca7ac65dc45084903268c3fd14546a212f69ecdd05f2048",
-   "unpacked_size": 1835290
+   "unpacked_sha256": "3ee43214c1a7e216430750ca2ebe8ce916ecdbe11ef5a3f46f35e0b4c36faf9f",
+   "unpacked_size": 1906767
   },
   {
    "name": "Moflix-Stream",
    "pkg": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
-   "version": "16.33",
-   "code": 33,
+   "version": "16.34",
+   "code": 34,
    "lang": "de",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-4/eu.kanade.tachiyomi.animeextension.de.moflixstream-16.33.js.gz",
-   "sha256": "c7b717062dd2c903db6473aff935a1cd408c6723a8d305aec2fec511814d6f80",
-   "size": 769693,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-4/eu.kanade.tachiyomi.animeextension.de.moflixstream-16.34.js.gz",
+   "sha256": "f01b0e85cda2ec18587f16165b268e7263e024c479af78a464dcbd5ac953f15d",
+   "size": 603171,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.moflixstream.png",
    "runtime": 4,
    "build": "jsc",
@@ -41970,10 +41970,10 @@
     "de"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.33",
+   "upstream_version": "16.34",
    "encoding": "gzip",
-   "unpacked_sha256": "f793ef3336ef6fb0059b6aed241001aa4d7760a31197ed4354e772848ec4a466",
-   "unpacked_size": 2371257
+   "unpacked_sha256": "73096d4558ac0b063d041ef9c608a4df692ee3de1dfa0c798595dd98d68eac7c",
+   "unpacked_size": 1843012
   },
   {
    "name": "Serienstream",
@@ -43416,6 +43416,36 @@
    "unpacked_size": 1830907
   },
   {
+   "name": "Watchroo",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.watchroo",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-4/eu.kanade.tachiyomi.animeextension.en.watchroo-16.1.js.gz",
+   "sha256": "097da0bbf275b95c99c3915720de963a5c6f6cc9bd378fe004ca9687c25fa07d",
+   "size": 499686,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.watchroo.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "56571030545639789",
+     "name": "Watchroo",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "b0455c5993d4112ae207066bdbadfc69bc819372814c202e1c76ff4f29337c22",
+   "unpacked_size": 1537314
+  },
+  {
    "name": "WcoAnimeDub",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.wcoanimedub",
    "version": "16.13",
@@ -43624,6 +43654,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "c9441942052bff92459ceed05e5a2bcbd0d507a8c01a9cea499f65f347d26b43",
    "unpacked_size": 1717800
+  },
+  {
+   "name": "ZinkMovies",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.zinkmovies",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-4/eu.kanade.tachiyomi.animeextension.en.zinkmovies-16.1.js.gz",
+   "sha256": "40ee1062e6cd56fa8bb9941cac9bdcf0850701d0acd31dc1e6d89462816b4093",
+   "size": 580040,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.zinkmovies.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5650261970936112162",
+     "name": "ZinkMovies",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "234309f81c86deaa64cde295c7df90a21f1f6129dc9e0e876a1ed35317093c54",
+   "unpacked_size": 1774071
   },
   {
    "name": "AnimeAv1",
@@ -44949,6 +45009,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "cebaab87acd6b8d00f1ae2004b728d1a66a5042f465794aea94e4f3b79a5832f",
    "unpacked_size": 1785066
+  },
+  {
+   "name": "SubDubAnime",
+   "pkg": "eu.kanade.tachiyomi.animeextension.hi.subdubanime",
+   "version": "16.1",
+   "code": 1,
+   "lang": "hi",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-4/eu.kanade.tachiyomi.animeextension.hi.subdubanime-16.1.js.gz",
+   "sha256": "c6e793e9978308cdcacb278a7d1ab8ea7bbbee4af86f59d369163d93c541d7da",
+   "size": 507371,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.hi.subdubanime.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "7183625824963730809",
+     "name": "SubDubAnime",
+     "lang": "hi"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "hi"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "81c98e67f2ced6aedec4149aed7420a3c2ae1d8b626a60dfe3b5467c95391dbd",
+   "unpacked_size": 1567436
   },
   {
    "name": "YoMovies",
