@@ -16899,6 +16899,36 @@
    "unpacked_size": 1718878
   },
   {
+   "name": "Moviewala",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.moviewala",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-3/eu.kanade.tachiyomi.animeextension.en.moviewala-16.1.js.gz",
+   "sha256": "b861b6d03b931c04903b5c5db5ba087fe3c5342c81765793f60c22f28a4f4855",
+   "size": 570507,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.moviewala.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3068283580392184041",
+     "name": "Moviewala",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "a1400ea40eca54fbed0724816cc7d45933daa96a033f0b05812f25484c560502",
+   "unpacked_size": 1744518
+  },
+  {
    "name": "Oppai Stream",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.oppaistream",
    "version": "16.8",
@@ -16931,13 +16961,13 @@
   {
    "name": "PinoyMoviePedia",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia",
-   "version": "16.13",
-   "code": 13,
+   "version": "16.14",
+   "code": 14,
    "lang": "en",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-4/eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia-16.13.js.gz",
-   "sha256": "9f1f0ff0ec55d5d05fde6f37f76e668420f2cb96ff02408ec560534ef7ee41db",
-   "size": 539103,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-3/eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia-16.14.js.gz",
+   "sha256": "58724814f2ee7fa3019289e28b9458022a949fb7b49fcf94ab1dba0fc7a41516",
+   "size": 551687,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia.png",
    "runtime": 4,
    "build": "jsc",
@@ -16953,10 +16983,10 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.13",
+   "upstream_version": "16.14",
    "encoding": "gzip",
-   "unpacked_sha256": "7885c2512730b96372b45a1986f002aa43021163f0472fc6aae89b2d8570274f",
-   "unpacked_size": 1657745
+   "unpacked_sha256": "4484c9b06a6f6b7cb37a36ea1e751f15ec773535780f3667652e8bee334e5c50",
+   "unpacked_size": 1693271
   },
   {
    "name": "Pornhub",
@@ -17291,13 +17321,13 @@
   {
    "name": "Pi Fansubs",
    "pkg": "eu.kanade.tachiyomi.animeextension.pt.pifansubs",
-   "version": "16.38",
-   "code": 38,
+   "version": "16.39",
+   "code": 39,
    "lang": "pt-BR",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-4/eu.kanade.tachiyomi.animeextension.pt.pifansubs-16.38.js.gz",
-   "sha256": "9e8ced602c0ab53ef954a5c8f99aae976397dbcbe094ecf80c44ea9ffe0a65b6",
-   "size": 576216,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221-3/eu.kanade.tachiyomi.animeextension.pt.pifansubs-16.39.js.gz",
+   "sha256": "7e11101d1057a0890bd69ae31affbf71cb6abc438a11aa782730609d9e095596",
+   "size": 584675,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.pifansubs.png",
    "runtime": 4,
    "build": "jsc",
@@ -17313,10 +17343,10 @@
     "pt-BR"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.38",
+   "upstream_version": "16.39",
    "encoding": "gzip",
-   "unpacked_sha256": "5594e8cd0679674b9ef62925916ae7fe4c10778c4a0c80e3f732e2b22d9f86ec",
-   "unpacked_size": 1757548
+   "unpacked_sha256": "910f32d47f5eefb28d7d27952bc1f00fbb7e2a1576da619c60bd04647480934b",
+   "unpacked_size": 1782397
   },
   {
    "name": "Hanime1.me",

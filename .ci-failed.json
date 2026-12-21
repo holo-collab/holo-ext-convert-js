@@ -71,11 +71,23 @@
   "detail": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-tr.tranimeci-v16.13.apk: HTTP Error 404: Not Found",
   "version": "16.13"
  },
+ "eu.kanade.tachiyomi.extension.all.allporncomicsco": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.66"
+ },
  "eu.kanade.tachiyomi.extension.all.googledrive": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.0"
+ },
+ "eu.kanade.tachiyomi.extension.all.koharu": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.7"
  },
  "eu.kanade.tachiyomi.extension.all.lunaranime": {
   "category": "missing_stand_in",
@@ -86,8 +98,8 @@
  "eu.kanade.tachiyomi.extension.all.luscious": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
-  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
-  "version": "1.6.8"
+  "detail": "android.media.MediaDataSource; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; android.media.MediaMetadataRetriever.getFramesAtIndex; eu.kanade.tachiyomi.source.model.SManga.getBan",
+  "version": "1.6.9"
  },
  "eu.kanade.tachiyomi.extension.all.mangafire": {
   "category": "missing_stand_in",
@@ -113,11 +125,23 @@
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.3"
  },
+ "eu.kanade.tachiyomi.extension.all.onlyhaven": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.0"
+ },
  "eu.kanade.tachiyomi.extension.all.tappytoon": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
-  "version": "1.6.5"
+  "version": "1.6.6"
+ },
+ "eu.kanade.tachiyomi.extension.all.xcomic": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.12"
  },
  "eu.kanade.tachiyomi.extension.ar.azora": {
   "category": "missing_stand_in",
@@ -160,6 +184,18 @@
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.14"
+ },
+ "eu.kanade.tachiyomi.extension.en.coolmic": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.4"
+ },
+ "eu.kanade.tachiyomi.extension.en.crunchyrollmanga": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.0"
  },
  "eu.kanade.tachiyomi.extension.en.gedecomix": {
   "category": "missing_stand_in",
@@ -251,6 +287,12 @@
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.48"
  },
+ "eu.kanade.tachiyomi.extension.es.codearc": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.5"
+ },
  "eu.kanade.tachiyomi.extension.es.ikuhentai": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
@@ -335,6 +377,12 @@
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.6"
  },
+ "eu.kanade.tachiyomi.extension.id.ainzscansid": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.9"
+ },
  "eu.kanade.tachiyomi.extension.id.bacami": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
@@ -353,7 +401,19 @@
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.5"
  },
+ "eu.kanade.tachiyomi.extension.id.dreamteamsscans": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.9"
+ },
  "eu.kanade.tachiyomi.extension.id.holotoon": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.5"
+ },
+ "eu.kanade.tachiyomi.extension.id.komikindoid": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
@@ -377,6 +437,24 @@
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.82"
  },
+ "eu.kanade.tachiyomi.extension.id.roseveil": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.8"
+ },
+ "eu.kanade.tachiyomi.extension.id.soulscans": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.11"
+ },
+ "eu.kanade.tachiyomi.extension.ja.rawxz": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.6"
+ },
  "eu.kanade.tachiyomi.extension.ja.spoilerplus": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
@@ -388,6 +466,12 @@
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.4"
+ },
+ "eu.kanade.tachiyomi.extension.pt.montetai": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.71"
  },
  "eu.kanade.tachiyomi.extension.ru.nudemoon": {
   "category": "missing_stand_in",
@@ -425,6 +509,18 @@
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.47"
  },
+ "eu.kanade.tachiyomi.extension.zh.bilibilimanga": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.1"
+ },
+ "eu.kanade.tachiyomi.extension.zh.favcomic": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.6"
+ },
  "eu.kanade.tachiyomi.extension.zh.hanime1": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
@@ -442,5 +538,11 @@
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
   "version": "1.6.5"
+ },
+ "eu.kanade.tachiyomi.extension.zh.yiqiqimanhua": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
+  "version": "1.6.2"
  }
 }
