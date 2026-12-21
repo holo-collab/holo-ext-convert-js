@@ -16193,13 +16193,13 @@
   {
    "name": "Jable",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.jable",
-   "version": "16.4",
-   "code": 4,
+   "version": "16.5",
+   "code": 5,
    "lang": "all",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.all.jable-16.4.js.gz",
-   "sha256": "2fdb300bb1fc5dc1ec7ccc0e60db5b1c7263d652d3653c23a28105793b444722",
-   "size": 547679,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.all.jable-16.5.js.gz",
+   "sha256": "396151d3d2a7816be666bb36e3e8e407f14e629a514e5d7366465c9f2cd49d4a",
+   "size": 547880,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.jable.png",
    "runtime": 4,
    "build": "jsc",
@@ -16227,10 +16227,10 @@
     "zh"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.4",
+   "upstream_version": "16.5",
    "encoding": "gzip",
-   "unpacked_sha256": "a564dbe2bc6d1400f16b35210644256c5d1f7c9bf255cd3ae4e94ee02a90ad02",
-   "unpacked_size": 1678574
+   "unpacked_sha256": "575cb2ad7a90e1c0fca970f3ff3a5fcc183faf2a8d85efb056191cc90df491dd",
+   "unpacked_size": 1678558
   },
   {
    "name": "JavGG",
@@ -16265,13 +16265,13 @@
   {
    "name": "Jav Guru",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.javguru",
-   "version": "16.50",
-   "code": 50,
+   "version": "16.51",
+   "code": 51,
    "lang": "all",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-4/eu.kanade.tachiyomi.animeextension.all.javguru-16.50.js.gz",
-   "sha256": "c5ce5098e8cf156e6b81cba13f1c75616d9186c67c9dfab71784fcb885a5eba9",
-   "size": 768511,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.all.javguru-16.51.js.gz",
+   "sha256": "86e15bc4e8d772f088da1e9d32fb1cd4d190dc9d2ccde4e193158a14899c8d39",
+   "size": 788958,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.javguru.png",
    "runtime": 4,
    "build": "jsc",
@@ -16287,10 +16287,10 @@
     "all"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.50",
+   "upstream_version": "16.51",
    "encoding": "gzip",
-   "unpacked_sha256": "7fb22b709f8ae4750ccd93fd0ad8d8961d9c291741a32feb07ff639eee30bca1",
-   "unpacked_size": 2363025
+   "unpacked_sha256": "c8766496c511a10d3d444fa603f3074e6dd55270895cd13a2773b79d795217d7",
+   "unpacked_size": 2430352
   },
   {
    "name": "MissAV",
@@ -16781,13 +16781,13 @@
   {
    "name": "hanime.tv",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.hanime",
-   "version": "16.27",
-   "code": 27,
+   "version": "16.28",
+   "code": 28,
    "lang": "en",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.en.hanime-16.27.js.gz",
-   "sha256": "b9869da6f98ad34bb6958fcfd9bde09fafdb1cbe5c12899e9aa73a249eeb8b4c",
-   "size": 600704,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.en.hanime-16.28.js.gz",
+   "sha256": "e27ecf992a41226d932d67c651aae07ccbfbd86a8aa6d5e0a859c44fd033747c",
+   "size": 600817,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hanime.png",
    "runtime": 4,
    "build": "jsc",
@@ -16803,10 +16803,10 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.27",
+   "upstream_version": "16.28",
    "encoding": "gzip",
-   "unpacked_sha256": "767a1d6ebdc60158d61661a022e7480a48083749cf1b801139291c4cb4e642a5",
-   "unpacked_size": 1860424
+   "unpacked_sha256": "9ba234fa598dd289664705e55d6a15faee2c832b81a20c483fb8845f94d04464",
+   "unpacked_size": 1860653
   },
   {
    "name": "HentaiHaven",
@@ -16957,6 +16957,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "7885c2512730b96372b45a1986f002aa43021163f0472fc6aae89b2d8570274f",
    "unpacked_size": 1657745
+  },
+  {
+   "name": "Pornhub",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.pornhub",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.en.pornhub-16.1.js.gz",
+   "sha256": "d6da2910e283f539b2a8fcf5533925d02c797315664bd703f966312689e8c87a",
+   "size": 561541,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.pornhub.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "3208952811632821250",
+     "name": "Pornhub",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "ee998c0b52b197d34b82f84fdfa43e1611b8c4de3a988d6a7ba5495d053e330c",
+   "unpacked_size": 1717065
   },
   {
    "name": "Rule34Video",
@@ -17201,13 +17231,13 @@
   {
    "name": "Hentai Saturn",
    "pkg": "eu.kanade.tachiyomi.animeextension.it.hentaisaturn",
-   "version": "16.8",
-   "code": 8,
+   "version": "16.9",
+   "code": 9,
    "lang": "it",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.it.hentaisaturn-16.8.js.gz",
-   "sha256": "cd5071dd74fcaf6a1fa13df4d053898b24fc394da54bb04ad1da156c3e764979",
-   "size": 524884,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.it.hentaisaturn-16.9.js.gz",
+   "sha256": "54e7ecf779836eac727e2702f9423c65ac5ed5c5d6a5668edebb68f2ba984945",
+   "size": 548637,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.hentaisaturn.png",
    "runtime": 4,
    "build": "jsc",
@@ -17223,10 +17253,10 @@
     "it"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.8",
+   "upstream_version": "16.9",
    "encoding": "gzip",
-   "unpacked_sha256": "612102d744768affba15a776b46d7045f711f62029dd7fdc9809f01ed436639f",
-   "unpacked_size": 1616754
+   "unpacked_sha256": "fc52c575a3f77d87d6555c0fc06117d34c4a8da03a46d1db8d67f14011029668",
+   "unpacked_size": 1687090
   },
   {
    "name": "Muito Hentai",

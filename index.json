@@ -41408,13 +41408,13 @@
   {
    "name": "Tuktuk Cinema",
    "pkg": "eu.kanade.tachiyomi.animeextension.ar.tuktukcinema",
-   "version": "16.15",
-   "code": 15,
+   "version": "16.16",
+   "code": 16,
    "lang": "ar",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220-4/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema-16.15.js.gz",
-   "sha256": "fe4339411c7ac9c5310709b387ab78a4b780946ce62a5e642d1aa8e5223c1d48",
-   "size": 768460,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema-16.16.js.gz",
+   "sha256": "9267c5de7b5b1ed540cc701e4615d9e47f454338d4f9cf07b2db377bf31a24fe",
+   "size": 767619,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema.png",
    "runtime": 4,
    "build": "jsc",
@@ -41430,10 +41430,10 @@
     "ar"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.15",
+   "upstream_version": "16.16",
    "encoding": "gzip",
-   "unpacked_sha256": "5354aa019cade107e1ffc92cb08d228231bcedd313c22d6d68d3bbfc9eace4bc",
-   "unpacked_size": 2360826
+   "unpacked_sha256": "0f5092134dfdbdd021b88692796db3853efee96cfa48d54f71197723fadf8396",
+   "unpacked_size": 2357172
   },
   {
    "name": "WIT ANIME",
@@ -42544,36 +42544,6 @@
    "encoding": "gzip",
    "unpacked_sha256": "ff286408ff665a59471dbb2d015feb941a69fa4fa01692933e50f5c3445403a6",
    "unpacked_size": 2463504
-  },
-  {
-   "name": "AniPM",
-   "pkg": "eu.kanade.tachiyomi.animeextension.en.anipm",
-   "version": "16.11",
-   "code": 11,
-   "lang": "en",
-   "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.en.anipm-16.11.js.gz",
-   "sha256": "628e713b8154c847d684b9e20de8798c53ba0ff3e7ff3fdc537820c0062fb655",
-   "size": 562599,
-   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anipm.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "3404118931365067168",
-     "name": "AniPM",
-     "lang": "en"
-    }
-   ],
-   "kind": "anime",
-   "languages": [
-    "en"
-   ],
-   "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.11",
-   "encoding": "gzip",
-   "unpacked_sha256": "ae97c0fc3bcfb5a40cd371d7e490770efc749f07c177f3f75d62d34fb36cd940",
-   "unpacked_size": 1718677
   },
   {
    "name": "AniWave (Unoriginal)",
@@ -45013,13 +44983,13 @@
   {
    "name": "Anime Saturn",
    "pkg": "eu.kanade.tachiyomi.animeextension.it.animesaturn",
-   "version": "16.18",
-   "code": 18,
+   "version": "16.19",
+   "code": 19,
    "lang": "it",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.it.animesaturn-16.18.js.gz",
-   "sha256": "38fa46e261c66878aea2994b897cb9db38bab0a80efd5c78d7fade38d479a9bd",
-   "size": 539444,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261221/eu.kanade.tachiyomi.animeextension.it.animesaturn-16.19.js.gz",
+   "sha256": "d5dd298ad7741b454b6ba1b07b087f95eae752ed03ecfdd9bdb7fad176e386f8",
+   "size": 548836,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.it.animesaturn.png",
    "runtime": 4,
    "build": "jsc",
@@ -45035,10 +45005,10 @@
     "it"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.18",
+   "upstream_version": "16.19",
    "encoding": "gzip",
-   "unpacked_sha256": "2d58a743f2ed889b4d2e591642f61d869e43c99067bcd692520cca236052eff0",
-   "unpacked_size": 1659310
+   "unpacked_sha256": "d214bea55e0b32484f64d273ee2cfadda82a6b2140a9bae1c2f43a66c0aec4ea",
+   "unpacked_size": 1687728
   },
   {
    "name": "AnimeUnity",
