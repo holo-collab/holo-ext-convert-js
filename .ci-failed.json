@@ -59,11 +59,11 @@
   "detail": "eu.kanade.tachiyomi.network.RequestsKt.get$default",
   "version": "16.16"
  },
- "eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri": {
+ "eu.kanade.tachiyomi.animeextension.hi.watchanimeworld": {
   "category": "download",
   "converter": "15232f508402",
-  "detail": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-tr.asyaanimeleri-v16.30.apk: HTTP Error 404: Not Found",
-  "version": "16.30"
+  "detail": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-hi.watchanimeworld-v16.11.apk: HTTP Error 404: Not Found",
+  "version": "16.11"
  },
  "eu.kanade.tachiyomi.animeextension.tr.tranimeci": {
   "category": "download",
