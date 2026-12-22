@@ -42752,6 +42752,36 @@
    "unpacked_size": 1668945
   },
   {
+   "name": "Fullraces",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.fullraces",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261222-4/eu.kanade.tachiyomi.animeextension.en.fullraces-16.1.js.gz",
+   "sha256": "b49a7e9b0eafc333a099e18db3e2cbaa15ce7c0798221ef4ebe2837452fa045e",
+   "size": 622294,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.fullraces.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4588571202311546505",
+     "name": "Fullraces",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "919d0c525013eadaf9441d5f48cef48cee1b3ddb5cd8d0683d72c4d2ef84ca0d",
+   "unpacked_size": 1906543
+  },
+  {
    "name": "Gotaku",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.gotaku",
    "version": "16.13",
@@ -43290,6 +43320,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "3f686ac0c4f4151925f480af2bd0869f7f41076f1a180d5e523d0d970922726d",
    "unpacked_size": 1830907
+  },
+  {
+   "name": "WatchAnimeZ",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.watchanimez",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261222-4/eu.kanade.tachiyomi.animeextension.en.watchanimez-16.1.js.gz",
+   "sha256": "b8bd8665f3f8ae563118fb9a558201e370ef19050867507caff49fead9e43dc6",
+   "size": 597012,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.watchanimez.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5721624271368055797",
+     "name": "WatchAnimeZ",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "b34afdd944e61239bb310d3141458640055c416f3736aae1f9b6a3aa56f14744",
+   "unpacked_size": 1821697
   },
   {
    "name": "Watchroo",
@@ -45039,13 +45099,13 @@
   {
    "name": "AnimeIndo",
    "pkg": "eu.kanade.tachiyomi.animeextension.id.animeindo",
-   "version": "16.36",
-   "code": 36,
+   "version": "16.37",
+   "code": 37,
    "lang": "id",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261222-2/eu.kanade.tachiyomi.animeextension.id.animeindo-16.36.js.gz",
-   "sha256": "aae447184297e0dd1d79061b2fdcc0a8595491633fbdf250ec9c02653cad0fea",
-   "size": 558422,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261222-4/eu.kanade.tachiyomi.animeextension.id.animeindo-16.37.js.gz",
+   "sha256": "7503a67f1306d185274a39fb32cc84a5be01037b1e6595a107fdd416905afb11",
+   "size": 819655,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.animeindo.png",
    "runtime": 4,
    "build": "jsc",
@@ -45061,10 +45121,10 @@
     "id"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.36",
+   "upstream_version": "16.37",
    "encoding": "gzip",
-   "unpacked_sha256": "006defa156b0e7661a86b99113bebb3f9d7015ba636bb015f6226cbf5d428f4d",
-   "unpacked_size": 1714482
+   "unpacked_sha256": "6acecfd32893fafa3e9632541a6f4f408f1e3b7cd1bbb7ebc4c4759901e21ecf",
+   "unpacked_size": 2531536
   },
   {
    "name": "Kuramanime",

@@ -1142,8 +1142,8 @@
  "eu.kanade.tachiyomi.extension.es.mangacrab": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
-  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
-  "version": "1.6.29"
+  "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
+  "version": "1.6.30"
  },
  "eu.kanade.tachiyomi.extension.es.mangasnosekai": {
   "category": "missing_stand_in",
