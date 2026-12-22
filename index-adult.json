@@ -1165,41 +1165,6 @@
    "unpacked_size": 2028418
   },
   {
-   "name": "Hennojin",
-   "pkg": "eu.kanade.tachiyomi.extension.all.hennojin",
-   "version": "1.6.1",
-   "code": 106001,
-   "lang": "all",
-   "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-32/eu.kanade.tachiyomi.extension.all.hennojin-1.6.1.js.gz",
-   "sha256": "a51fa2156dc1712bf7d2bac7169f637f781961f257c5aa5824fc0241d392ac71",
-   "size": 624759,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hennojin/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "2486465102799235219",
-     "name": "Hennojin",
-     "lang": "en"
-    },
-    {
-     "id": "6754172311859665554",
-     "name": "Hennojin",
-     "lang": "ja"
-    }
-   ],
-   "languages": [
-    "en",
-    "ja"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.1",
-   "encoding": "gzip",
-   "unpacked_sha256": "e949279b95e2cafb60f2c938235073d0b7b68020734199bc1bce80c6cfeaa2f5",
-   "unpacked_size": 1888507
-  },
-  {
    "name": "Hentai20.ink (unoriginal)",
    "pkg": "eu.kanade.tachiyomi.extension.all.hentai20ink",
    "version": "1.6.65",
@@ -17231,13 +17196,13 @@
   {
    "name": "Samato's Den: Videos",
    "pkg": "eu.kanade.tachiyomi.animeextension.es.samatodenvideos",
-   "version": "16.3",
-   "code": 3,
+   "version": "16.4",
+   "code": 4,
    "lang": "es",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.es.samatodenvideos-16.3.js.gz",
-   "sha256": "a6744610e77ba95110933ff2a6969cba03374e564815fd7e06c4b2c5b430397e",
-   "size": 553521,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261222-3/eu.kanade.tachiyomi.animeextension.es.samatodenvideos-16.4.js.gz",
+   "sha256": "b60b2b8da592438e7a1a9f6aae8e19e1d2d0515cc118a28bf3dc7684589e85b9",
+   "size": 570200,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.samatodenvideos.png",
    "runtime": 4,
    "build": "jsc",
@@ -17253,10 +17218,10 @@
     "es"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.3",
+   "upstream_version": "16.4",
    "encoding": "gzip",
-   "unpacked_sha256": "8150c2638ea7834749155d243cadf37f0a2bd7fdb99ebbd09a68a98827fe5e53",
-   "unpacked_size": 1702669
+   "unpacked_sha256": "d2d5ec58d9dca8133b4a25dc01c29928a66697a08d486f13ddd2016702b1b0d6",
+   "unpacked_size": 1742165
   },
   {
    "name": "VeoHentai",
