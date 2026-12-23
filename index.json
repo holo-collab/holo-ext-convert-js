@@ -42904,13 +42904,13 @@
   {
    "name": "HexaWatch",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.hexawatch",
-   "version": "16.11",
-   "code": 11,
+   "version": "16.12",
+   "code": 12,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.en.hexawatch-16.11.js.gz",
-   "sha256": "6c91a3666a562cae854ee587b5e3d8da420571ce7232097b191ed994195c4f7b",
-   "size": 523591,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261223-3/eu.kanade.tachiyomi.animeextension.en.hexawatch-16.12.js.gz",
+   "sha256": "35bac4203cc20b14a9ca220df0479e325b8f5a79546ec2fc41288b13c68cf6ed",
+   "size": 540849,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.hexawatch.png",
    "runtime": 4,
    "build": "jsc",
@@ -42926,10 +42926,10 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.11",
+   "upstream_version": "16.12",
    "encoding": "gzip",
-   "unpacked_sha256": "b7690202c5ebed9d8c28e601c09ca85b711945c6a6b186ef5fdecc4be955bc7c",
-   "unpacked_size": 1610896
+   "unpacked_sha256": "a5cb597f5d4a25203135f1ed3ff167459bf8e5df0c6064ee703148d9f1935f5a",
+   "unpacked_size": 1662519
   },
   {
    "name": "KickAssAnime",
@@ -43080,6 +43080,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "84162b83b026d66165462138f69139a343a9eb9ec5eba1c87ce0eee0d889df67",
    "unpacked_size": 1806325
+  },
+  {
+   "name": "Lunar",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.lunar",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261223-3/eu.kanade.tachiyomi.animeextension.en.lunar-16.1.js.gz",
+   "sha256": "a335802029621bdfca070646e7578e0ae25da161374989a6f771cfcf70d12d22",
+   "size": 591557,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.lunar.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "1400058236067941198",
+     "name": "Lunar",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "90d5ef5a769d20eb31a39300b9756bbccf93b8c937032f9de8f4fd704d641c1d",
+   "unpacked_size": 1806542
   },
   {
    "name": "Mapple",
