@@ -40386,6 +40386,36 @@
    "unpacked_size": 1774753
   },
   {
+   "name": "Castle TV",
+   "pkg": "eu.kanade.tachiyomi.animeextension.all.castletv",
+   "version": "16.1",
+   "code": 1,
+   "lang": "all",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261223-2/eu.kanade.tachiyomi.animeextension.all.castletv-16.1.js.gz",
+   "sha256": "5f0ecfa68593f3c285a18f87c5ba55d3b8bb77cadc69a1c1e812c3e0ec176b07",
+   "size": 510572,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.castletv.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2505380552862183475",
+     "name": "Castle TV",
+     "lang": "all"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "all"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "fe8434a454c10ad19784f0788bcca4179b54e6bba24c28a0162a5b2c3d4039f1",
+   "unpacked_size": 1568664
+  },
+  {
    "name": "ChineseAnime",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.chineseanime",
    "version": "16.43",
@@ -42332,6 +42362,36 @@
    "unpacked_size": 1736146
   },
   {
+   "name": "Animex",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.animex",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261223-2/eu.kanade.tachiyomi.animeextension.en.animex-16.1.js.gz",
+   "sha256": "723ce23dfd3489129ac3a5f3711dd2ece43f95333bd17d380096a349232fb51d",
+   "size": 603281,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animex.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "164516129791591247",
+     "name": "Animex",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "e898cfeb3dd3bea6dfe6fb06e83fe0e39539247266fe9964c1013400257ca826",
+   "unpacked_size": 1839389
+  },
+  {
    "name": "Animostream",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.animostream",
    "version": "16.3",
@@ -43170,6 +43230,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "f8e67766481a6c3199c8814b1dead89f78f2a768634861af0234ea116f4e8259",
    "unpacked_size": 1703917
+  },
+  {
+   "name": "Nepu",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.nepu",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261223-2/eu.kanade.tachiyomi.animeextension.en.nepu-16.1.js.gz",
+   "sha256": "385f0b5bd9ef63fcd9456869315d7801935d8c7a5e56fec240a3f101c0668ffa",
+   "size": 554411,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.nepu.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "2876617969688770665",
+     "name": "Nepu",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "74ffb6a7a6feba7695cb9fae4ec3b96fa7ff72cc239aa19073df16a4ebf095db",
+   "unpacked_size": 1694166
   },
   {
    "name": "Re:ANIME",
