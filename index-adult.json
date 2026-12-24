@@ -17106,13 +17106,13 @@
   {
    "name": "Hentaila",
    "pkg": "eu.kanade.tachiyomi.animeextension.es.hentaila",
-   "version": "16.56",
-   "code": 56,
+   "version": "16.57",
+   "code": 57,
    "lang": "es",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261223/eu.kanade.tachiyomi.animeextension.es.hentaila-16.56.js.gz",
-   "sha256": "cd51e672023d6f901f06984178db15c0fe37a6804c80fc81cb98c59c172e49b4",
-   "size": 785055,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261224/eu.kanade.tachiyomi.animeextension.es.hentaila-16.57.js.gz",
+   "sha256": "fbf8a5852916130a4a55667bfa09e8a4905d7bf4e8a29adf227fd34ff6395a5c",
+   "size": 785610,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaila.png",
    "runtime": 4,
    "build": "jsc",
@@ -17128,10 +17128,10 @@
     "es"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.56",
+   "upstream_version": "16.57",
    "encoding": "gzip",
-   "unpacked_sha256": "ff5ba1b2ef3ce34c3e99358e28db8ad1ab69ec55914aa53fbd4441702144a3c5",
-   "unpacked_size": 2417448
+   "unpacked_sha256": "3124186c53d0ae231f9ea247ba1eb81126660ec91296057df798ff5248269c19",
+   "unpacked_size": 2419887
   },
   {
    "name": "HentaiTk",

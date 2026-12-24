@@ -23,6 +23,12 @@
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "16.8"
  },
+ "eu.kanade.tachiyomi.animeextension.ar.witanime": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "android.os.Build.TYPE",
+  "version": "16.72"
+ },
  "eu.kanade.tachiyomi.animeextension.en.anichi": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
@@ -386,8 +392,8 @@
  "eu.kanade.tachiyomi.extension.ar.procomic": {
   "category": "missing_stand_in",
   "converter": "15232f508402",
-  "detail": "eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ReadingMode; eu.kanade.tachiyomi.source.model.SManga.getBanner; eu.kanade.tachiyomi.source.model.SManga.getContentRating; eu.kanade.tachiyomi.sou",
-  "version": "1.6.14"
+  "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
+  "version": "1.6.15"
  },
  "eu.kanade.tachiyomi.extension.ar.stellarsaber": {
   "category": "missing_stand_in",
@@ -424,6 +430,12 @@
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
   "version": "1.6.67"
+ },
+ "eu.kanade.tachiyomi.extension.en.alphamanga": {
+  "category": "missing_stand_in",
+  "converter": "15232f508402",
+  "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
+  "version": "1.6.5"
  },
  "eu.kanade.tachiyomi.extension.en.apcomics": {
   "category": "missing_stand_in",
@@ -1281,7 +1293,7 @@
   "category": "missing_stand_in",
   "converter": "15232f508402",
   "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
-  "version": "1.6.45"
+  "version": "1.6.46"
  },
  "eu.kanade.tachiyomi.extension.es.ikuhentai": {
   "category": "missing_stand_in",
