@@ -41942,6 +41942,36 @@
    "unpacked_size": 1511087
   },
   {
+   "name": "Anigato",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.anigato",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261224-2/eu.kanade.tachiyomi.animeextension.en.anigato-16.1.js.gz",
+   "sha256": "f46e1c960e8d9a77446da5d734459c336d27a4e6f6cd5bef17639212339fd9bb",
+   "size": 582142,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anigato.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "5664336936615709295",
+     "name": "Anigato",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "f095b52170cc5e74c6fa5e04aa2b4632601a0653e5bfc2301d1b7c0106a5f3a2",
+   "unpacked_size": 1777200
+  },
+  {
    "name": "AniHQ",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.anihq",
    "version": "16.7",
@@ -43290,6 +43320,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "74ffb6a7a6feba7695cb9fae4ec3b96fa7ff72cc239aa19073df16a4ebf095db",
    "unpacked_size": 1694166
+  },
+  {
+   "name": "OneTouch TV",
+   "pkg": "eu.kanade.tachiyomi.animeextension.en.onetouchtv",
+   "version": "16.1",
+   "code": 1,
+   "lang": "en",
+   "nsfw": 0,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261224-2/eu.kanade.tachiyomi.animeextension.en.onetouchtv-16.1.js.gz",
+   "sha256": "d54f815db3ebd6edb78feee8b6932d989adc876da6527759fc9510bb460ac452",
+   "size": 492543,
+   "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.onetouchtv.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "4648047320965787791",
+     "name": "OneTouch TV",
+     "lang": "en"
+    }
+   ],
+   "kind": "anime",
+   "languages": [
+    "en"
+   ],
+   "upstream": "yuzono/anime-extensions",
+   "upstream_version": "16.1",
+   "encoding": "gzip",
+   "unpacked_sha256": "917294ddc41e7f4cec6094dfb8e94a38bfc2ed12a54254b4fb7f72b0de945feb",
+   "unpacked_size": 1513519
   },
   {
    "name": "Re:ANIME",
