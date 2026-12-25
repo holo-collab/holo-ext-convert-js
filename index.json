@@ -16321,35 +16321,6 @@
    "unpacked_size": 2072361
   },
   {
-   "name": "Rizz Comic",
-   "pkg": "eu.kanade.tachiyomi.extension.en.rizzcomic",
-   "version": "1.6.19",
-   "code": 106019,
-   "lang": "en",
-   "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-32/eu.kanade.tachiyomi.extension.en.rizzcomic-1.6.19.js.gz",
-   "sha256": "d689593e02d64b9458c0b77ce40e9da65eb581469a4d0763b78b01966cfeaba9",
-   "size": 696103,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/rizzcomic/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "3062320139670175675",
-     "name": "Rizz Comic",
-     "lang": "en"
-    }
-   ],
-   "languages": [
-    "en"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.19",
-   "encoding": "gzip",
-   "unpacked_sha256": "ef8b465474a3f406a97830dfe1c3c84998bbad5dd224fc1142f53b187b37d7e2",
-   "unpacked_size": 2095999
-  },
-  {
    "name": "RokariComics",
    "pkg": "eu.kanade.tachiyomi.extension.en.rokaricomics",
    "version": "1.6.7",
