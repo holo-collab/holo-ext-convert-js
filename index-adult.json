@@ -5961,35 +5961,6 @@
    "unpacked_size": 2044032
   },
   {
-   "name": "8Muses",
-   "pkg": "eu.kanade.tachiyomi.extension.en.eightmuses",
-   "version": "1.6.2",
-   "code": 106002,
-   "lang": "en",
-   "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-32/eu.kanade.tachiyomi.extension.en.eightmuses-1.6.2.js.gz",
-   "sha256": "711020e1f13e65cc467e96223cc19f2d8406e23c260fa6230d5c586c82b09a57",
-   "size": 595581,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/eightmuses/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "1802675169972965535",
-     "name": "8Muses",
-     "lang": "en"
-    }
-   ],
-   "languages": [
-    "en"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.2",
-   "encoding": "gzip",
-   "unpacked_sha256": "b50b93b75ba7c08f4dfa0cf14ae7ecfc7a4c780a58a615ebe6d2c2342f4f6029",
-   "unpacked_size": 1810480
-  },
-  {
    "name": "8Muses (unoriginal)",
    "pkg": "eu.kanade.tachiyomi.extension.en.eightmusesxxx",
    "version": "1.6.1",
