@@ -42189,9 +42189,9 @@
    "code": 61,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261220/eu.kanade.tachiyomi.animeextension.en.animepahe-16.61.js.gz",
-   "sha256": "0660df365340d9e49878e63144314a2ff37e04bc2d4d68bef21b03927a0ca78a",
-   "size": 586017,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261226/eu.kanade.tachiyomi.animeextension.en.animepahe-16.61.js.gz",
+   "sha256": "7a961566aca71f4e7a30fa74d8ee1652b7a1b836c84dda59f4fc421679397f67",
+   "size": 594038,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animepahe.png",
    "runtime": 4,
    "build": "jsc",
@@ -42208,9 +42208,10 @@
    ],
    "upstream": "yuzono/anime-extensions",
    "upstream_version": "16.61",
+   "converter": "397265aa5481",
    "encoding": "gzip",
-   "unpacked_sha256": "768d11c4ab34d884e9691b4e3d448c4822dc3ad7b4688dfdd8ceb8701c76daaf",
-   "unpacked_size": 1792245
+   "unpacked_sha256": "8c30b1f2e9e9888209b721c48a1ececbf880f08ea769088d7d706acf2fb789b7",
+   "unpacked_size": 1814892
   },
   {
    "name": "AnimeParadise",
@@ -42939,9 +42940,9 @@
    "code": 67,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261222/eu.kanade.tachiyomi.animeextension.en.kickassanime-16.67.js.gz",
-   "sha256": "d5a7ffff009f7f50be475215addc3e04b4e3b8faf38ef78988b0c3b079dc49ae",
-   "size": 574716,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261226/eu.kanade.tachiyomi.animeextension.en.kickassanime-16.67.js.gz",
+   "sha256": "e612d967847b5dfce15eed968140652fc3019c523237eda1151c3526dcc072cf",
+   "size": 582076,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.kickassanime.png",
    "runtime": 4,
    "build": "jsc",
@@ -42958,9 +42959,10 @@
    ],
    "upstream": "yuzono/anime-extensions",
    "upstream_version": "16.67",
+   "converter": "397265aa5481",
    "encoding": "gzip",
-   "unpacked_sha256": "8c2bba166c7cb422ada67c8ee81c14d62401cbfe1c5f6c0bf6251b00882f8690",
-   "unpacked_size": 1755279
+   "unpacked_sha256": "3eceec9ab8237191663d366783628cdd12653907a9e77490025331203ba3be22",
+   "unpacked_size": 1777075
   },
   {
    "name": "KimoiTV",
