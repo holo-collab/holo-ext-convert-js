@@ -84,7 +84,8 @@ def compute_diff(published, failed, up_map, excluded, converter_hash, full_rebui
             continue
         cur = published.get(pkg)
         up_ver_match = (cur is not None and cur.get("upstream_version") == ext.version)
-        if not full_rebuild and up_ver_match:
+        conv_match = (cur is not None and cur.get("converter") == converter_hash)
+        if not pkgs_filter and up_ver_match and conv_match:
             continue
         f_rec = failed.get(pkg)
         if (not full_rebuild and not retry_failed and f_rec
@@ -268,6 +269,7 @@ def cmd_run(args):
             "size": os.path.getsize(dst),
             "upstream": pub.UPSTREAM.get(e["_repo"], e["_repo"]),
             "upstream_version": e["version"],
+            "converter": conv_id,
             "encoding": "gzip",
             "unpacked_sha256": e["sha256"],
             "unpacked_size": e["size"],
@@ -284,8 +286,9 @@ def cmd_run(args):
         for e in ch:
             e["module"] = f"{gh_base}/{tags[ci]}/{e['module']}"
 
-    # Merge into full index.json + index-adult.json (or start fresh on full_rebuild).
-    merged = {} if args.full_rebuild else dict(published)
+    # Always merge into published index so deadline-bounded or filtered runs never drop
+    # unconverted extensions; excluded/deleted upstreams are pruned via `removed` below.
+    merged = dict(published)
     for pkg in removed:
         merged.pop(pkg, None)
     for e in staged_entries:
