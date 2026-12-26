@@ -314,3 +314,94 @@ internal class ProbeChain(
     override fun withConnectionPool(connectionPool: ConnectionPool) = this
     override val eventListener: EventListener get() = EventListener.NONE
 }
+
+internal class DryRunResult(val request: Request, val needsIntercept: Boolean)
+
+private val SENTINEL_PNG = byteArrayOf(
+    0x89.toByte(), 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
+    0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
+    0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01,
+    0x08, 0x06, 0x00, 0x00, 0x00, 0x1F, 0x15, 0xC4.toByte(),
+    0x89.toByte(), 0x00, 0x00, 0x00, 0x0A, 0x49, 0x44, 0x41,
+    0x54, 0x78, 0x9C.toByte(), 0x63, 0x00, 0x01, 0x00, 0x00,
+    0x05, 0x00, 0x01, 0x0D, 0x0A, 0x2D, 0xB4.toByte(), 0x00,
+    0x00, 0x00, 0x00, 0x49, 0x45, 0x4E, 0x44, 0xAE.toByte(),
+    0x42, 0x60, 0x82.toByte(),
+)
+
+private class SentinelResponseBody(private val mime: MediaType?) : ResponseBody() {
+    var touched = false
+    override fun contentType(): MediaType? = mime
+    override fun contentLength(): Long = SENTINEL_PNG.size.toLong()
+    override fun source(): okio.BufferedSource {
+        touched = true
+        return okio.Buffer().write(SENTINEL_PNG)
+    }
+}
+
+/**
+ * Runs custom interceptors with zero network I/O against a synthetic image response.
+ * If no interceptor touches/replaces the response body, performs extra HTTP/img calls, or fails,
+ * returns the interceptor-enriched Request with `needsIntercept = false` so the host can download
+ * pages and covers in parallel over native HTTP/2.
+ */
+internal fun dryRunImageInterceptors(
+    client: OkHttpClient,
+    originalRequest: Request,
+    customApp: List<Interceptor>,
+    customNet: List<Interceptor>,
+): DryRunResult {
+    if (customApp.isEmpty() && customNet.isEmpty()) {
+        return DryRunResult(originalRequest, false)
+    }
+    if (originalRequest.url.fragment != null) {
+        return DryRunResult(originalRequest, true)
+    }
+    val lowPath = originalRequest.url.encodedPath.lowercase()
+    val mimeStr = when {
+        lowPath.endsWith(".jpg") || lowPath.endsWith(".jpeg") -> "image/jpeg"
+        lowPath.endsWith(".webp") -> "image/webp"
+        lowPath.endsWith(".avif") -> "image/avif"
+        else -> "image/png"
+    }
+    val sentinel = SentinelResponseBody(mimeStr.toMediaTypeOrNull())
+    var captured: Request = originalRequest
+    var reachedTerminal = false
+    val terminal = object : Interceptor {
+        override fun intercept(chain: Interceptor.Chain): Response {
+            reachedTerminal = true
+            captured = chain.request()
+            return Response.Builder()
+                .request(captured)
+                .protocol(Protocol.HTTP_1_1)
+                .code(200)
+                .message("OK")
+                .header("Content-Type", mimeStr)
+                .header("Content-Length", SENTINEL_PNG.size.toString())
+                .body(sentinel)
+                .build()
+        }
+    }
+    val prev = Host.dryRunIntercept
+    Host.dryRunIntercept = true
+    return try {
+        val chain = ProbeChain(
+            ProbeCall(client, originalRequest),
+            client,
+            customApp + customNet + terminal,
+            0,
+            originalRequest,
+        )
+        val resp = chain.proceed(originalRequest)
+        val passThrough = reachedTerminal
+            && !sentinel.touched
+            && resp.body === sentinel
+            && resp.code == 200
+            && captured.url == originalRequest.url
+        if (passThrough) DryRunResult(captured, false) else DryRunResult(originalRequest, true)
+    } catch (_: Throwable) {
+        DryRunResult(originalRequest, true)
+    } finally {
+        Host.dryRunIntercept = prev
+    }
+}

@@ -26,6 +26,9 @@ object Host {
     /** Time spent inside host HTTP calls, so the caller can split network from interpreter time. */
     @JvmStatic var httpMillis: Long = 0
     @JvmStatic var httpCalls: Int = 0
+    /** True during zero-network image interceptor dry-run probing. */
+    @JvmStatic var dryRunIntercept: Boolean = false
+    class DryRunNeedsNetwork : RuntimeException("dry-run requires network")
 
     private fun take(len: Int): ByteArray {
         val out = ByteArray(len)
@@ -37,6 +40,7 @@ object Host {
 
     @JvmStatic
     fun http(method: String, url: String, headers: List<Pair<String, String>>, body: ByteArray?): RawResponse? {
+        if (dryRunIntercept) throw DryRunNeedsNetwork()
         val sb = StringBuilder()
         sb.append(method).append('\n').append(url).append('\n').append(headers.size).append('\n')
         for ((k, v) in headers) sb.append(k).append('\n').append(v).append('\n')
@@ -110,7 +114,10 @@ object Host {
     fun nowMillis(): Long = jvm?.nowMillis() ?: HostNative.nowMs()
 
     @JvmStatic
-    fun sleep(ms: Long) { if (jvm != null) jvm.sleep(ms) else HostNative.sleepMs(ms.toInt()) }
+    fun sleep(ms: Long) {
+        if (dryRunIntercept) return
+        if (jvm != null) jvm.sleep(ms) else HostNative.sleepMs(ms.toInt())
+    }
 
     @JvmStatic
     fun nextCommand(): String? {
@@ -120,6 +127,7 @@ object Host {
 
     @JvmStatic
     fun img(req: ByteArray): ByteArray {
+        if (dryRunIntercept) throw DryRunNeedsNetwork()
         val resp = if (jvm != null) {
             jvm.img(req) ?: throw IllegalStateException("image host call failed")
         } else {

@@ -267,15 +267,21 @@ object Runner {
         i is eu.kanade.tachiyomi.network.interceptor.UncaughtExceptionInterceptor -> true
         i is eu.kanade.tachiyomi.network.interceptor.UserAgentInterceptor -> true
         i is eu.kanade.tachiyomi.network.interceptor.CloudflareInterceptor -> true
+        i is okhttp3.CompressionInterceptor -> true
         else -> {
             val n = i::class.java.name
-            n.endsWith("RateLimitInterceptor") || n.endsWith(".BrotliInterceptor")
+            n.endsWith("RateLimitInterceptor") || n.endsWith(".BrotliInterceptor") || n.endsWith(".HttpLoggingInterceptor")
         }
     }
 
-    private fun hasCustomInterceptors(src: eu.kanade.tachiyomi.source.online.HttpSource): Boolean =
-        src.client.interceptors().any { !isDefaultInterceptor(it) } ||
-            src.client.networkInterceptors().any { !isDefaultInterceptor(it) }
+    private fun customInterceptors(src: eu.kanade.tachiyomi.source.online.HttpSource): Pair<List<okhttp3.Interceptor>, List<okhttp3.Interceptor>> =
+        src.client.interceptors().filter { !isDefaultInterceptor(it) } to
+            src.client.networkInterceptors().filter { !isDefaultInterceptor(it) }
+
+    private fun hasCustomInterceptors(src: eu.kanade.tachiyomi.source.online.HttpSource): Boolean {
+        val (a, n) = customInterceptors(src)
+        return a.isNotEmpty() || n.isNotEmpty()
+    }
 
     private val resolvedImageUrls = HashMap<String, String>()
 
@@ -347,18 +353,21 @@ object Runner {
                 // "image <lang> <index>\t<page url>\t<image url>" or "cover <lang> <url>": the request the
                 // app should send for the picture, with the source's headers and its cookies for that address.
                 val src = source(parts[1]) as? eu.kanade.tachiyomi.source.online.HttpSource ?: error("not a web source")
-                val req = if (parts[0] == "image") {
+                val baseReq = if (parts[0] == "image") {
                     src.holoImageRequest(resolvePage(src, parts[2], false))
                 } else {
                     okhttp3.Request.Builder().url(parts[2]).headers(src.headers).build()
                 }
+                val (customApp, customNet) = customInterceptors(src)
+                val probe = okhttp3.dryRunImageInterceptors(src.client, baseReq, customApp, customNet)
+                val req = probe.request
                 out.append("url\t").append(esc(req.url.toString())).append('\n')
                 for (i in 0 until req.headers.size) out.append("header\t").append(esc(req.headers.name(i))).append('\t').append(esc(req.headers.value(i))).append('\n')
                 if (req.header("Cookie") == null) {
                     val cookies = src.client.cookieJar().loadForRequest(req.url)
                     if (cookies.isNotEmpty()) out.append("header\tCookie\t").append(esc(cookies.joinToString("; ") { "${it.name}=${it.value}" })).append('\n')
                 }
-                if ((parts[0] == "image" || parts[0] == "cover") && hasCustomInterceptors(src)) {
+                if (probe.needsIntercept) {
                     out.append("intercept\ttrue\n")
                 }
             }
