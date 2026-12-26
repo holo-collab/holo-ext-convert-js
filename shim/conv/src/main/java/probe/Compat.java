@@ -213,4 +213,148 @@ public final class Compat {
         StackTraceElement[] st = t.getStackTrace();
         return (st != null && st.length > 0) ? st : SYNTHETIC_STACK_TRACE;
     }
+
+    // ---- Native HTML5 DOM, Jsoup, String case, and zero-copy ResponseBody accelerators
+
+    public static org.jsoup.nodes.Document jsoupParse(String html) {
+        return org.jsoup.nodes.NativeJsoup.parse(html);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParse(String html, String baseUri) {
+        return org.jsoup.nodes.NativeJsoup.parse(html, baseUri);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParse(String html, org.jsoup.parser.Parser parser) {
+        return org.jsoup.nodes.NativeJsoup.parse(html, parser);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParse(String html, String baseUri, org.jsoup.parser.Parser parser) {
+        return org.jsoup.nodes.NativeJsoup.parse(html, baseUri, parser);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParse(java.io.InputStream in, String charsetName, String baseUri) throws java.io.IOException {
+        return org.jsoup.nodes.NativeJsoup.parse(in, charsetName, baseUri);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParse(java.io.InputStream in, String charsetName, String baseUri, org.jsoup.parser.Parser parser) throws java.io.IOException {
+        return org.jsoup.nodes.NativeJsoup.parse(in, charsetName, baseUri, parser);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParseBodyFragment(String bodyHtml) {
+        return org.jsoup.nodes.NativeJsoup.parseBodyFragment(bodyHtml);
+    }
+
+    public static org.jsoup.nodes.Document jsoupParseBodyFragment(String bodyHtml, String baseUri) {
+        return org.jsoup.nodes.NativeJsoup.parseBodyFragment(bodyHtml, baseUri);
+    }
+
+    public static String jsoupUnescapeEntities(String str, boolean inAttribute) {
+        return org.jsoup.nodes.NativeJsoup.unescapeEntities(str, inAttribute);
+    }
+
+    public static org.jsoup.nodes.Element elementParent(org.jsoup.nodes.Element el) {
+        if (el == null) return null;
+        if (el instanceof org.jsoup.nodes.NativeElement) return ((org.jsoup.nodes.NativeElement) el).nativeParent();
+        if (el instanceof org.jsoup.nodes.NativeDocument) return null;
+        return el.parent();
+    }
+
+    public static org.jsoup.nodes.Node nodeParent(org.jsoup.nodes.Node n) {
+        if (n == null) return null;
+        if (n instanceof org.jsoup.nodes.NativeElement) return ((org.jsoup.nodes.NativeElement) n).nativeParent();
+        if (n instanceof org.jsoup.nodes.NativeDocument) return null;
+        return n.parent();
+    }
+
+    public static org.jsoup.nodes.Node nodeParentNode(org.jsoup.nodes.Node n) {
+        if (n == null) return null;
+        if (n instanceof org.jsoup.nodes.NativeElement) return ((org.jsoup.nodes.NativeElement) n).nativeParent();
+        if (n instanceof org.jsoup.nodes.NativeDocument) return null;
+        return n.parentNode();
+    }
+
+    public static org.jsoup.nodes.Element nodeParentElement(org.jsoup.nodes.Node n) {
+        if (n == null) return null;
+        if (n instanceof org.jsoup.nodes.NativeElement) return ((org.jsoup.nodes.NativeElement) n).nativeParent();
+        if (n instanceof org.jsoup.nodes.NativeDocument) return null;
+        return n.parentElement();
+    }
+
+    /** Fast zero-regex replacement for Jsoup StringUtil.stripControlChars (used on fallback/materialized docs). */
+    public static String stripControlChars(String input) {
+        if (input == null || input.isEmpty()) return input;
+        int n = input.length();
+        int first = -1;
+        for (int i = 0; i < n; i++) {
+            if (input.charAt(i) <= 0x1f) { first = i; break; }
+        }
+        if (first < 0) return input;
+        StringBuilder sb = new StringBuilder(n);
+        sb.append(input, 0, first);
+        for (int i = first + 1; i < n; i++) {
+            char c = input.charAt(i);
+            if (c > 0x1f) sb.append(c);
+        }
+        return sb.toString();
+    }
+
+    private static final java.util.Map<String, org.jsoup.select.Evaluator> SELECTOR_CACHE =
+            new java.util.LinkedHashMap<String, org.jsoup.select.Evaluator>(128, 0.75f, true) {
+                @Override
+                protected boolean removeEldestEntry(java.util.Map.Entry<String, org.jsoup.select.Evaluator> e) {
+                    return size() > 128;
+                }
+            };
+
+    public static org.jsoup.select.Evaluator queryParserParse(String query) {
+        if (query == null) return org.jsoup.select.QueryParser.parse(null);
+        org.jsoup.select.Evaluator cached = SELECTOR_CACHE.get(query);
+        if (cached != null) return cached;
+        org.jsoup.select.Evaluator ev = org.jsoup.select.QueryParser.parse(query);
+        SELECTOR_CACHE.put(query, ev);
+        return ev;
+    }
+
+    private static boolean isDefaultCaseLocale(Locale locale) {
+        if (locale == null) return true;
+        String lang = locale.getLanguage();
+        return lang == null || lang.isEmpty() || lang.equals("en");
+    }
+
+    public static String stringToLowerCase(String s, Locale locale) {
+        if (s == null) throw new NullPointerException();
+        if (!HostNative.IS_JVM && isDefaultCaseLocale(locale)) {
+            return HostNative.jsLowerCase(s);
+        }
+        return locale == null ? s.toLowerCase(Locale.ROOT) : s.toLowerCase(locale);
+    }
+
+    public static String stringToUpperCase(String s, Locale locale) {
+        if (s == null) throw new NullPointerException();
+        if (!HostNative.IS_JVM && isDefaultCaseLocale(locale)) {
+            return HostNative.jsUpperCase(s);
+        }
+        return locale == null ? s.toUpperCase(Locale.ROOT) : s.toUpperCase(locale);
+    }
+
+    public static String responseBodyString(okhttp3.ResponseBody body) throws java.io.IOException {
+        if (body instanceof okhttp3.FastByteResponseBody) {
+            return ((okhttp3.FastByteResponseBody) body).fastString();
+        }
+        return body.string();
+    }
+
+    public static byte[] responseBodyBytes(okhttp3.ResponseBody body) throws java.io.IOException {
+        if (body instanceof okhttp3.FastByteResponseBody) {
+            return ((okhttp3.FastByteResponseBody) body).fastBytes();
+        }
+        return body.bytes();
+    }
+
+    public static java.io.InputStream responseBodyByteStream(okhttp3.ResponseBody body) {
+        if (body instanceof okhttp3.FastByteResponseBody) {
+            return ((okhttp3.FastByteResponseBody) body).fastByteStream();
+        }
+        return body.byteStream();
+    }
 }

@@ -247,7 +247,7 @@ internal class HostInterceptor(private val client: OkHttpClient) : Interceptor {
             .code(raw.status)
             .message(raw.reason)
             .headers(headers)
-            .body(raw.body.toResponseBody(mediaType))
+            .body(FastByteResponseBody(raw.rawBuf, raw.bodyOffset, raw.bodyLen, mediaType))
             .sentRequestAtMillis(raw.sentAt)
             .receivedResponseAtMillis(raw.receivedAt)
             .build()
@@ -258,6 +258,39 @@ internal class HostInterceptor(private val client: OkHttpClient) : Interceptor {
         for (i in 0 until size) out += name(i) to value(i)
         if (contentType != null && this["Content-Type"] == null) out += "Content-Type" to contentType
         return out
+    }
+}
+
+/** Zero-copy ResponseBody backed directly by the raw buffer slice returned from `Host.http`. */
+class FastByteResponseBody(
+    @JvmField val rawBuf: ByteArray,
+    @JvmField val rawOff: Int,
+    @JvmField val rawLen: Int,
+    private val mediaType: MediaType?,
+) : ResponseBody() {
+    override fun contentType(): MediaType? = mediaType
+    override fun contentLength(): Long = rawLen.toLong()
+    override fun source(): okio.BufferedSource = okio.Buffer().write(rawBuf, rawOff, rawLen)
+    override fun close() {}
+
+    fun fastByteStream(): java.io.InputStream = probe.FastByteInputStream(rawBuf, rawOff, rawLen)
+
+    fun fastBytes(): ByteArray =
+        if (rawOff == 0 && rawLen == rawBuf.size) rawBuf else rawBuf.copyOfRange(rawOff, rawOff + rawLen)
+
+    fun fastString(): String {
+        val cs = mediaType?.charset(Charsets.UTF_8) ?: Charsets.UTF_8
+        if (cs == Charsets.UTF_8) {
+            var off = rawOff
+            var len = rawLen
+            // Strip UTF-8 BOM to match OkHttp's ResponseBody.string() behavior.
+            if (len >= 3 && rawBuf[off] == 0xEF.toByte() && rawBuf[off + 1] == 0xBB.toByte() && rawBuf[off + 2] == 0xBF.toByte()) {
+                off += 3
+                len -= 3
+            }
+            return Host.utf8(rawBuf, off, len)
+        }
+        return String(rawBuf, rawOff, rawLen, cs)
     }
 }
 

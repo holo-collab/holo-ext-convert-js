@@ -17,8 +17,8 @@ use std::time::{Duration, Instant};
 struct StderrLog;
 
 impl log::Log for StderrLog {
-    fn enabled(&self, _: &log::Metadata) -> bool {
-        true
+    fn enabled(&self, m: &log::Metadata) -> bool {
+        !(m.level() > log::Level::Info && (m.target().starts_with("html5ever") || m.target().starts_with("markup5ever")))
     }
     fn log(&self, r: &log::Record) {
         if self.enabled(r.metadata()) {

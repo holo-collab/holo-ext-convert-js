@@ -266,4 +266,71 @@ fun gapChecks2(c: Checks) {
             expect("refusal", "key pair generation (EC secp384r1) is not available in a module", e.message ?: "null")
         }
     }
+    // Native Rust HTML5 DOM + Jsoup CSS selector parity + native JS RegExp parity (tested on both JVM and QuickJS)
+    c.check("Native Jsoup HTML5 parsing, CSS selectors, traversal, absUrl, and mutations") {
+        val html = """<!doctype html>
+            <html><head><title>  Test   Title </title></head>
+            <body>
+              <div id="list" data-count="3">
+                <div class="row active" data-num="10"><a href="/ch/10"><span>Ch. 10</span></a><time datetime="2025-01-02">Jan 2</time></div>
+                <div class="row" data-num="9"><a href="/ch/9"><span>Ch. 9</span></a><time datetime="2025-01-01">Jan 1</time></div>
+                <div class="row extra" data-num="8"><a href="/ch/8"><span>Bonus Story</span></a></div>
+              </div>
+              <noscript><img data-src="/covers/1.webp"></noscript>
+              <script>var secret = "a < b & c";</script>
+              <p>Hello&nbsp;world   again</p>
+            </body></html>"""
+        val doc = org.jsoup.Jsoup.parse(html, "https://site.invalid/series/1/")
+        expect("title", "Test Title", doc.title())
+        expect("location", "https://site.invalid/series/1/", doc.location())
+        val rows = doc.select("#list > div.row")
+        expect("rows", "3", rows.size.toString())
+        expect("first abs:href", "https://site.invalid/ch/10", rows.first()!!.selectFirst("> a")!!.attr("abs:href"))
+        expect("parent id", "list", rows[1].parent()!!.id())
+        expect("next sib num", "8", rows[1].nextElementSibling()!!.attr("data-num"))
+        expect("prev sib num", "10", rows[1].previousElementSibling()!!.attr("data-num"))
+        expect("contains", "1", doc.select("div.row:contains(bonus)").size.toString())
+        expect("has", "2", doc.select("div.row:has(> time[datetime])").size.toString())
+        expect("not", "2", doc.select("div.row:not(.extra)").size.toString())
+        expect("attr regex", "1", doc.select("div[data-num~=^\\d{2}$]").size.toString())
+        expect("attr prefix", "4", doc.select("div[^data-]").size.toString())
+        expect("eq", "9", doc.selectFirst("div.row:eq(1)")!!.attr("data-num"))
+        expect("nth odd", "2", doc.select("div.row:nth-child(odd)").size.toString())
+        expect("noscript img", "https://site.invalid/covers/1.webp", doc.selectFirst("noscript > img")!!.absUrl("data-src"))
+        expect("script data", """var secret = "a < b & c";""", doc.selectFirst("script")!!.data())
+        expect("script text empty", "", doc.selectFirst("script")!!.text())
+        expect("nbsp text", "Hello world again", doc.selectFirst("p")!!.text())
+        // InputStream parse + parseBodyFragment + unescapeEntities
+        val fromStream = org.jsoup.Jsoup.parse(java.io.ByteArrayInputStream(html.toByteArray(Charsets.UTF_8)), null, "https://site.invalid/s/")
+        expect("stream rows", "3", fromStream.select("div.row").size.toString())
+        val frag = org.jsoup.Jsoup.parseBodyFragment("""<a href="/f">Frag</a>""", "https://site.invalid/x/")
+        expect("frag url", "https://site.invalid/f", frag.body().selectFirst("a")!!.absUrl("href"))
+        expect("unescape", "A & B <3", org.jsoup.parser.Parser.unescapeEntities("A &amp; B &lt;3", false))
+        // Mutations: remove + attr set
+        doc.select("div.extra").remove()
+        expect("after remove", "2", doc.select("div.row").size.toString())
+        rows[0].attr("data-num", "99")
+        expect("after attr set", "99", doc.selectFirst("div.row")!!.attr("data-num"))
+    }
+    c.check("Native JS RegExp matches, groups, inline flags, replaceAll, and split parity") {
+        val p = java.util.regex.Pattern.compile("(?i)chapter\\s+(\\d+(?:\\.\\d+)?)")
+        val m = p.matcher("Read CHAPTER  12.5 now and chapter 13")
+        if (!m.find()) throw AssertionError("find 1")
+        expect("g0", "CHAPTER  12.5", m.group(0))
+        expect("g1", "12.5", m.group(1))
+        expect("start0", "5", m.start().toString())
+        expect("end0", "18", m.end().toString())
+        expect("start1", "14", m.start(1).toString())
+        expect("end1", "18", m.end(1).toString())
+        if (!m.find()) throw AssertionError("find 2")
+        expect("g1_2", "13", m.group(1))
+        if (m.find()) throw AssertionError("unexpected find 3")
+        expect("matches", "true", java.util.regex.Pattern.compile("\\d+").matcher("12345").matches().toString())
+        expect("matches false", "false", java.util.regex.Pattern.compile("\\d+").matcher("123a").matches().toString())
+        expect("lookingAt", "true", java.util.regex.Pattern.compile("\\d+").matcher("123a").lookingAt().toString())
+        expect("replaceAll refs", "[a=1] [b=2]", java.util.regex.Pattern.compile("(\\w+):(\\d+)").matcher("a:1 b:2").replaceAll("[$1=$2]"))
+        expect("replaceAll dollar", "\$x", java.util.regex.Pattern.compile("y").matcher("y").replaceAll("\\\$x"))
+        expect("replaceFirst", "X-2-3", java.util.regex.Pattern.compile("\\d").matcher("1-2-3").replaceFirst("X"))
+        expect("split", "a|b|c", java.util.regex.Pattern.compile("[,;\\s]+").split("a, b;c  ").joinToString("|"))
+    }
 }

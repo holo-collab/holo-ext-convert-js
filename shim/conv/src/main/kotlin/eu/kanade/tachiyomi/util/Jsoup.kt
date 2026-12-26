@@ -3,13 +3,26 @@
 
 package eu.kanade.tachiyomi.util
 
+import okhttp3.FastByteResponseBody
 import okhttp3.Response
-import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
+import org.jsoup.nodes.NativeJsoup
 
 /** The page as a document; [html] replaces the body when the caller already has the text. */
-fun Response.asJsoup(html: String? = null): Document = Jsoup.parse(html ?: body.string(), request.url.toString())
+fun Response.asJsoup(html: String? = null): Document {
+    val url = request.url.toString()
+    if (html != null) return NativeJsoup.parse(html, url)
+    val b = body
+    if (b is FastByteResponseBody) {
+        val cs = b.contentType()?.charset(Charsets.UTF_8) ?: Charsets.UTF_8
+        if (cs == Charsets.UTF_8) {
+            return NativeJsoup.parseBytes(b.rawBuf, b.rawOff, b.rawLen, url)
+        }
+        return NativeJsoup.parse(b.fastString(), url)
+    }
+    return NativeJsoup.parse(b.string(), url)
+}
 
 fun Element.selectText(css: String, defaultValue: String? = null): String? = selectFirst(css)?.text() ?: defaultValue
 

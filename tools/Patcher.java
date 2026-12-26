@@ -77,6 +77,30 @@ public class Patcher {
         // TeaVM JS leaves Throwable.getStackTrace() empty in release builds; kotlinx.coroutines' StackTraceRecoveryKt
         // dereferences stackTrace[0].fileName in <clinit> and crashes coroutine exception propagation when empty.
         r("java/lang/Throwable", "getStackTrace", "()[Ljava/lang/StackTraceElement;", "getStackTrace", "(Ljava/lang/Throwable;)[Ljava/lang/StackTraceElement;");
+        // Native Rust HTML5 DOM + Jsoup accelerators
+        r("org/jsoup/Jsoup", "parse", "(Ljava/lang/String;)Lorg/jsoup/nodes/Document;", "jsoupParse", "(Ljava/lang/String;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parse", "(Ljava/lang/String;Ljava/lang/String;)Lorg/jsoup/nodes/Document;", "jsoupParse", "(Ljava/lang/String;Ljava/lang/String;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parse", "(Ljava/lang/String;Lorg/jsoup/parser/Parser;)Lorg/jsoup/nodes/Document;", "jsoupParse", "(Ljava/lang/String;Lorg/jsoup/parser/Parser;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parse", "(Ljava/lang/String;Ljava/lang/String;Lorg/jsoup/parser/Parser;)Lorg/jsoup/nodes/Document;", "jsoupParse", "(Ljava/lang/String;Ljava/lang/String;Lorg/jsoup/parser/Parser;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parse", "(Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;)Lorg/jsoup/nodes/Document;", "jsoupParse", "(Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parse", "(Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;Lorg/jsoup/parser/Parser;)Lorg/jsoup/nodes/Document;", "jsoupParse", "(Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;Lorg/jsoup/parser/Parser;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parseBodyFragment", "(Ljava/lang/String;)Lorg/jsoup/nodes/Document;", "jsoupParseBodyFragment", "(Ljava/lang/String;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/Jsoup", "parseBodyFragment", "(Ljava/lang/String;Ljava/lang/String;)Lorg/jsoup/nodes/Document;", "jsoupParseBodyFragment", "(Ljava/lang/String;Ljava/lang/String;)Lorg/jsoup/nodes/Document;");
+        r("org/jsoup/parser/Parser", "unescapeEntities", "(Ljava/lang/String;Z)Ljava/lang/String;", "jsoupUnescapeEntities", "(Ljava/lang/String;Z)Ljava/lang/String;");
+        r("org/jsoup/internal/StringUtil", "stripControlChars", "(Ljava/lang/String;)Ljava/lang/String;", "stripControlChars", "(Ljava/lang/String;)Ljava/lang/String;");
+        r("org/jsoup/select/QueryParser", "parse", "(Ljava/lang/String;)Lorg/jsoup/select/Evaluator;", "queryParserParse", "(Ljava/lang/String;)Lorg/jsoup/select/Evaluator;");
+        // Fast locale-independent case conversion (avoids JS toLocaleLowerCase/toLanguageTag overhead)
+        r("java/lang/String", "toLowerCase", "(Ljava/util/Locale;)Ljava/lang/String;", "stringToLowerCase", "(Ljava/lang/String;Ljava/util/Locale;)Ljava/lang/String;");
+        r("java/lang/String", "toUpperCase", "(Ljava/util/Locale;)Ljava/lang/String;", "stringToUpperCase", "(Ljava/lang/String;Ljava/util/Locale;)Ljava/lang/String;");
+        // Virtual/final instance redirects (skipped for INVOKESPECIAL super calls below)
+        r("org/jsoup/nodes/Element", "parent", "()Lorg/jsoup/nodes/Element;", "elementParent", "(Lorg/jsoup/nodes/Element;)Lorg/jsoup/nodes/Element;");
+        r("org/jsoup/nodes/Document", "parent", "()Lorg/jsoup/nodes/Element;", "elementParent", "(Lorg/jsoup/nodes/Element;)Lorg/jsoup/nodes/Element;");
+        r("org/jsoup/nodes/Node", "parent", "()Lorg/jsoup/nodes/Node;", "nodeParent", "(Lorg/jsoup/nodes/Node;)Lorg/jsoup/nodes/Node;");
+        r("org/jsoup/nodes/Node", "parentNode", "()Lorg/jsoup/nodes/Node;", "nodeParentNode", "(Lorg/jsoup/nodes/Node;)Lorg/jsoup/nodes/Node;");
+        r("org/jsoup/nodes/Node", "parentElement", "()Lorg/jsoup/nodes/Element;", "nodeParentElement", "(Lorg/jsoup/nodes/Node;)Lorg/jsoup/nodes/Element;");
+        r("okhttp3/ResponseBody", "string", "()Ljava/lang/String;", "responseBodyString", "(Lokhttp3/ResponseBody;)Ljava/lang/String;");
+        r("okhttp3/ResponseBody", "bytes", "()[B", "responseBodyBytes", "(Lokhttp3/ResponseBody;)[B");
+        r("okhttp3/ResponseBody", "byteStream", "()Ljava/io/InputStream;", "responseBodyByteStream", "(Lokhttp3/ResponseBody;)Ljava/io/InputStream;");
     }
 
     /**
@@ -190,7 +214,7 @@ public class Patcher {
                             changed[0] = true;
                             return;
                         }
-                        String[] to = REDIRECT.get(owner + "." + mname + mdesc);
+                        String[] to = (op == Opcodes.INVOKESPECIAL) ? null : REDIRECT.get(owner + "." + mname + mdesc);
                         if (to == null && op == Opcodes.INVOKEVIRTUAL && mname.equals("setContextClassLoader")) {
                             // Thread subclasses (kotlinx's scheduler Worker) call it on themselves.
                             to = REDIRECT.get("java/lang/Thread." + mname + mdesc);

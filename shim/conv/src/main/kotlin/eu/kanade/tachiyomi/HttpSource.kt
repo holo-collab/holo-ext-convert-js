@@ -50,14 +50,26 @@ abstract class HttpSource : CatalogueSource {
     fun SChapter.setUrlWithoutDomain(url: String) { this.url = getUrlWithoutDomain(url) }
     fun SManga.setUrlWithoutDomain(url: String) { this.url = getUrlWithoutDomain(url) }
 
-    private fun getUrlWithoutDomain(orig: String): String = try {
-        val uri = java.net.URI(orig.replace(" ", "%20"))
-        var out = uri.path
-        if (uri.query != null) out += "?" + uri.query
-        if (uri.fragment != null) out += "#" + uri.fragment
-        out
-    } catch (_: java.net.URISyntaxException) {
-        orig
+    private fun getUrlWithoutDomain(orig: String): String {
+        val scheme = orig.indexOf("://")
+        if (scheme > 0 && orig.indexOf(' ') < 0) {
+            val slash = orig.indexOf('/', scheme + 3)
+            if (slash >= 0) return orig.substring(slash)
+            val q = orig.indexOf('?', scheme + 3)
+            if (q >= 0) return orig.substring(q)
+            val f = orig.indexOf('#', scheme + 3)
+            if (f >= 0) return orig.substring(f)
+            return ""
+        }
+        return try {
+            val uri = java.net.URI(orig.replace(" ", "%20"))
+            var out = uri.path
+            if (uri.query != null) out += "?" + uri.query
+            if (uri.fragment != null) out += "#" + uri.fragment
+            out
+        } catch (_: java.net.URISyntaxException) {
+            orig
+        }
     }
 
     open fun getMangaUrl(manga: SManga): String = baseUrl + manga.url

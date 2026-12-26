@@ -233,7 +233,27 @@ object Runner {
 
     private fun source(lang: String): Source = sources.firstOrNull { it.lang == lang } ?: error("no source for lang $lang")
 
-    private fun esc(s: String?): String = s?.replace("\\", "\\\\")?.replace("\t", "\\t")?.replace("\n", "\\n") ?: ""
+    private fun esc(s: String?): String {
+        if (s == null || s.isEmpty()) return ""
+        val n = s.length
+        var first = -1
+        for (i in 0 until n) {
+            val c = s[i]
+            if (c == '\\' || c == '\t' || c == '\n') { first = i; break }
+        }
+        if (first < 0) return s
+        val sb = StringBuilder(n + 8)
+        sb.append(s, 0, first)
+        for (i in first until n) {
+            when (val c = s[i]) {
+                '\\' -> sb.append("\\\\")
+                '\t' -> sb.append("\\t")
+                '\n' -> sb.append("\\n")
+                else -> sb.append(c)
+            }
+        }
+        return sb.toString()
+    }
 
     private fun encodeMemoUrl(url: String?, memo: JsonObject): String {
         val u = url ?: ""

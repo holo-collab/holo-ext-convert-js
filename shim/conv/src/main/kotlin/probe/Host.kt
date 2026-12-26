@@ -18,10 +18,26 @@ object Host {
         val status: Int,
         val reason: String,
         val headers: List<Pair<String, String>>,
-        val body: ByteArray,
+        val rawBuf: ByteArray,
+        val bodyOffset: Int,
+        val bodyLen: Int,
         val sentAt: Long,
         val receivedAt: Long,
-    )
+    ) {
+        val body: ByteArray get() = if (bodyOffset == 0 && bodyLen == rawBuf.size) rawBuf else rawBuf.copyOfRange(bodyOffset, bodyOffset + bodyLen)
+    }
+
+    private val USE_NATIVE_UTF8 = HostNative.hasUtf8()
+
+    @JvmStatic
+    fun utf8(buf: ByteArray, off: Int, len: Int): String {
+        if (len <= 0) return ""
+        if (USE_NATIVE_UTF8) {
+            val s = HostNative.utf8Decode(buf, off, len)
+            if (s != null) return s
+        }
+        return String(buf, off, len, Charsets.UTF_8)
+    }
 
     /** Time spent inside host HTTP calls, so the caller can split network from interpreter time. */
     @JvmStatic var httpMillis: Long = 0
@@ -45,16 +61,23 @@ object Host {
         sb.append(method).append('\n').append(url).append('\n').append(headers.size).append('\n')
         for ((k, v) in headers) sb.append(k).append('\n').append(v).append('\n')
         sb.append(body?.size ?: 0).append('\n')
-        val head = bytes(sb.toString())
-        val req = if (body == null || body.isEmpty()) head else head + body
+        val headStr = sb.toString()
         val t0 = nowMillis()
         val resp: ByteArray
         if (jvm != null) {
+            val head = bytes(headStr)
+            val req = if (body == null || body.isEmpty()) head else head + body
             resp = jvm.http(req) ?: return null
             httpMillis += nowMillis() - t0
             httpCalls++
         } else {
-            val len = HostNative.http(req, req.size)
+            val len = if (body == null || body.isEmpty()) {
+                HostNative.httpStr(headStr)
+            } else {
+                val head = bytes(headStr)
+                val req = head + body
+                HostNative.http(req, req.size)
+            }
             httpMillis += nowMillis() - t0
             httpCalls++
             if (len < 0) return null
@@ -65,7 +88,7 @@ object Host {
         fun line(): String {
             var end = pos
             while (resp[end] != '\n'.code.toByte()) end++
-            val s = String(resp, pos, end - pos, Charsets.UTF_8)
+            val s = utf8(resp, pos, end - pos)
             pos = end + 1
             return s
         }
@@ -76,7 +99,7 @@ object Host {
         val n = line().toInt()
         val hs = ArrayList<Pair<String, String>>(n)
         repeat(n) { hs += line() to line() }
-        return RawResponse(status, reason, hs, resp.copyOfRange(pos, resp.size), sent, received)
+        return RawResponse(status, reason, hs, resp, pos, resp.size - pos, sent, received)
     }
 
     @JvmStatic
@@ -143,8 +166,7 @@ object Host {
 
     @JvmStatic
     fun result(text: String) {
-        val b = bytes(text)
-        HostNative.result(b, b.size)
+        HostNative.resultStr(text)
     }
 
     @JvmStatic
