@@ -3189,7 +3189,7 @@
   "category": "missing_stand_in",
   "converter": "15232f508402",
   "detail": "android.os.Process; eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalL",
-  "version": "1.6.16"
+  "version": "1.6.17"
  },
  "eu.kanade.tachiyomi.extension.es.cerberusseries": {
   "category": "missing_stand_in",
