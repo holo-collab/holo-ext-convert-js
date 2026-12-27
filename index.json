@@ -36951,35 +36951,6 @@
    "unpacked_size": 2052921
   },
   {
-   "name": "Dilib",
-   "pkg": "eu.kanade.tachiyomi.extension.vi.dilib",
-   "version": "1.6.3",
-   "code": 106003,
-   "lang": "vi",
-   "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-33/eu.kanade.tachiyomi.extension.vi.dilib-1.6.3.js.gz",
-   "sha256": "0b566f50389bd85a454d6e807c9ae69fc169ef02ccaa9f5c72d30678d538b625",
-   "size": 597256,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/dilib/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "4436086462808946847",
-     "name": "Dilib",
-     "lang": "vi"
-    }
-   ],
-   "languages": [
-    "vi"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.3",
-   "encoding": "gzip",
-   "unpacked_sha256": "83a9e760e4f780a92adcb9a273d2f43f16b9bae141d67472fb37a97ccd004bc5",
-   "unpacked_size": 1811880
-  },
-  {
    "name": "DocTruyen3Q",
    "pkg": "eu.kanade.tachiyomi.extension.vi.doctruyen3q",
    "version": "1.6.46",
@@ -37094,35 +37065,6 @@
    "encoding": "gzip",
    "unpacked_sha256": "c8adb12237afd134b8bbc04953bbdc1ea3acf636abd440d0d123354e9c4e2a1f",
    "unpacked_size": 1994239
-  },
-  {
-   "name": "HangTruyenOnline",
-   "pkg": "eu.kanade.tachiyomi.extension.vi.hangtruyenonline",
-   "version": "1.6.1",
-   "code": 106001,
-   "lang": "vi",
-   "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-33/eu.kanade.tachiyomi.extension.vi.hangtruyenonline-1.6.1.js.gz",
-   "sha256": "88426296dc2e092426cfc5f56e7e3e21de7f251c683790249f79b05973d55834",
-   "size": 645271,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/hangtruyenonline/res/mipmap-xhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "2658264403201402304",
-     "name": "HangTruyenOnline",
-     "lang": "vi"
-    }
-   ],
-   "languages": [
-    "vi"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.1",
-   "encoding": "gzip",
-   "unpacked_sha256": "77cfffaa23fead39d84bb8288ac51c796797780da9eef2ddd9c97b98174f4eae",
-   "unpacked_size": 1952824
   },
   {
    "name": "HongTraTeam",
