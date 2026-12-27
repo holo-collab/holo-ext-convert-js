@@ -2093,12 +2093,6 @@
   "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
   "version": "1.6.1"
  },
- "eu.kanade.tachiyomi.extension.en.comix": {
-  "category": "missing_stand_in",
-  "converter": "397265aa5481",
-  "detail": "eu.kanade.tachiyomi.source.model.SChapter$ContentAccess$Scheduled; eu.kanade.tachiyomi.source.model.SChapter$Stats; eu.kanade.tachiyomi.source.model.SManga$ContentRating; eu.kanade.tachiyomi.source.model.SManga$ExternalLink; eu.kanade.tachi",
-  "version": "1.6.72"
- },
  "eu.kanade.tachiyomi.extension.en.comizy": {
   "category": "missing_stand_in",
   "converter": "397265aa5481",

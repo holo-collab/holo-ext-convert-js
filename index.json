@@ -9301,14 +9301,14 @@
   {
    "name": "Comix",
    "pkg": "eu.kanade.tachiyomi.extension.en.comix",
-   "version": "1.6.70",
-   "code": 106070,
+   "version": "1.6.72",
+   "code": 106072,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261215-32/eu.kanade.tachiyomi.extension.en.comix-1.6.70.js.gz",
-   "sha256": "8a7b6f44f54aab6556e67fde787ef26555dd287f0f8407fec6598d29a9f3f17a",
-   "size": 723663,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comix/res/mipmap-xhdpi/ic_launcher.png",
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261227/eu.kanade.tachiyomi.extension.en.comix-1.6.72.js.gz",
+   "sha256": "953e8833ba773cf06327e87897a57956e90ceaef36af11ec14d2798183b7b5c4",
+   "size": 740545,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comix/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
    "sources": [
@@ -9322,10 +9322,11 @@
     "en"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.70",
+   "upstream_version": "1.6.72",
+   "converter": "98d57ffa08be",
    "encoding": "gzip",
-   "unpacked_sha256": "069049229161aab0f8c46fea5a3385e05ab6ab03d48e1cfa5dd0695b38e64db2",
-   "unpacked_size": 2145617
+   "unpacked_sha256": "e3f83973046b44895a209f242bd752d05ebf2b0832c3b22601a0055b1c63f977",
+   "unpacked_size": 2206117
   },
   {
    "name": "Comizy",
