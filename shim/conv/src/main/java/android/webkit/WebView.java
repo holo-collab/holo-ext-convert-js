@@ -14,9 +14,21 @@ public class WebView extends android.view.View {
     private final WebSettings settings = new WebSettings();
     private WebViewClient client = new WebViewClient();
     private String url;
+    private String inlineScript;
+    private boolean awaitingLoad = true;
     private boolean destroyed;
 
-    public WebView(Context context) {}
+    public WebView(Context context) {
+        android.os.Handler.beginDefer();
+    }
+
+    private void finishAwaitingLoad(boolean flush) {
+        if (awaitingLoad) {
+            awaitingLoad = false;
+            if (flush) android.os.Handler.endDeferAndFlush();
+            else android.os.Handler.endDeferOnly();
+        }
+    }
 
     public static ClassLoader getWebViewClassLoader() { return WebView.class.getClassLoader(); }
     public static android.content.pm.PackageInfo getCurrentWebViewPackage() { return new android.content.pm.PackageInfo(); }
@@ -37,7 +49,7 @@ public class WebView extends android.view.View {
     public String getUrl() { return url; }
     public String getOriginalUrl() { return url; }
     public void stopLoading() {}
-    public void destroy() { destroyed = true; }
+    public void destroy() { destroyed = true; finishAwaitingLoad(false); }
     public void clearCache(boolean includeDiskFiles) {}
     public void clearHistory() {}
     public void onPause() {}
@@ -50,20 +62,33 @@ public class WebView extends android.view.View {
     public void loadUrl(String url, Map<String, String> headers) {
         if (destroyed) return;
         this.url = url;
+        this.inlineScript = null;
+        finishAwaitingLoad(false);
         probe.WebViewHost.load(this, url, headers, settings.getUserAgentString(), client);
     }
 
     public void loadDataWithBaseURL(String baseUrl, String data, String mimeType, String encoding, String historyUrl) {
         if (destroyed) return;
         this.url = baseUrl;
+        this.inlineScript = null;
         if (probe.WebViewHost.engine == null) {
             if (data == null || !data.toLowerCase(java.util.Locale.ROOT).contains("<script")) {
                 client.onPageFinished(this, baseUrl == null ? "" : baseUrl);
+                finishAwaitingLoad(true);
                 return;
             }
+            String extracted = probe.WebViewHost.extractInlineScripts(data);
+            if (extracted != null) {
+                this.inlineScript = extracted;
+                client.onPageFinished(this, baseUrl == null ? "" : baseUrl);
+                finishAwaitingLoad(true);
+                return;
+            }
+            finishAwaitingLoad(false);
             throw probe.WebViewHost.needsPerson(baseUrl);
         }
         client.onPageFinished(this, baseUrl == null ? "" : baseUrl);
+        finishAwaitingLoad(true);
     }
 
     public void evaluateJavascript(String script, ValueCallback<String> callback) {
@@ -71,6 +96,11 @@ public class WebView extends android.view.View {
             String localResult = probe.WebViewHost.tryEvalLocalStorage(this.url, script);
             if (localResult != null) {
                 if (callback != null) callback.onReceiveValue(localResult);
+                return;
+            }
+            if (this.inlineScript != null) {
+                String evalResult = probe.WebViewHost.evalInlineScript(this.url, this.inlineScript, script);
+                if (callback != null) callback.onReceiveValue(evalResult);
                 return;
             }
         }

@@ -64,7 +64,7 @@ class AnimeSelfTestSource : AnimeHttpSource(), ConfigurableAnimeSource {
 
     override suspend fun getPopularAnime(page: Int): AnimesPage {
         if (page == 99) touchHost()
-        if (page in 90..97) return gapRows(page)
+        if (page in 90..98) return gapRows(page)
         return popular(page)
     }
 
@@ -166,6 +166,34 @@ class AnimeSelfTestSource : AnimeHttpSource(), ConfigurableAnimeSource {
                     view.evaluateJavascript("abcd") { rows.add("script result $it") }
                 } finally { probe.WebViewHost.engine = null }
                 rows.addAll(seen)
+            }
+            98 -> {
+                val h = android.os.Handler(android.os.Looper.getMainLooper())
+                val v = android.webkit.WebView(null)
+                var polled = "none"
+                h.postDelayed({
+                    v.evaluateJavascript("box.k + ':' + location.hostname + ':' + navigator.appCodeName") { polled = it }
+                }, 500)
+                rows.add("before $polled")
+                v.loadDataWithBaseURL(
+                    "https://inline.invalid/app",
+                    "<script>const box={};</script><script type=\"module\">box.k='ok'; export{box as b};</script>",
+                    "text/html", "UTF-8", null,
+                )
+                rows.add("after $polled")
+                v.destroy()
+                val v2 = android.webkit.WebView(null)
+                try {
+                    v2.loadDataWithBaseURL(
+                        "https://turnstile.invalid/@waf/challenge",
+                        "<script src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\"></script>",
+                        "text/html", "UTF-8", null,
+                    )
+                    rows.add("turnstile: no error")
+                } catch (e: IllegalStateException) {
+                    rows.add("turnstile: ${e.message}")
+                }
+                v2.destroy()
             }
             94 -> {
                 val o = org.json.JSONObject("{\"a\":1,\"b\":[1,\"x\",null],\"c\":{\"d\":true,\"e\":2.5},\"s\":\"q\\\"t\"}")

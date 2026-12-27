@@ -284,6 +284,9 @@ def anime(S, log, wasm=None):
                    "ls1 null", "ls2 null", "ls3 \"tok\"", "ls4 null", "ls5 null",
                    "webview: HOLO_BROWSER_CHALLENGE \"https://a.invalid/page\"", "challenge url https://a.invalid/page", "again: web view is not available: the app does not provide one for modules yet",
                    "script result {\"len\":4}", "GET https://a.invalid/x.m3u8 main=false ref=https://a.invalid/", "finished https://a.invalid/page#done", "error boom"], f"{got} {err}")
+        got, err = rows_of(98)
+        ok("web view inline scripts + module export stripping + deferred poll run via js_eval; external Turnstile still asks person",
+           got == ["before none", "after \"ok:inline.invalid:Mozilla\"", "turnstile: HOLO_BROWSER_CHALLENGE \"https://turnstile.invalid/@waf/challenge\""], f"{got} {err}")
         got, err = rows_of(94)
         ok("org.json: objects and arrays read, typed getters, optional getters, errors, toString",
            got == ["a=1 s=q\"t c.d=true e=2.5", "b 3 x true 1 dflt", "opt none true false [a, b, c, s]",

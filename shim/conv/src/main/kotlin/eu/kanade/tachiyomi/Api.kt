@@ -3,19 +3,53 @@
 package eu.kanade.tachiyomi.source.model
 
 import kotlinx.serialization.json.JsonObject
+import kotlin.time.Instant
 
-// Probe copy of the extension API (lib 1.6) model classes: same names and members,
+// Probe copy of the extension API (lib 1.6 / tachiyomix 1.7) model classes: same names and members,
 // rewritten without Compose, flows, or Rx.
 
 interface SManga : java.io.Serializable {
     var url: String
     var title: String
+    var altTitles: List<String>
+        get() = emptyList()
+        set(_) {}
     var thumbnail_url: String?
+    var banner: String?
+        get() = null
+        set(_) {}
     var artist: String?
     var author: String?
     var status: Int
+    var language: String?
+        get() = null
+        set(_) {}
+    var originalLanguage: String?
+        get() = null
+        set(_) {}
+    var contentRating: ContentRating?
+        get() = null
+        set(_) {}
+    var rating: Rating?
+        get() = null
+        set(_) {}
     var description: String?
     var genre: String?
+    var externalLinks: List<ExternalLink>
+        get() = emptyList()
+        set(_) {}
+    var extraInfo: List<ExtraInfo>
+        get() = emptyList()
+        set(_) {}
+    var trackers: Map<Tracker, String>
+        get() = emptyMap()
+        set(_) {}
+    var stats: Stats
+        get() = Stats()
+        set(_) {}
+    var readingMode: ReadingMode?
+        get() = null
+        set(_) {}
     var update_strategy: UpdateStrategy
     var initialized: Boolean
     var memo: JsonObject
@@ -30,10 +64,62 @@ interface SManga : java.io.Serializable {
     }
 
     fun copy() = create().also {
-        it.url = url; it.title = title; it.artist = artist; it.author = author
+        it.url = url; it.title = title; it.altTitles = altTitles; it.artist = artist; it.author = author
         it.description = description; it.genre = genre; it.status = status
-        it.thumbnail_url = thumbnail_url; it.update_strategy = update_strategy
-        it.initialized = initialized; it.memo = memo
+        it.thumbnail_url = thumbnail_url; it.banner = banner; it.language = language
+        it.originalLanguage = originalLanguage; it.contentRating = contentRating; it.rating = rating
+        it.externalLinks = externalLinks; it.extraInfo = extraInfo; it.trackers = trackers
+        it.stats = stats; it.readingMode = readingMode
+        it.update_strategy = update_strategy; it.initialized = initialized; it.memo = memo
+    }
+
+    class Rating(
+        val score: Int,
+        val votes: Int? = null,
+    ) : java.io.Serializable
+
+    class ExternalLink(
+        val label: String,
+        val url: String,
+        val language: String? = null,
+    ) : java.io.Serializable
+
+    class ExtraInfo(
+        val label: String,
+        val value: String,
+    ) : java.io.Serializable
+
+    enum class Tracker {
+        AniList,
+        Bangumi,
+        Comick,
+        Hikka,
+        Kitsu,
+        MangaBaka,
+        MangaUpdates,
+        MyAnimeList,
+        Shikimori,
+        AnimePlanet,
+        NovelUpdates,
+    }
+
+    data class Stats(
+        val views: Long? = null,
+        val likes: Long? = null,
+        val followers: Long? = null,
+    ) : java.io.Serializable
+
+    enum class ContentRating {
+        Everyone,
+        Teen,
+        Mature,
+        Adults,
+    }
+
+    enum class ReadingMode {
+        RightToLeft,
+        LeftToRight,
+        LongStrip,
     }
 
     companion object {
@@ -44,6 +130,8 @@ interface SManga : java.io.Serializable {
         const val PUBLISHING_FINISHED = 4
         const val CANCELLED = 5
         const val ON_HIATUS = 6
+        const val DROPPED = 7
+        const val UPCOMING = 8
         fun create(): SManga = SMangaImpl()
     }
 }
@@ -51,12 +139,23 @@ interface SManga : java.io.Serializable {
 class SMangaImpl : SManga {
     override lateinit var url: String
     override lateinit var title: String
+    override var altTitles: List<String> = emptyList()
     override var thumbnail_url: String? = null
+    override var banner: String? = null
     override var artist: String? = null
     override var author: String? = null
     override var status: Int = 0
+    override var language: String? = null
+    override var originalLanguage: String? = null
+    override var contentRating: SManga.ContentRating? = null
+    override var rating: SManga.Rating? = null
     override var description: String? = null
     override var genre: String? = null
+    override var externalLinks: List<SManga.ExternalLink> = emptyList()
+    override var extraInfo: List<SManga.ExtraInfo> = emptyList()
+    override var trackers: Map<SManga.Tracker, String> = emptyMap()
+    override var stats: SManga.Stats = SManga.Stats()
+    override var readingMode: SManga.ReadingMode? = null
     override var update_strategy: UpdateStrategy = UpdateStrategy.ALWAYS_UPDATE
     override var initialized: Boolean = false
     override var memo: JsonObject = JsonObject(emptyMap())
@@ -65,9 +164,27 @@ class SMangaImpl : SManga {
 interface SChapter : java.io.Serializable {
     var url: String
     var name: String
+    var volume: String?
+        get() = null
+        set(_) {}
     var chapter_number: Float
+    var number: String?
+        get() = null
+        set(_) {}
     var scanlator: String?
     var date_upload: Long
+    var language: String?
+        get() = null
+        set(_) {}
+    var contentAccess: ContentAccess
+        get() = ContentAccess.Open
+        set(_) {}
+    var note: String?
+        get() = null
+        set(_) {}
+    var stats: Stats
+        get() = Stats()
+        set(_) {}
     var memo: JsonObject
     var thumbnail: Thumbnail?
         get() = null
@@ -88,14 +205,28 @@ interface SChapter : java.io.Serializable {
 
     fun copyFrom(other: SChapter) {
         name = other.name; url = other.url; date_upload = other.date_upload
-        chapter_number = other.chapter_number; scanlator = other.scanlator; memo = other.memo
-        thumbnail = other.thumbnail; hasMusic = other.hasMusic
+        volume = other.volume; chapter_number = other.chapter_number; number = other.number
+        scanlator = other.scanlator; language = other.language
+        contentAccess = other.contentAccess; note = other.note; stats = other.stats
+        memo = other.memo; thumbnail = other.thumbnail; hasMusic = other.hasMusic
     }
 
     data class Thumbnail(
         val url: String,
-        val aspectRatio: Double,
+        val aspectRatio: Double = 1.0,
     ) : java.io.Serializable
+
+    data class Stats(
+        val views: Long? = null,
+        val likes: Long? = null,
+    ) : java.io.Serializable
+
+    sealed interface ContentAccess : java.io.Serializable {
+        data object Open : ContentAccess
+        data object Unlocked : ContentAccess
+        data object Locked : ContentAccess
+        data class Scheduled(val unlockAt: Instant) : ContentAccess
+    }
 
     companion object {
         fun create(): SChapter = SChapterImpl()
@@ -105,9 +236,15 @@ interface SChapter : java.io.Serializable {
 class SChapterImpl : SChapter {
     override lateinit var url: String
     override lateinit var name: String
+    override var volume: String? = null
     override var chapter_number: Float = -1f
+    override var number: String? = null
     override var scanlator: String? = null
     override var date_upload: Long = 0
+    override var language: String? = null
+    override var contentAccess: SChapter.ContentAccess = SChapter.ContentAccess.Open
+    override var note: String? = null
+    override var stats: SChapter.Stats = SChapter.Stats()
     override var memo: JsonObject = JsonObject(emptyMap())
     override var thumbnail: SChapter.Thumbnail? = null
     override var hasMusic: Boolean = false

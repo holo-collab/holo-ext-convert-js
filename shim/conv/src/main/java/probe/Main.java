@@ -22,6 +22,7 @@ public final class Main {
                 } else {
                     out = "OK\n" + (EntryClass.ANIME ? AnimeRunner.INSTANCE.run(cmd) : Runner.INSTANCE.run(cmd));
                 }
+                WebViewHost.clearAsked();
             } catch (Throwable t) {
                 if (WebViewHost.challengeUrl != null) t = WebViewHost.tagged(WebViewHost.challengeUrl);
                 StringBuilder sb = new StringBuilder("ERROR ").append(t).append('\n');

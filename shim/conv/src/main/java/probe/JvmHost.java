@@ -243,7 +243,7 @@ public final class JvmHost implements Host.Impl {
         for (String cmd : args) {
             long t0 = System.currentTimeMillis();
             String out;
-            try { out = "OK\n" + (EntryClass.ANIME ? AnimeRunner.INSTANCE.run(cmd) : Runner.INSTANCE.run(cmd)); } catch (Throwable t) { if (WebViewHost.challengeUrl != null) t = WebViewHost.tagged(WebViewHost.challengeUrl); java.io.StringWriter w = new java.io.StringWriter(); t.printStackTrace(new java.io.PrintWriter(w)); out = "ERROR " + w; }
+            try { out = "OK\n" + (EntryClass.ANIME ? AnimeRunner.INSTANCE.run(cmd) : Runner.INSTANCE.run(cmd)); WebViewHost.clearAsked(); } catch (Throwable t) { if (WebViewHost.challengeUrl != null) t = WebViewHost.tagged(WebViewHost.challengeUrl); java.io.StringWriter w = new java.io.StringWriter(); t.printStackTrace(new java.io.PrintWriter(w)); out = "ERROR " + w; }
             System.out.println("=== command: " + cmd + "\njvm_wall_ms\t" + (System.currentTimeMillis() - t0) + "\n" + out);
         }
     }
