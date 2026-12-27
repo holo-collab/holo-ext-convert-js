@@ -54,25 +54,34 @@ def run(cmd, timeout, cwd=None, env=None, log=None, nice=10, input_text=None):
 
 
 def download(url, dest, timeout):
-    """Downloads [url] to [dest] (via a .part file) within [timeout] seconds in total."""
+    """Downloads [url] to [dest] (via a .part file) within [timeout] seconds in total, retrying transient 5xx/network blips."""
     dest = Path(dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
     part = dest.with_name(dest.name + ".part")
     req = urllib.request.Request(url, headers={"User-Agent": "holo-ext-convert-js"})
     t0 = time.time()
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r, open(part, "wb") as f:
-            while True:
-                chunk = r.read(1 << 16)
-                if not chunk:
-                    break
-                f.write(chunk)
-                if time.time() - t0 > timeout:
-                    raise TimeoutError(f"took more than {timeout} s")
-    except Exception as ex:
-        part.unlink(missing_ok=True)
-        raise StepFailed("download", f"{url}: {ex}")
-    part.replace(dest)
+    last_ex = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r, open(part, "wb") as f:
+                while True:
+                    chunk = r.read(1 << 16)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+                    if time.time() - t0 > timeout:
+                        raise TimeoutError(f"took more than {timeout} s")
+            part.replace(dest)
+            return
+        except Exception as ex:
+            part.unlink(missing_ok=True)
+            last_ex = ex
+            code = getattr(ex, "code", None)
+            retryable = (code in (429, 500, 502, 503, 504)) or (code is None and not isinstance(ex, TimeoutError))
+            if not retryable or attempt == 3 or (time.time() - t0) > timeout:
+                break
+            time.sleep(1.5 * (attempt + 1))
+    raise StepFailed("download", f"{url}: {last_ex}")
 
 
 def tail(text, n=25):
