@@ -16263,13 +16263,13 @@
   {
    "name": "SinhSieuSao",
    "pkg": "eu.kanade.tachiyomi.extension.vi.sinhsieusao",
-   "version": "1.6.4",
-   "code": 106004,
+   "version": "1.6.5",
+   "code": 106005,
    "lang": "vi",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-4/eu.kanade.tachiyomi.extension.vi.sinhsieusao-1.6.4.js.gz",
-   "sha256": "8d9c1649902cae56c31b137c7f37f45a8c34e2e6bfb15f98149b428fa21d72e8",
-   "size": 583293,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-5/eu.kanade.tachiyomi.extension.vi.sinhsieusao-1.6.5.js.gz",
+   "sha256": "cadbbc856e53821ff4b41eec6cfcfce6848a9e2e108c1607c1bec3d145459af5",
+   "size": 583866,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/sinhsieusao/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -16284,11 +16284,11 @@
     "vi"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.4",
+   "upstream_version": "1.6.5",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "98021145ee591834590b543dc4c0bfddea29e299f4d2d46d87130438fa309e1c",
-   "unpacked_size": 1758342
+   "unpacked_sha256": "80a52165a1b1d3a38e5c63eaee7a75f2f4a28405d18082c5094fe9edefdaae42",
+   "unpacked_size": 1767446
   },
   {
    "name": "ThienThaiTruyen",
