@@ -20,6 +20,83 @@ public final class Compat {
         return l.getCountry().isEmpty() ? lang : lang + "-" + l.getCountry();
     }
 
+    private static final String[] ISO_LANGUAGES = (
+        "aa,ab,ae,af,ak,am,an,ar,as,av,ay,az,ba,be,bg,bh,bi,bm,bn,bo,br,bs,ca,ce,ch,co,cr,cs,cu,cv,cy," +
+        "da,de,dv,dz,ee,el,en,eo,es,et,eu,fa,ff,fi,fj,fo,fr,fy,ga,gd,gl,gn,gu,gv,ha,he,hi,ho,hr,ht,hu,hy,hz," +
+        "ia,id,ie,ig,ii,ik,in,io,is,it,iu,iw,ja,ji,jv,ka,kg,ki,kj,kk,kl,km,kn,ko,kr,ks,ku,kv,kw,ky," +
+        "la,lb,lg,li,ln,lo,lt,lu,lv,mg,mh,mi,mk,ml,mn,mo,mr,ms,mt,my,na,nb,nd,ne,ng,nl,nn,no,nr,nv,ny," +
+        "oc,oj,om,or,os,pa,pi,pl,ps,pt,qu,rm,rn,ro,ru,rw,sa,sc,sd,se,sg,si,sk,sl,sm,sn,so,sq,sr,ss,st,su,sv,sw," +
+        "ta,te,tg,th,ti,tk,tl,tn,to,tr,ts,tt,tw,ty,ug,uk,ur,uz,ve,vi,vo,wa,wo,xh,yi,yo,za,zh,zu"
+    ).split(",");
+
+    public static String[] localeGetISOLanguages() {
+        return ISO_LANGUAGES.clone();
+    }
+
+    public static String localeGetISO3Language(Locale l) {
+        if (l == null) return "";
+        String lang = l.getLanguage();
+        if (lang == null || lang.isEmpty()) return "";
+        switch (lang) {
+            case "ar": return "ara"; case "bg": return "bul"; case "bn": return "ben"; case "ca": return "cat";
+            case "cs": return "ces"; case "da": return "dan"; case "de": return "deu"; case "el": return "ell";
+            case "en": return "eng"; case "eo": return "epo"; case "es": return "spa"; case "et": return "est";
+            case "eu": return "eus"; case "fa": return "fas"; case "fi": return "fin"; case "fil": return "fil";
+            case "fr": return "fra"; case "gl": return "glg"; case "he": case "iw": return "heb";
+            case "hi": return "hin"; case "hr": return "hrv"; case "hu": return "hun";
+            case "id": case "in": return "ind"; case "it": return "ita"; case "ja": return "jpn";
+            case "jv": return "jav"; case "ka": return "kat"; case "kk": return "kaz"; case "km": return "khm";
+            case "ko": return "kor"; case "la": return "lat"; case "lt": return "lit"; case "lv": return "lav";
+            case "mn": return "mon"; case "ms": return "msa"; case "my": return "mya"; case "nb": return "nob";
+            case "ne": return "nep"; case "nl": return "nld"; case "no": return "nor"; case "pl": return "pol";
+            case "pt": return "por"; case "ro": return "ron"; case "ru": return "rus"; case "sk": return "slk";
+            case "sl": return "slv"; case "sq": return "sqi"; case "sr": return "srp"; case "sv": return "swe";
+            case "ta": return "tam"; case "te": return "tel"; case "th": return "tha"; case "tl": return "tgl";
+            case "tr": return "tur"; case "uk": return "ukr"; case "ur": return "urd"; case "uz": return "uzb";
+            case "vi": return "vie"; case "zh": return "zho";
+            default: return lang;
+        }
+    }
+
+    public static String guessContentTypeFromName(String fname) {
+        if (fname == null || fname.isEmpty()) return null;
+        int q = fname.indexOf('?');
+        String s = q >= 0 ? fname.substring(0, q) : fname;
+        int h = s.indexOf('#');
+        if (h >= 0) s = s.substring(0, h);
+        int dot = s.lastIndexOf('.');
+        if (dot < 0 || dot + 1 >= s.length()) return null;
+        String ext = s.substring(dot + 1).toLowerCase(Locale.ROOT);
+        switch (ext) {
+            case "jpg": case "jpeg": case "jpe": return "image/jpeg";
+            case "png": return "image/png";
+            case "webp": return "image/webp";
+            case "gif": return "image/gif";
+            case "avif": return "image/avif";
+            case "bmp": return "image/bmp";
+            case "svg": return "image/svg+xml";
+            case "ico": return "image/x-icon";
+            case "mp4": case "m4v": return "video/mp4";
+            case "webm": return "video/webm";
+            case "mkv": return "video/x-matroska";
+            case "m3u8": return "application/vnd.apple.mpegurl";
+            case "mpd": return "application/dash+xml";
+            case "mp3": return "audio/mpeg";
+            case "ogg": return "audio/ogg";
+            case "wav": return "audio/wav";
+            case "json": return "application/json";
+            case "xml": return "application/xml";
+            case "html": case "htm": return "text/html";
+            case "css": return "text/css";
+            case "js": return "application/javascript";
+            case "txt": return "text/plain";
+            case "pdf": return "application/pdf";
+            case "zip": case "cbz": return "application/zip";
+            case "rar": case "cbr": return "application/x-rar-compressed";
+            default: return null;
+        }
+    }
+
     public static void setContextClassLoader(Thread t, ClassLoader cl) {}
 
     public static ClassLoader getContextClassLoader(Thread t) { return null; }

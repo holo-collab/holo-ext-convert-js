@@ -21,6 +21,16 @@ public final class Rect {
     public int width() { return right - left; }
     public int height() { return bottom - top; }
     public boolean isEmpty() { return left >= right || top >= bottom; }
+    public void setEmpty() { left = top = right = bottom = 0; }
+    public void inset(int dx, int dy) { left += dx; top += dy; right -= dx; bottom -= dy; }
+    public void offset(int dx, int dy) { left += dx; top += dy; right += dx; bottom += dy; }
+    public void offsetTo(int newLeft, int newTop) {
+        right += newLeft - left;
+        bottom += newTop - top;
+        left = newLeft;
+        top = newTop;
+    }
+    public boolean contains(int x, int y) { return left < right && top < bottom && x >= left && x < right && y >= top && y < bottom; }
     public float exactCenterX() { return (left + right) * 0.5f; }
     public float exactCenterY() { return (top + bottom) * 0.5f; }
 }

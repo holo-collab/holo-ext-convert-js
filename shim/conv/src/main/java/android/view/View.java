@@ -27,6 +27,7 @@ public class View {
     public View findViewById(int id) { return this; }
     public View getRootView() { return this; }
     public void invalidate() {}
+    public void draw(android.graphics.Canvas canvas) {}
     public boolean dispatchTouchEvent(MotionEvent event) { return false; }
     public void setEnabled(boolean e) {}
     public void setOnClickListener(OnClickListener l) {}

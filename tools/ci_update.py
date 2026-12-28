@@ -92,7 +92,12 @@ def compute_diff(published, failed, up_map, excluded, converter_hash, full_rebui
                 and f_rec.get("version") == ext.version
                 and f_rec.get("converter") == converter_hash):
             continue
-        to_convert.append((ext, cur.get("upstream_version") if cur else None))
+        # Prioritize missing / upstream-updated / previously-failed ahead of converter-only rebuilds.
+        priority = 0 if (cur is None or not up_ver_match or f_rec is not None) else 1
+        to_convert.append((priority, pkg, ext, cur.get("upstream_version") if cur else None))
+
+    to_convert.sort(key=lambda t: (t[0], t[1]))
+    to_convert = [(ext, old_v) for _, _, ext, old_v in to_convert]
 
     removed = []
     if not pkgs_filter:

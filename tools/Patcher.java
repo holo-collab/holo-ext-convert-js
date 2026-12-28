@@ -29,6 +29,8 @@ public class Patcher {
     static {
         r("java/util/Locale", "forLanguageTag", "(Ljava/lang/String;)Ljava/util/Locale;", "forLanguageTag", "(Ljava/lang/String;)Ljava/util/Locale;");
         r("java/util/Locale", "toLanguageTag", "()Ljava/lang/String;", "toLanguageTag", "(Ljava/util/Locale;)Ljava/lang/String;");
+        r("java/util/Locale", "getISOLanguages", "()[Ljava/lang/String;", "localeGetISOLanguages", "()[Ljava/lang/String;");
+        r("java/util/Locale", "getISO3Language", "()Ljava/lang/String;", "localeGetISO3Language", "(Ljava/util/Locale;)Ljava/lang/String;");
         r("java/lang/Thread", "setContextClassLoader", "(Ljava/lang/ClassLoader;)V", "setContextClassLoader", "(Ljava/lang/Thread;Ljava/lang/ClassLoader;)V");
         r("java/lang/Thread", "getContextClassLoader", "()Ljava/lang/ClassLoader;", "getContextClassLoader", "(Ljava/lang/Thread;)Ljava/lang/ClassLoader;");
         r("java/lang/ClassLoader", "loadClass", "(Ljava/lang/String;)Ljava/lang/Class;", "loadClass", "(Ljava/lang/ClassLoader;Ljava/lang/String;)Ljava/lang/Class;");
@@ -41,6 +43,7 @@ public class Patcher {
         r("java/nio/charset/Charset", "forName", "(Ljava/lang/String;)Ljava/nio/charset/Charset;", "charsetForName", "(Ljava/lang/String;)Ljava/nio/charset/Charset;");
         r("java/net/URL", "openStream", "()Ljava/io/InputStream;", "urlOpenStream", "(Ljava/net/URL;)Ljava/io/InputStream;");
         r("java/net/URL", "openConnection", "()Ljava/net/URLConnection;", "openConnection", "(Ljava/net/URL;)Ljava/net/URLConnection;");
+        r("java/net/URLConnection", "guessContentTypeFromName", "(Ljava/lang/String;)Ljava/lang/String;", "guessContentTypeFromName", "(Ljava/lang/String;)Ljava/lang/String;");
         r("org/jsoup/Jsoup", "connect", "(Ljava/lang/String;)Lorg/jsoup/Connection;", "jsoupConnect", "(Ljava/lang/String;)Lorg/jsoup/Connection;");
         r("java/lang/Thread", "sleep", "(J)V", "sleep", "(J)V");
         r("java/util/concurrent/ConcurrentHashMap", "newKeySet", "()Ljava/util/HashSet;", "newKeySet", "()Ljava/util/HashSet;");
