@@ -45031,13 +45031,13 @@
   {
    "name": "Castle TV",
    "pkg": "eu.kanade.tachiyomi.animeextension.all.castletv",
-   "version": "16.2",
-   "code": 2,
+   "version": "16.3",
+   "code": 3,
    "lang": "all",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-6/eu.kanade.tachiyomi.animeextension.all.castletv-16.2.js.gz",
-   "sha256": "814242b89eec11ec9add17eb223dcc4db420a6d62f0abee9ef1330d4c4639ef3",
-   "size": 515478,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261229/eu.kanade.tachiyomi.animeextension.all.castletv-16.3.js.gz",
+   "sha256": "ae72a10faf095f0c4701c266e8d6acec13f63dab9f7ce15a78bb53ca0a610bb2",
+   "size": 464616,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.castletv.png",
    "runtime": 4,
    "build": "jsc",
@@ -45053,11 +45053,11 @@
     "all"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.2",
+   "upstream_version": "16.3",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "4bf12d46b3639d976ac75240c164e8ff440891762aa2f49f0127f25b9aea1ed7",
-   "unpacked_size": 1581057
+   "unpacked_sha256": "eff0ffff4459398c4aab2b536e697583dfc81e1b9c665d443dd09b4728f3117f",
+   "unpacked_size": 1413392
   },
   {
    "name": "ChineseAnime",
@@ -46637,13 +46637,13 @@
   {
    "name": "Anigato",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.anigato",
-   "version": "16.2",
-   "code": 2,
+   "version": "16.3",
+   "code": 3,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-6/eu.kanade.tachiyomi.animeextension.en.anigato-16.2.js.gz",
-   "sha256": "d67ebf8b77341f798284482f36f213b8f5bf8abc481cdbd826a94f3a033b243e",
-   "size": 589064,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261229/eu.kanade.tachiyomi.animeextension.en.anigato-16.3.js.gz",
+   "sha256": "c250eb67905f452011989f8acab0a9ae43d5f9e89f445c4432966cdb4e25cb49",
+   "size": 558410,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anigato.png",
    "runtime": 4,
    "build": "jsc",
@@ -46659,11 +46659,11 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.2",
+   "upstream_version": "16.3",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "b593a0408c09d667a188bf26c611244fbe0d7fa7cec3313fd5fa9bd3a879acff",
-   "unpacked_size": 1795973
+   "unpacked_sha256": "d2f82b32ac400a05f15d1404f020d2e2bd7f8a5178c9614763a491468ce30724",
+   "unpacked_size": 1703662
   },
   {
    "name": "AniHQ",
