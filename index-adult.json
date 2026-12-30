@@ -16023,13 +16023,13 @@
   {
    "name": "LXManga",
    "pkg": "eu.kanade.tachiyomi.extension.vi.lxhentai",
-   "version": "1.6.50",
-   "code": 106050,
+   "version": "1.6.51",
+   "code": 106051,
    "lang": "vi",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-3/eu.kanade.tachiyomi.extension.vi.lxhentai-1.6.50.js.gz",
-   "sha256": "f3b37efd31e1bce6aacf6b7de051a3cd37a65bc3fecd1fc625bba8c56022b214",
-   "size": 732634,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261230/eu.kanade.tachiyomi.extension.vi.lxhentai-1.6.51.js.gz",
+   "sha256": "f5b1c355cb509709e7beb3bafb40df97b8a892fdf0f7ff0169b2c4de2b72cbdb",
+   "size": 739056,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/lxhentai/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -16044,11 +16044,11 @@
     "vi"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.50",
+   "upstream_version": "1.6.51",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "d320ec12bdc8af2fe0f1464240321f6dcbdd584367b17ca2e54499ae0f4e866a",
-   "unpacked_size": 2221133
+   "unpacked_sha256": "409e5d24bb7480f8a74c79115876d0576e053d60b06b8df92bb724e875fde183",
+   "unpacked_size": 2239567
   },
   {
    "name": "LxManga.org (unoriginal)",
