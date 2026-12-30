@@ -48154,13 +48154,13 @@
   {
    "name": "Re:ANIME",
    "pkg": "eu.kanade.tachiyomi.animeextension.en.reanime",
-   "version": "16.26",
-   "code": 26,
+   "version": "16.27",
+   "code": 27,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261229-3/eu.kanade.tachiyomi.animeextension.en.reanime-16.26.js.gz",
-   "sha256": "3fad99d37c7e2985d298efaee07d19ce4c2a9536f64aad1fd96eeef54ab5b09c",
-   "size": 582335,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261230-3/eu.kanade.tachiyomi.animeextension.en.reanime-16.27.js.gz",
+   "sha256": "69152fa365e27e94ea15b5de1a52b920709e2f22a1f5c66184931445e10397dd",
+   "size": 583124,
    "icon": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.reanime.png",
    "runtime": 4,
    "build": "jsc",
@@ -48176,11 +48176,11 @@
     "en"
    ],
    "upstream": "yuzono/anime-extensions",
-   "upstream_version": "16.26",
+   "upstream_version": "16.27",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "6fdb914439d9f0ecb01246374fedbed99808fc1a794582386643a72b1c08a639",
-   "unpacked_size": 1782242
+   "unpacked_sha256": "fd29ce22987e1a9766fba80718e5a38386b33bd407173b4967f100ee6bc554db",
+   "unpacked_size": 1784781
   },
   {
    "name": "ShuttleTV",
