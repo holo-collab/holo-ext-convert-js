@@ -5739,36 +5739,6 @@
    "unpacked_size": 1650934
   },
   {
-   "name": "Evil production",
-   "pkg": "eu.kanade.tachiyomi.extension.cs.evilproduction",
-   "version": "1.6.3",
-   "code": 106003,
-   "lang": "cs",
-   "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.cs.evilproduction-1.6.3.js.gz",
-   "sha256": "255df1ca27e4dcb18debceae9826d05c112017c11c462a8ee9036810862aab51",
-   "size": 709910,
-   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/cs/evilproduction/res/mipmap-xxxhdpi/ic_launcher.png",
-   "runtime": 4,
-   "build": "jsc",
-   "sources": [
-    {
-     "id": "1108925046016173676",
-     "name": "Evil production",
-     "lang": "cs"
-    }
-   ],
-   "languages": [
-    "cs"
-   ],
-   "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.3",
-   "converter": "c238c3ce96b9",
-   "encoding": "gzip",
-   "unpacked_sha256": "5ed360632137332ccd5b419811ebe1862fe69155dfbd46170079c7ae6b99a260",
-   "unpacked_size": 2141673
-  },
-  {
    "name": "AllPornComic",
    "pkg": "eu.kanade.tachiyomi.extension.en.allporncomic",
    "version": "1.6.75",
@@ -12809,6 +12779,36 @@
    "encoding": "gzip",
    "unpacked_sha256": "231a3a82337f45c84690f3463aa2e42c57affeef363e041bc5c4f4daf67bfa77",
    "unpacked_size": 1870100
+  },
+  {
+   "name": "Boli Blog",
+   "pkg": "eu.kanade.tachiyomi.extension.pl.boliblog",
+   "version": "1.6.0",
+   "code": 106000,
+   "lang": "pl",
+   "nsfw": 1,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261231/eu.kanade.tachiyomi.extension.pl.boliblog-1.6.0.js.gz",
+   "sha256": "426806cae1300c2a0cecbeeef0a64cdb3637dba9e6979b8dedbcab35a95577fd",
+   "size": 619353,
+   "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pl/boliblog/res/mipmap-xxxhdpi/ic_launcher.png",
+   "runtime": 4,
+   "build": "jsc",
+   "sources": [
+    {
+     "id": "598707873076825459",
+     "name": "Boli Blog",
+     "lang": "pl"
+    }
+   ],
+   "languages": [
+    "pl"
+   ],
+   "upstream": "keiyoushi/extensions-source",
+   "upstream_version": "1.6.0",
+   "converter": "c238c3ce96b9",
+   "encoding": "gzip",
+   "unpacked_sha256": "db29267f7096427296c46cc230b8451bdc7b3a06128c080fc4dadcbb4ff7383b",
+   "unpacked_size": 1868730
   },
   {
    "name": "Acervo Hentai",
