@@ -21150,13 +21150,13 @@
   {
    "name": "Kumanga",
    "pkg": "eu.kanade.tachiyomi.extension.es.kumanga",
-   "version": "1.6.11",
-   "code": 106011,
+   "version": "1.6.12",
+   "code": 106012,
    "lang": "es",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261229-2/eu.kanade.tachiyomi.extension.es.kumanga-1.6.11.js.gz",
-   "sha256": "f52ef80dba1cd3b0c028e2b56146248230f226596c7080f6066cc238938a82c5",
-   "size": 658650,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101-2/eu.kanade.tachiyomi.extension.es.kumanga-1.6.12.js.gz",
+   "sha256": "59db46be72328592b20330279767deed03c7fa9a22dc360627c976e403e01856",
+   "size": 658848,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/kumanga/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -21171,11 +21171,11 @@
     "es"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.11",
+   "upstream_version": "1.6.12",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "32cb03b9c10fa15019ecca395cd49a0b06286999a6221aae15fbd10b43bede61",
-   "unpacked_size": 1986558
+   "unpacked_sha256": "1e2ed13573e3dda9fa38f530e10b7e99abfa1062488530aafcbea1d6ed71de32",
+   "unpacked_size": 1986750
   },
   {
    "name": "Lector Asteria",

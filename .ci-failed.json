@@ -17,6 +17,12 @@
   "detail": "eu.kanade.tachiyomi.torrentutils.model.TorrentFile; eu.kanade.tachiyomi.torrentutils.model.TorrentInfo; eu.kanade.tachiyomi.torrentutils.TorrentUtils.INSTANCE",
   "version": "16.8"
  },
+ "eu.kanade.tachiyomi.animeextension.en.reanime": {
+  "category": "missing_stand_in",
+  "converter": "c238c3ce96b9",
+  "detail": "java.util.concurrent.ConcurrentSkipListSet",
+  "version": "16.28"
+ },
  "eu.kanade.tachiyomi.extension.all.luscious": {
   "category": "missing_stand_in",
   "converter": "c238c3ce96b9",
@@ -39,6 +45,6 @@
   "category": "missing_stand_in",
   "converter": "c238c3ce96b9",
   "detail": "java.security.spec.PKCS8EncodedKeySpec",
-  "version": "1.6.19"
+  "version": "1.6.20"
  }
 }
