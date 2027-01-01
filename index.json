@@ -8221,13 +8221,13 @@
   {
    "name": "ProComic",
    "pkg": "eu.kanade.tachiyomi.extension.ar.procomic",
-   "version": "1.6.15",
-   "code": 106015,
+   "version": "1.6.16",
+   "code": 106016,
    "lang": "ar",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.ar.procomic-1.6.15.js.gz",
-   "sha256": "8b41b63be5f66236a41601c5c0fe7d4b5e8c4b461562643b1e259046e593cf14",
-   "size": 674725,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.ar.procomic-1.6.16.js.gz",
+   "sha256": "aec9acd3e0310e0677a0dd4fa861044b7145fbdef390855ecc1c68b41a876230",
+   "size": 675226,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/procomic/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 5,
    "build": "jsc",
@@ -8242,11 +8242,11 @@
     "ar"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.15",
+   "upstream_version": "1.6.16",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "efb42f1e4d431bf32eb60a4513c46ad5103ef059e7e591611b0a6ce858e69e1d",
-   "unpacked_size": 1996133
+   "unpacked_sha256": "55cf4f9b3976012016ff0ca588add1efb93f5e78b729d7ec3ce03cc9ab977f1f",
+   "unpacked_size": 1997313
   },
   {
    "name": "REUO MANGA",
@@ -10051,13 +10051,13 @@
   {
    "name": "Comix",
    "pkg": "eu.kanade.tachiyomi.extension.en.comix",
-   "version": "1.6.72",
-   "code": 106072,
+   "version": "1.6.73",
+   "code": 106073,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.en.comix-1.6.72.js.gz",
-   "sha256": "4c37986f1a827d41e5c1c0240148183919fa4acffbfbf305ce6101da6b9928da",
-   "size": 741082,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.en.comix-1.6.73.js.gz",
+   "sha256": "09a3f0b3615f91021a35eae3873aaad37fad35b3b31c33ded0c495c7bc1a07c8",
+   "size": 742785,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/comix/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -10072,11 +10072,11 @@
     "en"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.72",
+   "upstream_version": "1.6.73",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "27550cc48819a892932cbb94e162e48f71c4861f036c8128a79c4347d5611155",
-   "unpacked_size": 2206089
+   "unpacked_sha256": "6e9a1b3ccb0473bbafd3aee6fb22e2194f0f69fcf90201a13e4bf19e5f76d154",
+   "unpacked_size": 2210052
   },
   {
    "name": "Comizy",
@@ -12511,13 +12511,13 @@
   {
    "name": "Lagoon Scans",
    "pkg": "eu.kanade.tachiyomi.extension.en.lagoonscans",
-   "version": "1.6.4",
-   "code": 106004,
+   "version": "1.6.5",
+   "code": 106005,
    "lang": "en",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.en.lagoonscans-1.6.4.js.gz",
-   "sha256": "2c57dcaf5dd22a78161bb37d49d629f1b29cb14ae1188cec1dc995e4b2c9afd8",
-   "size": 709911,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.en.lagoonscans-1.6.5.js.gz",
+   "sha256": "5891b7ebb45bfaa27f0a327733eac83aca5cc79f29d3f9c2839c41eec82c4799",
+   "size": 716908,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lagoonscans/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -12532,11 +12532,11 @@
     "en"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.4",
+   "upstream_version": "1.6.5",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "912d7f0f367b286c999d46dfdf11b6ad2fe897001a5e78f7a3b8bfc6c26165c9",
-   "unpacked_size": 2141590
+   "unpacked_sha256": "99033721e2b9e7ddf3fefcd3b72614d2aad21dbe5f94fbc11fdce5652204657f",
+   "unpacked_size": 2163262
   },
   {
    "name": "Lazy Monki Scans",
@@ -20280,13 +20280,13 @@
   {
    "name": "Catharsis World",
    "pkg": "eu.kanade.tachiyomi.extension.es.catharsisworld",
-   "version": "1.6.17",
-   "code": 106017,
+   "version": "1.6.18",
+   "code": 106018,
    "lang": "es",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.es.catharsisworld-1.6.17.js.gz",
-   "sha256": "a152e35fb8d327168d00f30985bb0789df10123198d9a453ce8b73a37d115cc9",
-   "size": 761791,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.es.catharsisworld-1.6.18.js.gz",
+   "sha256": "fbb50ee77158dc004e349d7167d57af5ea725189f2ceb949ca6e12bfeb9e2bc0",
+   "size": 764346,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/catharsisworld/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 5,
    "build": "jsc",
@@ -20301,11 +20301,11 @@
     "es"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.17",
+   "upstream_version": "1.6.18",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "0571898e8c7e9037f87aaff27569ec3e40afde887c9e1b6a66026d7bbb0a6cca",
-   "unpacked_size": 2263314
+   "unpacked_sha256": "3d323c2cfa1a21c0c0d6a45c8d2398153faef7998cd6a941786b15b77565322c",
+   "unpacked_size": 2268755
   },
   {
    "name": "Celestial Moon",
@@ -20850,13 +20850,13 @@
   {
    "name": "Ikigai Mangas",
    "pkg": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
-   "version": "1.6.48",
-   "code": 106048,
+   "version": "1.6.49",
+   "code": 106049,
    "lang": "es",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.es.ikigaimangas-1.6.48.js.gz",
-   "sha256": "e1f4c9ad4c41151342982cfce8805f8eaad910a81fe236712970f100d83509f8",
-   "size": 727982,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.es.ikigaimangas-1.6.49.js.gz",
+   "sha256": "f01e0b22c45b4aa801860cf33395f5e5c729849eb848b82126eaa66df4f83853",
+   "size": 728111,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/ikigaimangas/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -20871,11 +20871,11 @@
     "es"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.48",
+   "upstream_version": "1.6.49",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "7ff1372adc9ef007bc48c94fb1deff67dd6263f12610d3963c4717ee22f28e70",
-   "unpacked_size": 2199962
+   "unpacked_sha256": "386bbdae69ba2968223d01f27aee68639b13c8d240a0c9ae0b271625d94c7958",
+   "unpacked_size": 2199976
   },
   {
    "name": "InManga",
@@ -24905,15 +24905,15 @@
   {
    "name": "Luvyaa",
    "pkg": "eu.kanade.tachiyomi.extension.id.Luvyaa",
-   "version": "1.6.10",
-   "code": 106010,
+   "version": "1.6.11",
+   "code": 106011,
    "lang": "id",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-3/eu.kanade.tachiyomi.extension.id.Luvyaa-1.6.10.js.gz",
-   "sha256": "5817568a250397a89f077e6e43813c7979816f9a43583c9c112603bd220dff01",
-   "size": 716952,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.id.Luvyaa-1.6.11.js.gz",
+   "sha256": "d2185603591ed60363d7cdb930956c88d9dee47754d6fdf36394af7fa5277b17",
+   "size": 700487,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/Luvyaa/res/mipmap-xxxhdpi/ic_launcher.png",
-   "runtime": 4,
+   "runtime": 5,
    "build": "jsc",
    "sources": [
     {
@@ -24926,11 +24926,11 @@
     "id"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.10",
+   "upstream_version": "1.6.11",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "005956e0858f39714f83907e182fa514919fb04ed9f3e5dfda9ff975c191b7d7",
-   "unpacked_size": 2162910
+   "unpacked_sha256": "9e1c9cf0c5997d8ae8c1a5bc42c6f7599a6c2def1828be6bcf8306d5a03d59a0",
+   "unpacked_size": 2118704
   },
   {
    "name": "Aarlas",
@@ -25715,13 +25715,13 @@
   {
    "name": "Komiku.com",
    "pkg": "eu.kanade.tachiyomi.extension.id.komikucom",
-   "version": "1.6.38",
-   "code": 106038,
+   "version": "1.6.39",
+   "code": 106039,
    "lang": "id",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-3/eu.kanade.tachiyomi.extension.id.komikucom-1.6.38.js.gz",
-   "sha256": "2e40d4b5fc4a78025ddcf932872f7ef2b3f9ed3f164cf6ce63dc9ea7777c0edf",
-   "size": 583954,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.id.komikucom-1.6.39.js.gz",
+   "sha256": "b7b67be5d067d5cd5ea0cee06d21fd7a2d6d9af5eeadb4a49de0f2dda173273e",
+   "size": 584844,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/komikucom/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -25736,11 +25736,11 @@
     "id"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.38",
+   "upstream_version": "1.6.39",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "6a7550284c362a5828d3bd55f04a7e500ae375046b65650178cda9462ae0081e",
-   "unpacked_size": 1756151
+   "unpacked_sha256": "91b1df8ae7e98479ad3ef09f64731386005cf66b320bdfb15165b0398738e0b6",
+   "unpacked_size": 1758526
   },
   {
    "name": "Komikzoid",
@@ -26645,13 +26645,13 @@
   {
    "name": "Softkomik",
    "pkg": "eu.kanade.tachiyomi.extension.id.softkomik",
-   "version": "1.6.10",
-   "code": 106010,
+   "version": "1.6.11",
+   "code": 106011,
    "lang": "id",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261231/eu.kanade.tachiyomi.extension.id.softkomik-1.6.10.js.gz",
-   "sha256": "3a63f81c31bc35d071bb99a21ac1dda459955eef6762994c758a63df438e0c64",
-   "size": 693588,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.id.softkomik-1.6.11.js.gz",
+   "sha256": "f975dc73c9e2a185df2e7ced11ad9e122a88e0a1edaa0695e1cf761a26347132",
+   "size": 693331,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/softkomik/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -26666,11 +26666,11 @@
     "id"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.10",
+   "upstream_version": "1.6.11",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "b07ad78432f306c69f95190e4c2c0df8f0af85f1bfa626c9e5374785dd22f30d",
-   "unpacked_size": 2098772
+   "unpacked_sha256": "b43bb05446eacd96487911bf62caa47c6f58ba3ef88c3908125ebc303fd243fd",
+   "unpacked_size": 2098216
   },
   {
    "name": "Soul Scans",
@@ -34978,22 +34978,22 @@
    "unpacked_size": 1728212
   },
   {
-   "name": "NoxManga",
+   "name": "WiComix",
    "pkg": "eu.kanade.tachiyomi.extension.pt.remangas",
-   "version": "1.6.58",
-   "code": 106058,
+   "version": "1.6.59",
+   "code": 106059,
    "lang": "pt-BR",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-3/eu.kanade.tachiyomi.extension.pt.remangas-1.6.58.js.gz",
-   "sha256": "1f68e106ca2c4db3d2a9bb52a4c510bed0bf7b23ca4f6d23e6b7c2fe86996211",
-   "size": 581841,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.pt.remangas-1.6.59.js.gz",
+   "sha256": "100339a30b84bcf6e622347f10e8cd7aa61d7f5e8d9d9ec711ac2513226a1bd6",
+   "size": 586234,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/remangas/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
    "sources": [
     {
      "id": "7462657023971681136",
-     "name": "NoxManga",
+     "name": "WiComix",
      "lang": "pt-BR"
     }
    ],
@@ -35001,11 +35001,11 @@
     "pt-BR"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.58",
+   "upstream_version": "1.6.59",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "ecb83711f32bed4f9c8ca1b07b430f8f957ac933d25996fde83b519a6be98229",
-   "unpacked_size": 1759021
+   "unpacked_sha256": "88fbdf97db886f0fb13a348a8d90f450f9034f9ea810684338f0bd3fd4ae3b67",
+   "unpacked_size": 1770167
   },
   {
    "name": "RF Dragon Scan",
@@ -35580,13 +35580,13 @@
   {
    "name": "Yuri on Air",
    "pkg": "eu.kanade.tachiyomi.extension.pt.yuriverso",
-   "version": "1.6.76",
-   "code": 106076,
+   "version": "1.6.77",
+   "code": 106077,
    "lang": "pt-BR",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-3/eu.kanade.tachiyomi.extension.pt.yuriverso-1.6.76.js.gz",
-   "sha256": "fe1a0e8053a44f1ffe09c8a38eada8c3f957f70f8a6de750ca7232a299143b64",
-   "size": 758499,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.pt.yuriverso-1.6.77.js.gz",
+   "sha256": "b079f9096769120161e721e6fc3c3ccb19c2cf7e7101ce610646883619fea750",
+   "size": 761605,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/yuriverso/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -35601,11 +35601,11 @@
     "pt-BR"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.76",
+   "upstream_version": "1.6.77",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "ed4f0167ae214d00dfc1ccf39f8a28c301c43efef740aa4988ef2f8b594f1dfe",
-   "unpacked_size": 2253486
+   "unpacked_sha256": "25bd7b342edc3dc999e7eb950926d5d7dc8bb068e908aa1c9368290054cc2f44",
+   "unpacked_size": 2260830
   },
   {
    "name": "RoManga",
@@ -43120,13 +43120,13 @@
   {
    "name": "Kutoon",
    "pkg": "eu.kanade.tachiyomi.extension.zh.favcomic",
-   "version": "1.6.7",
-   "code": 106007,
+   "version": "1.6.8",
+   "code": 106008,
    "lang": "all",
    "nsfw": 0,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-4/eu.kanade.tachiyomi.extension.zh.favcomic-1.6.7.js.gz",
-   "sha256": "334a7bfbf7cdeeb0bbfddb8e46e4a3e4d218a7ca160647f1c071b8d919c485cd",
-   "size": 714097,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.zh.favcomic-1.6.8.js.gz",
+   "sha256": "b644ac8f6d2c24313cfd242e68ed21465304485387b975e7b4c37df0052716e6",
+   "size": 716053,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/kutoon/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -43147,11 +43147,11 @@
     "zh-Hant"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.7",
+   "upstream_version": "1.6.8",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "c274aaa82f57d6068f42d3d115a622df70baf3d4337ae5527d29630af6354bfc",
-   "unpacked_size": 2161040
+   "unpacked_sha256": "aa9832a3a5c158d43b9230bbfba00adf0363f823ca7658f0a3d43034ff93e6ae",
+   "unpacked_size": 2165736
   },
   {
    "name": "Guazimanhua",

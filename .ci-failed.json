@@ -21,12 +21,24 @@
   "category": "missing_stand_in",
   "converter": "c238c3ce96b9",
   "detail": "android.media.MediaDataSource; android.media.MediaMetadataRetriever.getFramesAtIndex",
-  "version": "1.6.10"
+  "version": "1.6.11"
  },
  "eu.kanade.tachiyomi.extension.ar.dilar": {
   "category": "module_trap",
   "converter": "c238c3ce96b9",
   "detail": "sources: (JavaScript) TypeError: not a function",
   "version": "1.6.25"
+ },
+ "eu.kanade.tachiyomi.extension.cs.mangaboomers": {
+  "category": "missing_stand_in",
+  "converter": "c238c3ce96b9",
+  "detail": "android.app.Application.getPackageManager",
+  "version": "1.6.4"
+ },
+ "eu.kanade.tachiyomi.extension.en.batcave": {
+  "category": "missing_stand_in",
+  "converter": "c238c3ce96b9",
+  "detail": "java.security.spec.PKCS8EncodedKeySpec",
+  "version": "1.6.19"
  }
 }

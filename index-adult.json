@@ -9377,13 +9377,13 @@
   {
    "name": "Temple Scan",
    "pkg": "eu.kanade.tachiyomi.extension.en.templescan",
-   "version": "1.6.74",
-   "code": 106074,
+   "version": "1.6.75",
+   "code": 106075,
    "lang": "en",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.en.templescan-1.6.74.js.gz",
-   "sha256": "1db6b575481dd1d8083d4f00f5974f547ee1c5e9d5d7cf575e4ea5c135ebeb48",
-   "size": 715215,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.en.templescan-1.6.75.js.gz",
+   "sha256": "9d0574c1b69a71cc87a044c0cc982aa2e823e04f9fe4c5bddd48ca32743d40d3",
+   "size": 717525,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/templescan/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 4,
    "build": "jsc",
@@ -9398,11 +9398,11 @@
     "en"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.74",
+   "upstream_version": "1.6.75",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "83e80c8d1c7f32ce76405fa16c8bcab50bf3a472f9a67d951c69b07e66e5c316",
-   "unpacked_size": 2126300
+   "unpacked_sha256": "66f83ff33fe483a402776af4e729183f7a4c3d18abe332b7410ed58b7098d60c",
+   "unpacked_size": 2131176
   },
   {
    "name": "The Blank",
@@ -10552,13 +10552,13 @@
   {
    "name": "Aedex",
    "pkg": "eu.kanade.tachiyomi.extension.es.templescanesp",
-   "version": "1.6.84",
-   "code": 106084,
+   "version": "1.6.85",
+   "code": 106085,
    "lang": "es",
    "nsfw": 1,
-   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20261228-2/eu.kanade.tachiyomi.extension.es.templescanesp-1.6.84.js.gz",
-   "sha256": "1f41c5d0e7e8ec92148a0ee0fafc7b26f25844106b5cb3c8052a8c7d918c5c66",
-   "size": 745954,
+   "module": "https://github.com/holo-collab/holo-ext-convert-js/releases/download/modules-20270101/eu.kanade.tachiyomi.extension.es.templescanesp-1.6.85.js.gz",
+   "sha256": "a4edc71fd8b1886f93b6e883e3edabd34ef56842b18a48fcbcf343fc08279aca",
+   "size": 749207,
    "icon": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/aedex/res/mipmap-xxxhdpi/ic_launcher.png",
    "runtime": 5,
    "build": "jsc",
@@ -10573,11 +10573,11 @@
     "es"
    ],
    "upstream": "keiyoushi/extensions-source",
-   "upstream_version": "1.6.84",
+   "upstream_version": "1.6.85",
    "converter": "c238c3ce96b9",
    "encoding": "gzip",
-   "unpacked_sha256": "bb9bd22cd4699b95de438e77bb631f54acf6977a59fb8cac22dd806f5c92dc98",
-   "unpacked_size": 2218030
+   "unpacked_sha256": "2e92a8b5008ad8c5c96b654cdb1786de2db3f5ebe496abd7686dd708da8d0e3e",
+   "unpacked_size": 2225467
   },
   {
    "name": "Falco Scan",
