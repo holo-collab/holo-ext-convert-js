@@ -45,6 +45,6 @@
   "category": "missing_stand_in",
   "converter": "c238c3ce96b9",
   "detail": "java.security.spec.PKCS8EncodedKeySpec",
-  "version": "1.6.20"
+  "version": "1.6.21"
  }
 }
